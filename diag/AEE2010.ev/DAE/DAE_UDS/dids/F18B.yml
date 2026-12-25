@@ -1,0 +1,16 @@
+did: 0xF18B
+name: 'DID_F18B'
+alt_names: ['ZF1']
+display_name:
+  en: 'Data record 0xF18B'
+  fr: 'Enregistrement 0xF18B'
+comment:
+  en: 'IdentificationCode F18B'
+kind: 'identification'
+access: 'read'
+length: 3
+
+params:
+  ID_TRACABILITE_DATE_FABRICATION:
+    bits: '1.7-3.0'
+    type: 'bcd'
