@@ -370,3 +370,19 @@ failure_types:
       de: 'Fehlende Informationen'
       pl: 'Brakujące informacje'
       hu: 'Hiányzó információk'
+U2FFF:
+  raw: 'EFFF'
+  display_name:
+    en: 'U2FFF'
+  failure_types:
+    0x00:
+      en: 'not characterised'
+      fr: 'non caractérisé'
+      de: 'nicht definiert'
+      es: 'no caracterizado'
+      it: 'non caratterizzato'
+      pl: 'nie okreslone'
+      hu: 'nincs jellemezve'
+      pt: 'não caracterizado'
+      ru: 'не характеризуется'
+      zh: '未定'
