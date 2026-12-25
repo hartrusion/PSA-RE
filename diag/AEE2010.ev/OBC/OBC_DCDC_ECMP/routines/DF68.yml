@@ -1,0 +1,41 @@
+routine: 0xDF68
+name: 'ROUTINE_DF68'
+alt_names: ['RC_StartRoutine', 'RC_RequestRoutineResults', 'RC_StopRoutine']
+display_name:
+  en: 'Locking of the charging socket'
+  fr: 'Verrouillage de la prise de charge'
+  de: 'Verriegelung des Ladeanschlusses'
+  es: 'Bloqueo de la toma de carga'
+  pl: 'Ryglowanie gniazda ładowania'
+  hu: 'A töltőcsatlakozó reteszelése'
+comment:
+  en: 'Starts the control of a DID without a setpoint byte'
+  fr: 'Lancement de pilotage d''un DID sans octet de consigne'
+control: ['start', 'stop', 'results']
+
+results:
+  STATPIL:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x01:
+        en: 'Routine in progress'
+        fr: 'Routine en cours'
+      0x02:
+        en: 'Routine finished OK'
+        fr: 'Routine terminée OK'
+      0x03:
+        en: 'Routine finished NOK'
+        fr: 'Routine terminée NOK'
+      0x04:
+        en: 'Routine stopped'
+        fr: 'Routine arrêtée'
+
+tests:
+  - display_name:
+      en: 'Locking of the charging socket'
+      fr: 'Verrouillage de la prise de charge'
+      de: 'Verriegelung des Ladeanschlusses'
+      es: 'Bloqueo de la toma de carga'
+      pl: 'Ryglowanie gniazda ładowania'
+      hu: 'A töltőcsatlakozó reteszelése'

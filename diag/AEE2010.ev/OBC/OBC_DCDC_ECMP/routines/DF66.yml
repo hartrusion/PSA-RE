@@ -1,0 +1,41 @@
+routine: 0xDF66
+name: 'ROUTINE_DF66'
+alt_names: ['RC_StartRoutine', 'RC_RequestRoutineResults', 'RC_StopRoutine']
+display_name:
+  en: 'charging socket unit blue LED'
+  fr: 'LED bleue du boîtier de prise de charge'
+  de: 'Blaue LED der Ladeanschlusseinheit'
+  es: 'LED azul de la caja de la toma de carga'
+  pl: 'Niebieska dioda LED modułu gniazda ładowania'
+  hu: 'A töltőcsatlakozó házának kék LED-je'
+comment:
+  en: 'Starts the control of a DID without a setpoint byte'
+  fr: 'Lancement de pilotage d''un DID sans octet de consigne'
+control: ['start', 'stop', 'results']
+
+results:
+  STATPIL:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x01:
+        en: 'Routine in progress'
+        fr: 'Routine en cours'
+      0x02:
+        en: 'Routine finished OK'
+        fr: 'Routine terminée OK'
+      0x03:
+        en: 'Routine finished NOK'
+        fr: 'Routine terminée NOK'
+      0x04:
+        en: 'Routine stopped'
+        fr: 'Routine arrêtée'
+
+tests:
+  - display_name:
+      en: 'charging socket unit blue LED'
+      fr: 'LED bleue du boîtier de prise de charge'
+      de: 'Blaue LED der Ladeanschlusseinheit'
+      es: 'LED azul de la caja de la toma de carga'
+      pl: 'Niebieska dioda LED modułu gniazda ładowania'
+      hu: 'A töltőcsatlakozó házának kék LED-je'
