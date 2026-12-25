@@ -1,0 +1,39 @@
+routine: 0xDF41
+name: 'ROUTINE_DF41'
+alt_names: ['SRBLID_DF41', 'SRBLIDST_DF41']
+display_name:
+  en: 'Over-the-air update mode'
+  fr: 'Mode mise à jour Over-The-Air'
+comment:
+  en: 'Over-the-air update mode'
+  fr: 'Mode mise à jour Over-The-Air'
+control: ['start', 'results']
+
+results:
+  STATPIL:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x02:
+        en: 'Control completed OK'
+        fr: 'Pilotage terminé OK'
+      0x01:
+        en: 'Control in progress'
+        fr: 'Pilotage en cours'
+      0x03:
+        en: 'Control status'
+        fr: 'Statut du pilotage'
+      0x04:
+        en: 'Routine stopped'
+        fr: 'Routine arrêtée'
+
+  COMPTE_RENDU_DF41:
+    bits: '2.7-2.0'
+    type: 'enum'
+    values:
+      0x01:
+        en: 'Wrong vehicle variant'
+        fr: 'Mauvaise diversité'
+      0x31:
+        en: 'Values outside of the defined ranges'
+        fr: 'Valeurs hors plages définies'

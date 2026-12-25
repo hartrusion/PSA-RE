@@ -1,0 +1,46 @@
+routine: 0xDF43
+name: 'ROUTINE_DF43'
+alt_names: ['SRBLID_DF43_01', 'SRBLID_DF43_03']
+display_name:
+  en: 'Routine 0xDF43'
+  fr: 'Routine 0xDF43'
+comment:
+  en: 'Evacuation and fill Start'
+  fr: 'Démarrage évacuation et remplissage'
+control: ['start', 'results']
+
+params:
+  JOUR_HEX:
+    bits: '1.7-2.0'
+    type: 'uint'
+
+  HUILE_MOT:
+    bits: '3.7-4.0'
+    type: 'uint'
+
+  MAINT_HEX:
+    bits: '5.7-5.0'
+    type: 'uint'
+
+  K2_HEX:
+    bits: '6.7-9.0'
+    type: 'uint'
+
+  ALERTE_MAINT:
+    bits: '10.7-10.0'
+    type: 'uint'
+
+results:
+  ROUTINE_RESULT_55:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x02:
+        en: 'Control completed OK'
+        fr: 'Pilotage terminé OK'
+      0x01:
+        en: 'Control in progress'
+        fr: 'Pilotage en cours'
+      0x03:
+        en: 'Control status'
+        fr: 'Statut du pilotage'

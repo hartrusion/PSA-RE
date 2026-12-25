@@ -1,0 +1,71 @@
+routine: 0xDF40
+name: 'ROUTINE_DF40'
+alt_names: ['SRBLID_RoutineControlType_DF40', 'SRBLIDST_RoutineControlType_DF40']
+display_name:
+  en: 'Setting of the user clock'
+  fr: 'Réglage de l''horloge utilisateur'
+comment:
+  en: 'Setting of the user clock (DOP)'
+  fr: 'Réglage de l''horloge utilisateur (DOP)'
+control: ['start', 'results']
+
+params:
+  MINUTE_HEX:
+    bits: '1.7-1.0'
+    type: 'uint'
+    units: 'min'
+
+  HOUR_HEX:
+    bits: '2.7-2.0'
+    type: 'uint'
+    units: 'H'
+
+  DAY_HEX:
+    bits: '3.7-3.0'
+    type: 'uint'
+    units: 'j'
+
+  YEAR_HEX:
+    bits: '4.7-4.0'
+    type: 'uint'
+    offset: 2000.0
+    units: 'a'
+
+  MONTH_HEX:
+    bits: '5.7-5.0'
+    type: 'uint'
+    units: 'Mois'
+
+  SEC_HEX:
+    bits: '6.7-6.0'
+    type: 'uint'
+    units: 's'
+
+results:
+  ROUTINE_RESULT:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x02:
+        en: 'Control completed OK'
+        fr: 'Pilotage terminé OK'
+      0x01:
+        en: 'Control in progress'
+        fr: 'Pilotage en cours'
+      0x03:
+        en: 'Control status'
+        fr: 'Statut du pilotage'
+
+  COMPTE_RENDU_DF40:
+    bits: '2.7-2.0'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'No information'
+        fr: 'Pas d''information'
+      0x03:
+        en: 'Values out of range'
+        fr: 'Valeurs hors plages'
+      0x01:
+        en: 'Clock not plausible'
+        fr: 'Horloge incohérente'

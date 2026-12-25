@@ -1,0 +1,48 @@
+routine: 0xDF42
+name: 'ROUTINE_DF42'
+alt_names: ['SRBLID_RoutineControlType_DF42_01', 'SRBLID_RoutineControlType_DF42_03']
+display_name:
+  en: 'Complete reset of the maintenance'
+  fr: 'Remise à zéro de la maintenance complète'
+comment:
+  en: 'Complete reset of the maintenance'
+  fr: 'Remise à zéro de la maintenance complète'
+control: ['start', 'results']
+
+results:
+  ROUTINE_RESULT:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x02:
+        en: 'Control completed OK'
+        fr: 'Pilotage terminé OK'
+      0x01:
+        en: 'Control in progress'
+        fr: 'Pilotage en cours'
+      0x03:
+        en: 'Control status'
+        fr: 'Statut du pilotage'
+
+  COMPTE_RENDU_2:
+    bits: '2.7-2.0'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Manual reset activated'
+        fr: 'Remise à zéro manuelle activée'
+      0x01:
+        en: 'Manual reset activated'
+        fr: 'Remise à zéro manuelle activée'
+      0x02:
+        en: 'Manual reset activated'
+        fr: 'Remise à zéro manuelle activée'
+      0x04:
+        en: 'Odometer value invalid'
+        fr: 'Valeur odomètre invalide'
+      0x05:
+        en: 'Odometer value invalid'
+        fr: 'Valeur odomètre invalide'
+      0x07:
+        en: 'Odometer value invalid'
+        fr: 'Valeur odomètre invalide'
