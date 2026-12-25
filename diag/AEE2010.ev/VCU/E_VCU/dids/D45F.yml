@@ -1,0 +1,17 @@
+did: 0xD45F
+name: 'DID_D45F'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD45F'
+  fr: 'Enregistrement 0xD45F'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 1
+variants: ['V102']
+
+params:
+  MP_D45F:
+    bits: '1.7-1.0'
+    type: 'uint'

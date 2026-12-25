@@ -1,0 +1,26 @@
+did: 0xD8FC
+name: 'DID_D8FC'
+alt_names: ['RDBI_RecordDataIdentifier_D8FC']
+display_name:
+  en: 'Data record 0xD8FC'
+  fr: 'Enregistrement 0xD8FC'
+kind: 'live'
+access: 'read'
+length: 2
+
+params:
+  MP_TEMP_EAU_EN_SORTIE_RECHAUFFEUR_EAU:
+    bits: '1.7-2.0'
+    comment:
+      en: 'coolant temperature at the electric coolant heater output'
+      fr: 'température d''eau en sortie du réchauffeur à eau électrique'
+      de: 'Wassertemperatur am Ausgang des elektrischen Wasserheizers'
+      es: 'temperatura de agua en la salida del calentador de agua eléctrico'
+      it: 'temperatura del liquido di raffreddamento all''uscita del riscaldatore elettrico dell’acqua'
+      pl: 'temperatura płynu chłodzącego na wyjściu elektrycznego podgrzewacza płynu chłodzącego'
+      hu: 'az elektromos hűtőfolyadék melegítő kimeneti vízhőmérséklete'
+      pt: 'temperatura do líquido de arrefecimento na saída do aquecedor de água elétrico'
+      ru: 'температура охлаждающей жидкости на выходе электрического подогревателя охлаждающей жидкости'
+      zh: '电动冷却液加热器输出处的冷却液温度'
+    type: 'sint'
+    units: '°C'

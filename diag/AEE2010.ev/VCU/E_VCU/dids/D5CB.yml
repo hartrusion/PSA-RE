@@ -1,0 +1,28 @@
+did: 0xD5CB
+name: 'DID_D5CB'
+alt_names: ['RDBI_RecordDataIdentifier_D5CB']
+display_name:
+  en: 'Data record 0xD5CB'
+  fr: 'Enregistrement 0xD5CB'
+kind: 'live'
+access: 'read'
+length: 2
+variants: ['V102']
+
+params:
+  MP_TEMP_EAU_MESU_RECHAU_EAU_ELEC_CIRC_CHAUFF:
+    bits: '1.7-2.0'
+    comment:
+      en: 'coolant temperature measured in the heating circuit electric coolant heater'
+      fr: 'température d''eau mesurée dans le réchauffeur à eau électrique du circuit de chauffage'
+      de: 'Gemessene Wassertemperatur im elektrischen Wasserheizer des Heizsystems'
+      es: 'temperatura del agua medida en el calentador de agua eléctrico del circuito de calefacción'
+      it: 'temperatura del liquido di raffreddamento misurata nel riscaldatore del liquido di raffreddamento elettrico del circuito di riscaldamento'
+      pl: 'temperatura płynu chłodzącego mierzona w elektrycznym podgrzewaczu płynu układu ogrzewania'
+      hu: 'hűtőfolyadék hőmérsékletének mért értéke a fűtőkör elektromos hűtőfolyadék melegítőjében'
+      pt: 'temperatura do líquido de arrefecimento medida no aquecedor de água elétrico do circuito de aquecimento'
+      ru: 'температура охлаждающей жидкости, измеренная в электрическом подогревателе охлаждающей жидкости контура обогрева'
+      zh: '加热回路冷却液电加热器中测得的冷却液温度'
+    type: 'sint'
+    factor: 0.0625
+    units: '°C'

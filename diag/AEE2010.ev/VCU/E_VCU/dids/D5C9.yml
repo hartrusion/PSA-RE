@@ -1,0 +1,28 @@
+did: 0xD5C9
+name: 'DID_D5C9'
+alt_names: ['RDBI_RecordDataIdentifier_D5C9']
+display_name:
+  en: 'Data record 0xD5C9'
+  fr: 'Enregistrement 0xD5C9'
+kind: 'live'
+access: 'read'
+length: 2
+variants: ['V102']
+
+params:
+  MP_TEMPERATURE_FLUIDE_FRIGORIGENE_SORTIE_CHILLER:
+    bits: '1.7-2.0'
+    comment:
+      en: 'temperature of the refrigerant at the coolant - air conditioning heat exchanger outlet'
+      fr: 'température du fluide réfrigérant en sortie de l''échangeur thermique eau - réfrigération'
+      de: 'Temperatur des Kältemittels am Auslass des Wärmetauschers Wasser/Kältemittel'
+      es: 'temperatura del líquido refrigerante en la salida del intercambiador térmico agua - refrigeración'
+      it: 'temperatura del fluido refrigerante all’uscita dello scambiatore termico acqua-refrigerazione'
+      pl: 'temperatura czynnika chłodniczego na wyjściu wymiennika ciepła płyn - klimatyzacja'
+      hu: 'hűtőközeg hőmérséklete a víz–hűtőközeg hőcserélő kimeneténél'
+      pt: 'temperatura do fluido refrigerante na saída do permutador térmico água - refrigeração'
+      ru: 'температура хладагента на выходе теплообменника "охлаждающая жидкость - хладагент"'
+      zh: '冷却液 - 空调热交换器出口处的制冷剂温度'
+    type: 'sint'
+    factor: 0.0625
+    units: '°C'

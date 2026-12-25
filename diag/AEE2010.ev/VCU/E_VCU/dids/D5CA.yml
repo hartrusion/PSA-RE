@@ -1,0 +1,28 @@
+did: 0xD5CA
+name: 'DID_D5CA'
+alt_names: ['RDBI_RecordDataIdentifier_D5CA']
+display_name:
+  en: 'Data record 0xD5CA'
+  fr: 'Enregistrement 0xD5CA'
+kind: 'live'
+access: 'read'
+length: 2
+variants: ['V102']
+
+params:
+  MP_TEMPERATURE_AIR_MESUREE_DERRIERE_EVAPORATEUR:
+    bits: '1.7-2.0'
+    comment:
+      en: 'air temperature measured behind the air conditioning evaporator of the heating - air conditioning unit'
+      fr: 'température d''air mesurée derrière l''évaporateur de réfrigération du groupe de chauffage - climatisation'
+      de: 'gemessene Lufttemperatur hinter dem Klimaanlagenverdampfer der Gruppe Heizung - Klimaanlage'
+      es: 'temperatura del aire medida detrás del evaporador de refrigeración del grupo de calefacción - climatización'
+      it: 'temperatura dell''aria misurata dietro l''evaporatore di refrigerazione del calcolatore riscaldamento / climatizzazione'
+      pl: 'temperatura powietrza mierzona za parownikiem klimatyzacji zespołu ogrzewania-klimatyzacji'
+      hu: 'a fűtő-/klímaegység párologtatója mögött mért levegő-hőmérséklet'
+      pt: 'temperatura do ar medida atrás do evaporador de refrigeração da unidade de aquecimento/climatização'
+      ru: 'температура воздуха, измеренная за испарителем кондиционера узла "отопитель - кондиционер"'
+      zh: '在加热 - 空调单元的空调蒸发器后面测得的空气温度'
+    type: 'sint'
+    factor: 0.0625
+    units: '°C'

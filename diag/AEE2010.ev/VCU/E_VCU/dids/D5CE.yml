@@ -1,0 +1,28 @@
+did: 0xD5CE
+name: 'DID_D5CE'
+alt_names: ['RDBI_RecordDataIdentifier_D5CE']
+display_name:
+  en: 'Data record 0xD5CE'
+  fr: 'Enregistrement 0xD5CE'
+kind: 'live'
+access: 'read'
+length: 2
+variants: ['V102']
+
+params:
+  MP_CONS_TEMP_EAU_RECHAU_EAU_ELEC_CIRC_CHAUFF:
+    bits: '1.7-2.0'
+    comment:
+      en: 'coolant temperature reference value in the heating circuit electric coolant heater'
+      fr: 'consigne de température d''eau dans le réchauffeur à eau électrique du circuit de chauffage'
+      de: 'Sollwert der Wassertemperatur im elektrischen Wasserheizer des Heizsystems'
+      es: 'consigna de temperatura del agua en el calentador de agua eléctrico del circuito de calefacción'
+      it: 'valore di riferimento della temperatura del liquido di raffreddamento nel riscaldatore del liquido di raffreddamento elettrico del circuito di riscaldamento'
+      pl: 'wartość referencyjna temperatury płynu chłodzącego w elektrycznym podgrzewaczu płynu układu ogrzewania'
+      hu: 'hűtőfolyadék hőmérsékletének előírt értéke a fűtőkör elektromos hűtőfolyadék melegítőjében'
+      pt: 'valor de referência da temperatura do líquido de arrefecimento no aquecedor de água elétrico do circuito de aquecimento'
+      ru: 'заданное значение температуры охлаждающей жидкости в электрическом подогревателе охлаждающей жидкости контура обогрева'
+      zh: '加热回路电动冷却液加热器中的冷却液温度参考值'
+    type: 'sint'
+    factor: 0.0625
+    units: '°C'

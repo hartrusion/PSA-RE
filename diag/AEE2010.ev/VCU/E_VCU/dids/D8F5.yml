@@ -1,0 +1,17 @@
+did: 0xD8F5
+name: 'DID_D8F5'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD8F5'
+  fr: 'Enregistrement 0xD8F5'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 1
+variants: ['V102']
+
+params:
+  MP_D8F5:
+    bits: '1.7-1.0'
+    type: 'uint'

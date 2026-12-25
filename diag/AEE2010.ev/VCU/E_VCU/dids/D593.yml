@@ -1,0 +1,17 @@
+did: 0xD593
+name: 'DID_D593'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD593'
+  fr: 'Enregistrement 0xD593'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 2
+variants: ['V102']
+
+params:
+  MP_D593:
+    bits: '1.7-2.0'
+    type: 'uint'

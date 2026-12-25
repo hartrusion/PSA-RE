@@ -1,0 +1,17 @@
+did: 0xD43A
+name: 'DID_D43A'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD43A'
+  fr: 'Enregistrement 0xD43A'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 1
+variants: ['V102']
+
+params:
+  MP_D43A:
+    bits: '1.7-1.0'
+    type: 'uint'

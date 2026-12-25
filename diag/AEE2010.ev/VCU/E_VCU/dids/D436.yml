@@ -1,0 +1,17 @@
+did: 0xD436
+name: 'DID_D436'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD436'
+  fr: 'Enregistrement 0xD436'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 1
+variants: ['V102']
+
+params:
+  MP_D436:
+    bits: '1.7-1.0'
+    type: 'uint'

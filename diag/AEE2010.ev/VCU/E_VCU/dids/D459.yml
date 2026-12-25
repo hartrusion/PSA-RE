@@ -1,0 +1,17 @@
+did: 0xD459
+name: 'DID_D459'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD459'
+  fr: 'Enregistrement 0xD459'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 2
+variants: ['V102']
+
+params:
+  MP_D459:
+    bits: '1.7-2.0'
+    type: 'uint'

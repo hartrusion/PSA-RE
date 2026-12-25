@@ -1,0 +1,17 @@
+did: 0xD401
+name: 'DID_D401'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD401'
+  fr: 'Enregistrement 0xD401'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 1
+variants: ['V102']
+
+params:
+  MP_D401:
+    bits: '1.7-1.0'
+    type: 'uint'

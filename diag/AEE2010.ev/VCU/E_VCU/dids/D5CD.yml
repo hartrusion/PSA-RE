@@ -1,0 +1,28 @@
+did: 0xD5CD
+name: 'DID_D5CD'
+alt_names: ['RDBI_RecordDataIdentifier_D5CD']
+display_name:
+  en: 'Data record 0xD5CD'
+  fr: 'Enregistrement 0xD5CD'
+kind: 'live'
+access: 'read'
+length: 2
+variants: ['V102']
+
+params:
+  MP_CONSIGNE_DE_TEMP_AIR_DERRIERE_EVAPOR:
+    bits: '1.7-2.0'
+    comment:
+      en: 'air temperature reference value behind the air conditioning evaporator of the heating - air conditioning unit'
+      fr: 'consigne de température d''air derrière l''évaporateur de réfrigération du groupe de chauffage - climatisation'
+      de: 'Sollwert Lufttemperatur hinter dem Klimaanlagenverdampfer der Gruppe Heizung - Klimaanlage'
+      es: 'consigna de temperatura del aire detrás del evaporador de refrigeración del grupo de calefacción - climatización'
+      it: 'valore di riferimento della temperatura dell''aria dietro l''evaporatore di refrigerazione del calcolatore riscaldamento / climatizzazione'
+      pl: 'wartość zadana temperatury powietrza za parownikiem klimatyzacji zespołu ogrzewania-klimatyzacji'
+      hu: 'a fűtő-/klímaegység párologtatója mögötti levegő-hőmérséklet előírt értéke'
+      pt: 'valor de referência da temperatura do ar atrás do evaporador de refrigeração da unidade de aquecimento/climatização'
+      ru: 'заданное значение температуры воздуха за испарителем кондиционера узла "отопитель - кондиционер"'
+      zh: '加热 - 空调单元的空调蒸发器后面的空气温度参考值'
+    type: 'sint'
+    factor: 0.0625
+    units: '°C'

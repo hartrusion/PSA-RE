@@ -1,0 +1,17 @@
+did: 0xD4E9
+name: 'DID_D4E9'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD4E9'
+  fr: 'Enregistrement 0xD4E9'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 2
+variants: ['V102']
+
+params:
+  MP_D4E9:
+    bits: '1.7-2.0'
+    type: 'uint'

@@ -1,0 +1,17 @@
+did: 0xD49D
+name: 'DID_D49D'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD49D'
+  fr: 'Enregistrement 0xD49D'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 2
+variants: ['V102']
+
+params:
+  MP_D49D:
+    bits: '1.7-2.0'
+    type: 'uint'

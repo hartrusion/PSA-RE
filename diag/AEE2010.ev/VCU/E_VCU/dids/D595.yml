@@ -1,0 +1,17 @@
+did: 0xD595
+name: 'DID_D595'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD595'
+  fr: 'Enregistrement 0xD595'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 2
+variants: ['V102']
+
+params:
+  MP_D595:
+    bits: '1.7-2.0'
+    type: 'uint'

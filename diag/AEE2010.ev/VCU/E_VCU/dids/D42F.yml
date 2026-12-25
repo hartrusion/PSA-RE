@@ -1,0 +1,48 @@
+did: 0xD42F
+name: 'DID_D42F'
+alt_names: ['RDBI_RecordDataIdentifier_D42F']
+display_name:
+  en: 'Data record 0xD42F'
+  fr: 'Enregistrement 0xD42F'
+kind: 'live'
+access: 'read'
+length: 1
+
+params:
+  MP_ETAT_ENTREE_ETAT_GMV:
+    bits: '1.7-1.0'
+    comment:
+      en: '"Fan assembly status" input status'
+      fr: 'Etat entrée "Etat groupe motoventilateur"'
+      de: 'Zustand Eingang "Zustand Kühlerventilatorgruppe"'
+      es: 'Estado entrada "Estado del grupo motoventilador"'
+      it: 'Stato entrata "Stato gruppo motoventilatore"'
+      pl: 'stan wejścia "Stan zespołu wentylatora chłodnicy"'
+      hu: '"Motorventillátor-egység állapota" bemenet állapot'
+      pt: 'Estado entrada "Estado grupo motoventilador"'
+      ru: 'Состояние входа "Состояние электровентилятора"'
+      zh: '“风扇总成状态”输入状态'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Low status'
+        fr: 'Etat bas'
+        de: 'Zustand unten'
+        es: 'Estado bajo'
+        it: 'Stato basso'
+        pl: 'Stan niski'
+        hu: 'Alacsony állapot'
+        pt: 'Estado baixo'
+        ru: 'Минимальное положение'
+        zh: '低状态'
+      0x01:
+        en: 'High status'
+        fr: 'Etat haut'
+        de: 'Zustand oben'
+        es: 'Estado alto'
+        it: 'Stato alto'
+        pl: 'Stan wysoki'
+        hu: 'MAgas állapot'
+        pt: 'Estado elevado'
+        ru: 'Верхнее положение'
+        zh: '高状态'

@@ -1,0 +1,55 @@
+did: 0xF196
+name: 'DID_F196'
+alt_names: ['ZF10', 'WDBI_RecordDataIdentifier_F196_TELEXX']
+display_name:
+  en: 'Data record 0xF196'
+  fr: 'Enregistrement 0xF196'
+comment:
+  en: 'ECUCalibrationIDentification'
+kind: 'identification'
+access: 'read-write'
+length: 16
+variants: ['V102']
+
+params:
+  CFG_000_VCU_REF_IDENT_ETAL:
+    bits: '1.7-10.0'
+    comment:
+      en: 'EOBD approval reference'
+      fr: 'référence homologation EOBD'
+      de: 'Homologations-Kennzeichen EOBD'
+      es: 'referencia homologación EOBD'
+      it: 'riferimento omologazione EOBD'
+      pl: 'referencja homologacji EOBD'
+      hu: 'EOBD hitelesítés cikkszáma'
+      pt: 'referência homologação EOBD'
+      ru: 'код сертификации Европейской системы бортовой диагностики (EOBD)'
+      zh: 'EOBD批准的参考值'
+    type: 'str'
+
+  RESERVE_14:
+    bits: '11.7-16.0'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'RESERVE_14_00'
+
+alternatives:
+  - note:
+      en: 'Other reading of the same bytes (both are given by the description data)'
+      fr: 'Autre lecture des mêmes octets (les deux sont données par les données de description)'
+    params:
+      ID_REFERENCE_HOMOLOGATION_EOBD:
+        bits: '1.7-10.0'
+        comment:
+          en: 'EOBD approval reference'
+          fr: 'référence homologation EOBD'
+          de: 'Homologations-Kennzeichen EOBD'
+          es: 'referencia homologación EOBD'
+          it: 'riferimento omologazione EOBD'
+          pl: 'referencja homologacji EOBD'
+          hu: 'EOBD hitelesítés cikkszáma'
+          pt: 'referência homologação EOBD'
+          ru: 'код сертификации Европейской системы бортовой диагностики (EOBD)'
+          zh: 'EOBD批准的参考值'
+        type: 'str'

@@ -1,0 +1,17 @@
+did: 0xD590
+name: 'DID_D590'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD590'
+  fr: 'Enregistrement 0xD590'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 2
+variants: ['V102']
+
+params:
+  MP_D590:
+    bits: '1.7-2.0'
+    type: 'uint'

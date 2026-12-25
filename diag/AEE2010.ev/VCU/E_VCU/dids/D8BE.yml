@@ -1,0 +1,17 @@
+did: 0xD8BE
+name: 'DID_D8BE'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD8BE'
+  fr: 'Enregistrement 0xD8BE'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 1
+variants: ['V102']
+
+params:
+  MP_D8BE:
+    bits: '1.7-1.0'
+    type: 'uint'

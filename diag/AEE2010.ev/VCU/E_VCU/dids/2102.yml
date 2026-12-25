@@ -1,0 +1,16 @@
+did: 0x2102
+name: 'DID_2102'
+alt_names: ['ZF4']
+display_name:
+  en: 'Data record 0x2102'
+  fr: 'Enregistrement 0x2102'
+comment:
+  en: 'ECUSerialNumberDataIdentifier'
+kind: 'other'
+access: 'read'
+length: 2
+
+params:
+  ID_TRACABILITE_BRIDAGE_VITESSE_VEHICULE:
+    bits: '2.7-2.0'
+    type: 'uint'
