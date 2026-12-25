@@ -1,0 +1,17 @@
+did: 0xD4B9
+name: 'DID_D4B9'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD4B9'
+  fr: 'Enregistrement 0xD4B9'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 4
+variants: ['MSB_BMU_CTE1_P2JO_V31']
+
+params:
+  MP_DID_D4B9:
+    bits: '1.7-4.0'
+    type: 'uint'

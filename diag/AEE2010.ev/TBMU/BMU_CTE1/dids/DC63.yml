@@ -1,0 +1,27 @@
+did: 0xDC63
+name: 'DID_DC63'
+alt_names: ['RDBI_RecordDataIdentifier_DC63']
+display_name:
+  en: 'Data record 0xDC63'
+  fr: 'Enregistrement 0xDC63'
+kind: 'live'
+access: 'read'
+length: 2
+
+params:
+  MP_RUERHV:
+    bits: '1.7-2.0'
+    comment:
+      en: 'TBTRUERHV'
+      fr: 'TBTRUERHV'
+      de: 'TBTRUERHV'
+      es: 'TBTRUERHV'
+      it: 'TBTRUERHV'
+      pl: 'TBTRUERHV'
+      hu: 'TBTRUERHV'
+      pt: 'TBTRUERHV'
+      ru: 'TBTRUERHV'
+      zh: 'TBTRUERHV'
+    type: 'uint'
+    factor: 0.10000000149011612
+    units: '%'

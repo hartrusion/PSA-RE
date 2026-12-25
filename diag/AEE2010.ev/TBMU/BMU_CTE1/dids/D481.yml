@@ -1,0 +1,16 @@
+did: 0xD481
+name: 'DID_D481'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD481'
+  fr: 'Enregistrement 0xD481'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 2
+
+params:
+  MP_DID_D481:
+    bits: '1.7-2.0'
+    type: 'uint'

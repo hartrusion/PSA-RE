@@ -1,0 +1,16 @@
+did: 0xD4B3
+name: 'DID_D4B3'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD4B3'
+  fr: 'Enregistrement 0xD4B3'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 1
+
+params:
+  MP_DID_D4B3:
+    bits: '1.7-1.0'
+    type: 'uint'

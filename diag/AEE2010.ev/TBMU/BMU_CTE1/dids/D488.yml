@@ -1,0 +1,16 @@
+did: 0xD488
+name: 'DID_D488'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD488'
+  fr: 'Enregistrement 0xD488'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 1
+
+params:
+  MP_DID_D488:
+    bits: '1.7-1.0'
+    type: 'uint'

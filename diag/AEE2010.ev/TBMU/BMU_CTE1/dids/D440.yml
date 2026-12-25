@@ -1,0 +1,2050 @@
+did: 0xD440
+name: 'DID_D440'
+alt_names: ['RDBI_RecordDataIdentifier_D440']
+display_name:
+  en: 'Data record 0xD440'
+  fr: 'Enregistrement 0xD440'
+kind: 'live'
+access: 'read'
+length: 240
+
+params:
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_1:
+    bits: '1.7-2.0'
+    comment:
+      en: 'Voltage of cell 1'
+      fr: 'Tension de la cellule 1'
+      de: 'Spannung der Zelle 1'
+      es: 'Tensión de la célula 1'
+      it: 'Tensione della cella 1'
+      pl: 'Napięcie ogniwa 1'
+      hu: 'A cella feszültsége 1'
+      pt: 'Tensão da célula 1'
+      ru: 'Напряжение банки 1'
+      zh: '电芯1的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_2:
+    bits: '3.7-4.0'
+    comment:
+      en: 'Voltage of cell 2'
+      fr: 'Tension de la cellule 2'
+      de: 'Spannung der Zelle 2'
+      es: 'Tensión de la célula 2'
+      it: 'Tensione della cella 2'
+      pl: 'Napięcie ogniwa 2'
+      hu: 'A cella feszültsége 2'
+      pt: 'Tensão da célula 2'
+      ru: 'Напряжение банки 2'
+      zh: '电芯2的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_3:
+    bits: '5.7-6.0'
+    comment:
+      en: 'Voltage of cell 3'
+      fr: 'Tension de la cellule 3'
+      de: 'Spannung der Zelle 3'
+      es: 'Tensión de la célula 3'
+      it: 'Tensione della cella 3'
+      pl: 'Napięcie ogniwa 3'
+      hu: 'A cella feszültsége 3'
+      pt: 'Tensão da célula 3'
+      ru: 'Напряжение банки 3'
+      zh: '电芯3的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_4:
+    bits: '7.7-8.0'
+    comment:
+      en: 'Voltage of cell 4'
+      fr: 'Tension de la cellule 4'
+      de: 'Spannung der Zelle 4'
+      es: 'Tensión de la célula 4'
+      it: 'Tensione della cella 4'
+      pl: 'Napięcie ogniwa 4'
+      hu: 'A cella feszültsége 4'
+      pt: 'Tensão da célula 4'
+      ru: 'Напряжение банки 4'
+      zh: '电芯4的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_5:
+    bits: '9.7-10.0'
+    comment:
+      en: 'Voltage of cell 5'
+      fr: 'Tension de la cellule 5'
+      de: 'Spannung der Zelle 5'
+      es: 'Tensión de la célula 5'
+      it: 'Tensione della cella 5'
+      pl: 'Napięcie ogniwa 5'
+      hu: 'A cella feszültsége 5'
+      pt: 'Tensão da célula 5'
+      ru: 'Напряжение банки 5'
+      zh: '电芯5的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_6:
+    bits: '11.7-12.0'
+    comment:
+      en: 'Voltage of cell 6'
+      fr: 'Tension de la cellule 6'
+      de: 'Spannung der Zelle 6'
+      es: 'Tensión de la célula 6'
+      it: 'Tensione della cella 6'
+      pl: 'Napięcie ogniwa 6'
+      hu: 'A cella feszültsége 6'
+      pt: 'Tensão da célula 6'
+      ru: 'Напряжение банки 6'
+      zh: '电芯6的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_7:
+    bits: '13.7-14.0'
+    comment:
+      en: 'Voltage of cell 7'
+      fr: 'Tension de la cellule 7'
+      de: 'Spannung der Zelle 7'
+      es: 'Tensión de la célula 7'
+      it: 'Tensione della cella 7'
+      pl: 'Napięcie ogniwa 7'
+      hu: 'A cella feszültsége 7'
+      pt: 'Tensão da célula 7'
+      ru: 'Напряжение банки 7'
+      zh: '电芯7的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_8:
+    bits: '15.7-16.0'
+    comment:
+      en: 'Voltage of cell 8'
+      fr: 'Tension de la cellule 8'
+      de: 'Spannung der Zelle 8'
+      es: 'Tensión de la célula 8'
+      it: 'Tensione della cella 8'
+      pl: 'Napięcie ogniwa 8'
+      hu: 'A cella feszültsége 8'
+      pt: 'Tensão da célula 8'
+      ru: 'Напряжение банки 8'
+      zh: '电芯8的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_9:
+    bits: '17.7-18.0'
+    comment:
+      en: 'Voltage of cell 9'
+      fr: 'Tension de la cellule 9'
+      de: 'Spannung der Zelle 9'
+      es: 'Tensión de la célula 9'
+      it: 'Tensione della cella 9'
+      pl: 'Napięcie ogniwa 9'
+      hu: 'A cella feszültsége 9'
+      pt: 'Tensão da célula 9'
+      ru: 'Напряжение банки 9'
+      zh: '电芯9的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_10:
+    bits: '19.7-20.0'
+    comment:
+      en: 'Voltage of cell 10'
+      fr: 'Tension de la cellule 10'
+      de: 'Spannung der Zelle 10'
+      es: 'Tensión de la célula 10'
+      it: 'Tensione della cella 10'
+      pl: 'Napięcie ogniwa 10'
+      hu: 'A cella feszültsége 10'
+      pt: 'Tensão da célula 10'
+      ru: 'Напряжение банки 10'
+      zh: '电芯10的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_11:
+    bits: '21.7-22.0'
+    comment:
+      en: 'Voltage of cell 11'
+      fr: 'Tension de la cellule 11'
+      de: 'Spannung der Zelle 11'
+      es: 'Tensión de la célula 11'
+      it: 'Tensione della cella 11'
+      pl: 'Napięcie ogniwa 11'
+      hu: 'A cella feszültsége 11'
+      pt: 'Tensão da célula 11'
+      ru: 'Напряжение банки 11'
+      zh: '电芯11的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_12:
+    bits: '23.7-24.0'
+    comment:
+      en: 'Voltage of cell 12'
+      fr: 'Tension de la cellule 12'
+      de: 'Spannung der Zelle 12'
+      es: 'Tensión de la célula 12'
+      it: 'Tensione della cella 12'
+      pl: 'Napięcie ogniwa 12'
+      hu: 'A cella feszültsége 12'
+      pt: 'Tensão da célula 12'
+      ru: 'Напряжение банки 12'
+      zh: '电芯12的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_13:
+    bits: '25.7-26.0'
+    comment:
+      en: 'Voltage of cell 13'
+      fr: 'Tension de la cellule 13'
+      de: 'Spannung der Zelle 13'
+      es: 'Tensión de la célula 13'
+      it: 'Tensione della cella 13'
+      pl: 'Napięcie ogniwa 13'
+      hu: 'A cella feszültsége 13'
+      pt: 'Tensão da célula 13'
+      ru: 'Напряжение банки 13'
+      zh: '电芯13的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_14:
+    bits: '27.7-28.0'
+    comment:
+      en: 'Voltage of cell 14'
+      fr: 'Tension de la cellule 14'
+      de: 'Spannung der Zelle 14'
+      es: 'Tensión de la célula 14'
+      it: 'Tensione della cella 14'
+      pl: 'Napięcie ogniwa 14'
+      hu: 'A cella feszültsége 14'
+      pt: 'Tensão da célula 14'
+      ru: 'Напряжение банки 14'
+      zh: '电芯14的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_15:
+    bits: '29.7-30.0'
+    comment:
+      en: 'Voltage of cell 15'
+      fr: 'Tension de la cellule 15'
+      de: 'Spannung der Zelle 15'
+      es: 'Tensión de la célula 15'
+      it: 'Tensione della cella 15'
+      pl: 'Napięcie ogniwa 15'
+      hu: 'A cella feszültsége 15'
+      pt: 'Tensão da célula 15'
+      ru: 'Напряжение банки 15'
+      zh: '电芯15的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_16:
+    bits: '31.7-32.0'
+    comment:
+      en: 'Voltage of cell 16'
+      fr: 'Tension de la cellule 16'
+      de: 'Spannung der Zelle 16'
+      es: 'Tensión de la célula 16'
+      it: 'Tensione della cella 16'
+      pl: 'Napięcie ogniwa 16'
+      hu: 'A cella feszültsége 16'
+      pt: 'Tensão da célula 16'
+      ru: 'Напряжение банки 16'
+      zh: '电芯16的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_17:
+    bits: '33.7-34.0'
+    comment:
+      en: 'Voltage of cell 17'
+      fr: 'Tension de la cellule 17'
+      de: 'Spannung der Zelle 17'
+      es: 'Tensión de la célula 17'
+      it: 'Tensione della cella 17'
+      pl: 'Napięcie ogniwa 17'
+      hu: 'A cella feszültsége 17'
+      pt: 'Tensão da célula 17'
+      ru: 'Напряжение банки 17'
+      zh: '电芯17的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_18:
+    bits: '35.7-36.0'
+    comment:
+      en: 'Voltage of cell 18'
+      fr: 'Tension de la cellule 18'
+      de: 'Spannung der Zelle 18'
+      es: 'Tensión de la célula 18'
+      it: 'Tensione della cella 18'
+      pl: 'Napięcie ogniwa 18'
+      hu: 'A cella feszültsége 18'
+      pt: 'Tensão da célula 18'
+      ru: 'Напряжение банки 18'
+      zh: '电芯18的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_19:
+    bits: '37.7-38.0'
+    comment:
+      en: 'Voltage of cell 19'
+      fr: 'Tension de la cellule 19'
+      de: 'Spannung der Zelle 19'
+      es: 'Tensión de la célula 19'
+      it: 'Tensione della cella 19'
+      pl: 'Napięcie ogniwa 19'
+      hu: 'A cella feszültsége 19'
+      pt: 'Tensão da célula 19'
+      ru: 'Напряжение банки 19'
+      zh: '电芯19的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_20:
+    bits: '39.7-40.0'
+    comment:
+      en: 'Voltage of cell 20'
+      fr: 'Tension de la cellule 20'
+      de: 'Spannung der Zelle 20'
+      es: 'Tensión de la célula 20'
+      it: 'Tensione della cella 20'
+      pl: 'Napięcie ogniwa 20'
+      hu: 'A cella feszültsége 20'
+      pt: 'Tensão da célula 20'
+      ru: 'Напряжение банки 20'
+      zh: '电芯20的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_21:
+    bits: '41.7-42.0'
+    comment:
+      en: 'Voltage of cell 21'
+      fr: 'Tension de la cellule 21'
+      de: 'Spannung der Zelle 21'
+      es: 'Tensión de la célula 21'
+      it: 'Tensione della cella 21'
+      pl: 'Napięcie ogniwa 21'
+      hu: 'A cella feszültsége 21'
+      pt: 'Tensão da célula 21'
+      ru: 'Напряжение банки 21'
+      zh: '电芯21的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_22:
+    bits: '43.7-44.0'
+    comment:
+      en: 'Voltage of cell 22'
+      fr: 'Tension de la cellule 22'
+      de: 'Spannung der Zelle 22'
+      es: 'Tensión de la célula 22'
+      it: 'Tensione della cella 22'
+      pl: 'Napięcie ogniwa 22'
+      hu: 'A cella feszültsége 22'
+      pt: 'Tensão da célula 22'
+      ru: 'Напряжение банки 22'
+      zh: '电芯22的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_23:
+    bits: '45.7-46.0'
+    comment:
+      en: 'Voltage of cell 23'
+      fr: 'Tension de la cellule 23'
+      de: 'Spannung der Zelle 23'
+      es: 'Tensión de la célula 23'
+      it: 'Tensione della cella 23'
+      pl: 'Napięcie ogniwa 23'
+      hu: 'A cella feszültsége 23'
+      pt: 'Tensão da célula 23'
+      ru: 'Напряжение банки 23'
+      zh: '电芯23的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_24:
+    bits: '47.7-48.0'
+    comment:
+      en: 'Voltage of cell 24'
+      fr: 'Tension de la cellule 24'
+      de: 'Spannung der Zelle 24'
+      es: 'Tensión de la célula 24'
+      it: 'Tensione della cella 24'
+      pl: 'Napięcie ogniwa 24'
+      hu: 'A cella feszültsége 24'
+      pt: 'Tensão da célula 24'
+      ru: 'Напряжение банки 24'
+      zh: '电芯24的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_25:
+    bits: '49.7-50.0'
+    comment:
+      en: 'Voltage of cell 25'
+      fr: 'Tension de la cellule 25'
+      de: 'Spannung der Zelle 25'
+      es: 'Tensión de la célula 25'
+      it: 'Tensione della cella 25'
+      pl: 'Napięcie ogniwa 25'
+      hu: 'A cella feszültsége 25'
+      pt: 'Tensão da célula 25'
+      ru: 'Напряжение банки 25'
+      zh: '电芯25的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_26:
+    bits: '51.7-52.0'
+    comment:
+      en: 'Voltage of cell 26'
+      fr: 'Tension de la cellule 26'
+      de: 'Spannung der Zelle 26'
+      es: 'Tensión de la célula 26'
+      it: 'Tensione della cella 26'
+      pl: 'Napięcie ogniwa 26'
+      hu: 'A cella feszültsége 26'
+      pt: 'Tensão da célula 26'
+      ru: 'Напряжение банки 26'
+      zh: '电芯26的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_27:
+    bits: '53.7-54.0'
+    comment:
+      en: 'Voltage of cell 27'
+      fr: 'Tension de la cellule 27'
+      de: 'Spannung der Zelle 27'
+      es: 'Tensión de la célula 27'
+      it: 'Tensione della cella 27'
+      pl: 'Napięcie ogniwa 27'
+      hu: 'A cella feszültsége 27'
+      pt: 'Tensão da célula 27'
+      ru: 'Напряжение банки 27'
+      zh: '电芯27的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_28:
+    bits: '55.7-56.0'
+    comment:
+      en: 'Voltage of cell 28'
+      fr: 'Tension de la cellule 28'
+      de: 'Spannung der Zelle 28'
+      es: 'Tensión de la célula 28'
+      it: 'Tensione della cella 28'
+      pl: 'Napięcie ogniwa 28'
+      hu: 'A cella feszültsége 28'
+      pt: 'Tensão da célula 28'
+      ru: 'Напряжение банки 28'
+      zh: '电芯28的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_29:
+    bits: '57.7-58.0'
+    comment:
+      en: 'Voltage of cell 29'
+      fr: 'Tension de la cellule 29'
+      de: 'Spannung der Zelle 29'
+      es: 'Tensión de la célula 29'
+      it: 'Tensione della cella 29'
+      pl: 'Napięcie ogniwa 29'
+      hu: 'A cella feszültsége 29'
+      pt: 'Tensão da célula 29'
+      ru: 'Напряжение банки 29'
+      zh: '电芯29的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_30:
+    bits: '59.7-60.0'
+    comment:
+      en: 'Voltage of cell 30'
+      fr: 'Tension de la cellule 30'
+      de: 'Spannung der Zelle 30'
+      es: 'Tensión de la célula 30'
+      it: 'Tensione della cella 30'
+      pl: 'Napięcie ogniwa 30'
+      hu: 'A cella feszültsége 30'
+      pt: 'Tensão da célula 30'
+      ru: 'Напряжение банки 30'
+      zh: '电芯30的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_31:
+    bits: '61.7-62.0'
+    comment:
+      en: 'Voltage of cell 31'
+      fr: 'Tension de la cellule 31'
+      de: 'Spannung der Zelle 31'
+      es: 'Tensión de la célula 31'
+      it: 'Tensione della cella 31'
+      pl: 'Napięcie ogniwa 31'
+      hu: 'A cella feszültsége 31'
+      pt: 'Tensão da célula 31'
+      ru: 'Напряжение банки 31'
+      zh: '电芯31的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_32:
+    bits: '63.7-64.0'
+    comment:
+      en: 'Voltage of cell 32'
+      fr: 'Tension de la cellule 32'
+      de: 'Spannung der Zelle 32'
+      es: 'Tensión de la célula 32'
+      it: 'Tensione della cella 32'
+      pl: 'Napięcie ogniwa 32'
+      hu: 'A cella feszültsége 32'
+      pt: 'Tensão da célula 32'
+      ru: 'Напряжение банки 32'
+      zh: '电芯32的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_33:
+    bits: '65.7-66.0'
+    comment:
+      en: 'Voltage of cell 33'
+      fr: 'Tension de la cellule 33'
+      de: 'Spannung der Zelle 33'
+      es: 'Tensión de la célula 33'
+      it: 'Tensione della cella 33'
+      pl: 'Napięcie ogniwa 33'
+      hu: 'A cella feszültsége 33'
+      pt: 'Tensão da célula 33'
+      ru: 'Напряжение банки 33'
+      zh: '电芯33的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_34:
+    bits: '67.7-68.0'
+    comment:
+      en: 'Voltage of cell 34'
+      fr: 'Tension de la cellule 34'
+      de: 'Spannung der Zelle 34'
+      es: 'Tensión de la célula 34'
+      it: 'Tensione della cella 34'
+      pl: 'Napięcie ogniwa 34'
+      hu: 'A cella feszültsége 34'
+      pt: 'Tensão da célula 34'
+      ru: 'Напряжение банки 34'
+      zh: '电芯34的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_35:
+    bits: '69.7-70.0'
+    comment:
+      en: 'Voltage of cell 35'
+      fr: 'Tension de la cellule 35'
+      de: 'Spannung der Zelle 35'
+      es: 'Tensión de la célula 35'
+      it: 'Tensione della cella 35'
+      pl: 'Napięcie ogniwa 35'
+      hu: 'A cella feszültsége 35'
+      pt: 'Tensão da célula 35'
+      ru: 'Напряжение банки 35'
+      zh: '电芯35的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_36:
+    bits: '71.7-72.0'
+    comment:
+      en: 'Voltage of cell 36'
+      fr: 'Tension de la cellule 36'
+      de: 'Spannung der Zelle 36'
+      es: 'Tensión de la célula 36'
+      it: 'Tensione della cella 36'
+      pl: 'Napięcie ogniwa 36'
+      hu: 'A cella feszültsége 36'
+      pt: 'Tensão da célula 36'
+      ru: 'Напряжение банки 36'
+      zh: '电芯36的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_37:
+    bits: '73.7-74.0'
+    comment:
+      en: 'Voltage of cell 37'
+      fr: 'Tension de la cellule 37'
+      de: 'Spannung der Zelle 37'
+      es: 'Tensión de la célula 37'
+      it: 'Tensione della cella 37'
+      pl: 'Napięcie ogniwa 37'
+      hu: 'A cella feszültsége 37'
+      pt: 'Tensão da célula 37'
+      ru: 'Напряжение банки 37'
+      zh: '电芯37的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_38:
+    bits: '75.7-76.0'
+    comment:
+      en: 'Voltage of cell 38'
+      fr: 'Tension de la cellule 38'
+      de: 'Spannung der Zelle 38'
+      es: 'Tensión de la célula 38'
+      it: 'Tensione della cella 38'
+      pl: 'Napięcie ogniwa 38'
+      hu: 'A cella feszültsége 38'
+      pt: 'Tensão da célula 38'
+      ru: 'Напряжение банки 38'
+      zh: '电芯38的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_39:
+    bits: '77.7-78.0'
+    comment:
+      en: 'Voltage of cell 39'
+      fr: 'Tension de la cellule 39'
+      de: 'Spannung der Zelle 39'
+      es: 'Tensión de la célula 39'
+      it: 'Tensione della cella 39'
+      pl: 'Napięcie ogniwa 39'
+      hu: 'A cella feszültsége 39'
+      pt: 'Tensão da célula 39'
+      ru: 'Напряжение банки 39'
+      zh: '电芯39的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_40:
+    bits: '79.7-80.0'
+    comment:
+      en: 'Voltage of cell 40'
+      fr: 'Tension de la cellule 40'
+      de: 'Spannung der Zelle 40'
+      es: 'Tensión de la célula 40'
+      it: 'Tensione della cella 40'
+      pl: 'Napięcie ogniwa 40'
+      hu: 'A cella feszültsége 40'
+      pt: 'Tensão da célula 40'
+      ru: 'Напряжение банки 40'
+      zh: '电芯40的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_41:
+    bits: '81.7-82.0'
+    comment:
+      en: 'Voltage of cell 41'
+      fr: 'Tension de la cellule 41'
+      de: 'Spannung der Zelle 41'
+      es: 'Tensión de la célula 41'
+      it: 'Tensione della cella 41'
+      pl: 'Napięcie ogniwa 41'
+      hu: 'A cella feszültsége 41'
+      pt: 'Tensão da célula 41'
+      ru: 'Напряжение банки 41'
+      zh: '电芯41的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_42:
+    bits: '83.7-84.0'
+    comment:
+      en: 'Voltage of cell 42'
+      fr: 'Tension de la cellule 42'
+      de: 'Spannung der Zelle 42'
+      es: 'Tensión de la célula 42'
+      it: 'Tensione della cella 42'
+      pl: 'Napięcie ogniwa 42'
+      hu: 'A cella feszültsége 42'
+      pt: 'Tensão da célula 42'
+      ru: 'Напряжение банки 42'
+      zh: '电芯42的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_43:
+    bits: '85.7-86.0'
+    comment:
+      en: 'Voltage of cell 43'
+      fr: 'Tension de la cellule 43'
+      de: 'Spannung der Zelle 43'
+      es: 'Tensión de la célula 43'
+      it: 'Tensione della cella 43'
+      pl: 'Napięcie ogniwa 43'
+      hu: 'A cella feszültsége 43'
+      pt: 'Tensão da célula 43'
+      ru: 'Напряжение банки 43'
+      zh: '电芯43的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_44:
+    bits: '87.7-88.0'
+    comment:
+      en: 'Voltage of cell 44'
+      fr: 'Tension de la cellule 44'
+      de: 'Spannung der Zelle 44'
+      es: 'Tensión de la célula 44'
+      it: 'Tensione della cella 44'
+      pl: 'Napięcie ogniwa 44'
+      hu: 'A cella feszültsége 44'
+      pt: 'Tensão da célula 44'
+      ru: 'Напряжение банки 44'
+      zh: '电芯44的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_45:
+    bits: '89.7-90.0'
+    comment:
+      en: 'Voltage of cell 45'
+      fr: 'Tension de la cellule 45'
+      de: 'Spannung der Zelle 45'
+      es: 'Tensión de la célula 45'
+      it: 'Tensione della cella 45'
+      pl: 'Napięcie ogniwa 45'
+      hu: 'A cella feszültsége 45'
+      pt: 'Tensão da célula 45'
+      ru: 'Напряжение банки 45'
+      zh: '电芯45的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_46:
+    bits: '91.7-92.0'
+    comment:
+      en: 'Voltage of cell 46'
+      fr: 'Tension de la cellule 46'
+      de: 'Spannung der Zelle 46'
+      es: 'Tensión de la célula 46'
+      it: 'Tensione della cella 46'
+      pl: 'Napięcie ogniwa 46'
+      hu: 'A cella feszültsége 46'
+      pt: 'Tensão da célula 46'
+      ru: 'Напряжение банки 46'
+      zh: '电芯46的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_47:
+    bits: '93.7-94.0'
+    comment:
+      en: 'Voltage of cell 47'
+      fr: 'Tension de la cellule 47'
+      de: 'Spannung der Zelle 47'
+      es: 'Tensión de la célula 47'
+      it: 'Tensione della cella 47'
+      pl: 'Napięcie ogniwa 47'
+      hu: 'A cella feszültsége 47'
+      pt: 'Tensão da célula 47'
+      ru: 'Напряжение банки 47'
+      zh: '电芯47的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_48:
+    bits: '95.7-96.0'
+    comment:
+      en: 'Voltage of cell 48'
+      fr: 'Tension de la cellule 48'
+      de: 'Spannung der Zelle 48'
+      es: 'Tensión de la célula 48'
+      it: 'Tensione della cella 48'
+      pl: 'Napięcie ogniwa 48'
+      hu: 'A cella feszültsége 48'
+      pt: 'Tensão da célula 48'
+      ru: 'Напряжение банки 48'
+      zh: '电芯48的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_49:
+    bits: '97.7-98.0'
+    comment:
+      en: 'Voltage of cell 49'
+      fr: 'Tension de la cellule 49'
+      de: 'Spannung der Zelle 49'
+      es: 'Tensión de la célula 49'
+      it: 'Tensione della cella 49'
+      pl: 'Napięcie ogniwa 49'
+      hu: 'A cella feszültsége 49'
+      pt: 'Tensão da célula 49'
+      ru: 'Напряжение банки 49'
+      zh: '电芯49的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_50:
+    bits: '99.7-100.0'
+    comment:
+      en: 'Voltage of cell 50'
+      fr: 'Tension de la cellule 50'
+      de: 'Spannung der Zelle 50'
+      es: 'Tensión de la célula 50'
+      it: 'Tensione della cella 50'
+      pl: 'Napięcie ogniwa 50'
+      hu: 'A cella feszültsége 50'
+      pt: 'Tensão da célula 50'
+      ru: 'Напряжение банки 50'
+      zh: '电芯50的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_51:
+    bits: '101.7-102.0'
+    comment:
+      en: 'Voltage of cell 51'
+      fr: 'Tension de la cellule 51'
+      de: 'Spannung der Zelle 51'
+      es: 'Tensión de la célula 51'
+      it: 'Tensione della cella 51'
+      pl: 'Napięcie ogniwa 51'
+      hu: 'A cella feszültsége 51'
+      pt: 'Tensão da célula 51'
+      ru: 'Напряжение банки 51'
+      zh: '电芯51的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_52:
+    bits: '103.7-104.0'
+    comment:
+      en: 'Voltage of cell 52'
+      fr: 'Tension de la cellule 52'
+      de: 'Spannung der Zelle 52'
+      es: 'Tensión de la célula 52'
+      it: 'Tensione della cella 52'
+      pl: 'Napięcie ogniwa 52'
+      hu: 'A cella feszültsége 52'
+      pt: 'Tensão da célula 52'
+      ru: 'Напряжение банки 52'
+      zh: '电芯52的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_53:
+    bits: '105.7-106.0'
+    comment:
+      en: 'Voltage of cell 53'
+      fr: 'Tension de la cellule 53'
+      de: 'Spannung der Zelle 53'
+      es: 'Tensión de la célula 53'
+      it: 'Tensione della cella 53'
+      pl: 'Napięcie ogniwa 53'
+      hu: 'A cella feszültsége 53'
+      pt: 'Tensão da célula 53'
+      ru: 'Напряжение банки 53'
+      zh: '电芯53的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_54:
+    bits: '107.7-108.0'
+    comment:
+      en: 'Voltage of cell 54'
+      fr: 'Tension de la cellule 54'
+      de: 'Spannung der Zelle 54'
+      es: 'Tensión de la célula 54'
+      it: 'Tensione della cella 54'
+      pl: 'Napięcie ogniwa 54'
+      hu: 'A cella feszültsége 54'
+      pt: 'Tensão da célula 54'
+      ru: 'Напряжение банки 54'
+      zh: '电芯54的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_55:
+    bits: '109.7-110.0'
+    comment:
+      en: 'Voltage of cell 55'
+      fr: 'Tension de la cellule 55'
+      de: 'Spannung der Zelle 55'
+      es: 'Tensión de la célula 55'
+      it: 'Tensione della cella 55'
+      pl: 'Napięcie ogniwa 55'
+      hu: 'A cella feszültsége 55'
+      pt: 'Tensão da célula 55'
+      ru: 'Напряжение банки 55'
+      zh: '电芯55的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_56:
+    bits: '111.7-112.0'
+    comment:
+      en: 'Voltage of cell 56'
+      fr: 'Tension de la cellule 56'
+      de: 'Spannung der Zelle 56'
+      es: 'Tensión de la célula 56'
+      it: 'Tensione della cella 56'
+      pl: 'Napięcie ogniwa 56'
+      hu: 'A cella feszültsége 56'
+      pt: 'Tensão da célula 56'
+      ru: 'Напряжение банки 56'
+      zh: '电芯56的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_57:
+    bits: '113.7-114.0'
+    comment:
+      en: 'Voltage of cell 57'
+      fr: 'Tension de la cellule 57'
+      de: 'Spannung der Zelle 57'
+      es: 'Tensión de la célula 57'
+      it: 'Tensione della cella 57'
+      pl: 'Napięcie ogniwa 57'
+      hu: 'A cella feszültsége 57'
+      pt: 'Tensão da célula 57'
+      ru: 'Напряжение банки 57'
+      zh: '电芯57的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_58:
+    bits: '115.7-116.0'
+    comment:
+      en: 'Voltage of cell 58'
+      fr: 'Tension de la cellule 58'
+      de: 'Spannung der Zelle 58'
+      es: 'Tensión de la célula 58'
+      it: 'Tensione della cella 58'
+      pl: 'Napięcie ogniwa 58'
+      hu: 'A cella feszültsége 58'
+      pt: 'Tensão da célula 58'
+      ru: 'Напряжение банки 58'
+      zh: '电芯58的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_59:
+    bits: '117.7-118.0'
+    comment:
+      en: 'Voltage of cell 59'
+      fr: 'Tension de la cellule 59'
+      de: 'Spannung der Zelle 59'
+      es: 'Tensión de la célula 59'
+      it: 'Tensione della cella 59'
+      pl: 'Napięcie ogniwa 59'
+      hu: 'A cella feszültsége 59'
+      pt: 'Tensão da célula 59'
+      ru: 'Напряжение банки 59'
+      zh: '电芯59的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_60:
+    bits: '119.7-120.0'
+    comment:
+      en: 'Voltage of cell 60'
+      fr: 'Tension de la cellule 60'
+      de: 'Spannung der Zelle 60'
+      es: 'Tensión de la célula 60'
+      it: 'Tensione della cella 60'
+      pl: 'Napięcie ogniwa 60'
+      hu: 'A cella feszültsége 60'
+      pt: 'Tensão da célula 60'
+      ru: 'Напряжение банки 60'
+      zh: '电芯60的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_61:
+    bits: '121.7-122.0'
+    comment:
+      en: 'Voltage of cell 61'
+      fr: 'Tension de la cellule 61'
+      de: 'Spannung der Zelle 61'
+      es: 'Tensión de la célula 61'
+      it: 'Tensione della cella 61'
+      pl: 'Napięcie ogniwa 61'
+      hu: 'A cella feszültsége 61'
+      pt: 'Tensão da célula 61'
+      ru: 'Напряжение банки 61'
+      zh: '电芯61的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_62:
+    bits: '123.7-124.0'
+    comment:
+      en: 'Voltage of cell 62'
+      fr: 'Tension de la cellule 62'
+      de: 'Spannung der Zelle 62'
+      es: 'Tensión de la célula 62'
+      it: 'Tensione della cella 62'
+      pl: 'Napięcie ogniwa 62'
+      hu: 'A cella feszültsége 62'
+      pt: 'Tensão da célula 62'
+      ru: 'Напряжение банки 62'
+      zh: '电芯62的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_63:
+    bits: '125.7-126.0'
+    comment:
+      en: 'Voltage of cell 63'
+      fr: 'Tension de la cellule 63'
+      de: 'Spannung der Zelle 63'
+      es: 'Tensión de la célula 63'
+      it: 'Tensione della cella 63'
+      pl: 'Napięcie ogniwa 63'
+      hu: 'A cella feszültsége 63'
+      pt: 'Tensão da célula 63'
+      ru: 'Напряжение банки 63'
+      zh: '电芯63的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_64:
+    bits: '127.7-128.0'
+    comment:
+      en: 'Voltage of cell 64'
+      fr: 'Tension de la cellule 64'
+      de: 'Spannung der Zelle 64'
+      es: 'Tensión de la célula 64'
+      it: 'Tensione della cella 64'
+      pl: 'Napięcie ogniwa 64'
+      hu: 'A cella feszültsége 64'
+      pt: 'Tensão da célula 64'
+      ru: 'Напряжение банки 64'
+      zh: '电芯64的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_65:
+    bits: '129.7-130.0'
+    comment:
+      en: 'Voltage of cell 65'
+      fr: 'Tension de la cellule 65'
+      de: 'Spannung der Zelle 65'
+      es: 'Tensión de la célula 65'
+      it: 'Tensione della cella 65'
+      pl: 'Napięcie ogniwa 65'
+      hu: 'A cella feszültsége 65'
+      pt: 'Tensão da célula 65'
+      ru: 'Напряжение банки 65'
+      zh: '电芯65的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_66:
+    bits: '131.7-132.0'
+    comment:
+      en: 'Voltage of cell 66'
+      fr: 'Tension de la cellule 66'
+      de: 'Spannung der Zelle 66'
+      es: 'Tensión de la célula 66'
+      it: 'Tensione della cella 66'
+      pl: 'Napięcie ogniwa 66'
+      hu: 'A cella feszültsége 66'
+      pt: 'Tensão da célula 66'
+      ru: 'Напряжение банки 66'
+      zh: '电芯66的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_67:
+    bits: '133.7-134.0'
+    comment:
+      en: 'Voltage of cell 67'
+      fr: 'Tension de la cellule 67'
+      de: 'Spannung der Zelle 67'
+      es: 'Tensión de la célula 67'
+      it: 'Tensione della cella 67'
+      pl: 'Napięcie ogniwa 67'
+      hu: 'A cella feszültsége 67'
+      pt: 'Tensão da célula 67'
+      ru: 'Напряжение банки 67'
+      zh: '电芯67的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_68:
+    bits: '135.7-136.0'
+    comment:
+      en: 'Voltage of cell 68'
+      fr: 'Tension de la cellule 68'
+      de: 'Spannung der Zelle 68'
+      es: 'Tensión de la célula 68'
+      it: 'Tensione della cella 68'
+      pl: 'Napięcie ogniwa 68'
+      hu: 'A cella feszültsége 68'
+      pt: 'Tensão da célula 68'
+      ru: 'Напряжение банки 68'
+      zh: '电芯68的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_69:
+    bits: '137.7-138.0'
+    comment:
+      en: 'Voltage of cell 69'
+      fr: 'Tension de la cellule 69'
+      de: 'Spannung der Zelle 69'
+      es: 'Tensión de la célula 69'
+      it: 'Tensione della cella 69'
+      pl: 'Napięcie ogniwa 69'
+      hu: 'A cella feszültsége 69'
+      pt: 'Tensão da célula 69'
+      ru: 'Напряжение банки 69'
+      zh: '电芯69的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_70:
+    bits: '139.7-140.0'
+    comment:
+      en: 'Voltage of cell 70'
+      fr: 'Tension de la cellule 70'
+      de: 'Spannung der Zelle 70'
+      es: 'Tensión de la célula 70'
+      it: 'Tensione della cella 70'
+      pl: 'Napięcie ogniwa 70'
+      hu: 'A cella feszültsége 70'
+      pt: 'Tensão da célula 70'
+      ru: 'Напряжение банки 70'
+      zh: '电芯70的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_71:
+    bits: '141.7-142.0'
+    comment:
+      en: 'Voltage of cell 71'
+      fr: 'Tension de la cellule 71'
+      de: 'Spannung der Zelle 71'
+      es: 'Tensión de la célula 71'
+      it: 'Tensione della cella 71'
+      pl: 'Napięcie ogniwa 71'
+      hu: 'A cella feszültsége 71'
+      pt: 'Tensão da célula 71'
+      ru: 'Напряжение банки 71'
+      zh: '电芯71的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_72:
+    bits: '143.7-144.0'
+    comment:
+      en: 'Voltage of cell 72'
+      fr: 'Tension de la cellule 72'
+      de: 'Spannung der Zelle 72'
+      es: 'Tensión de la célula 72'
+      it: 'Tensione della cella 72'
+      pl: 'Napięcie ogniwa 72'
+      hu: 'A cella feszültsége 72'
+      pt: 'Tensão da célula 72'
+      ru: 'Напряжение банки 72'
+      zh: '电芯72的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_73:
+    bits: '145.7-146.0'
+    comment:
+      en: 'Voltage of cell 73'
+      fr: 'Tension de la cellule 73'
+      de: 'Spannung der Zelle 73'
+      es: 'Tensión de la célula 73'
+      it: 'Tensione della cella 73'
+      pl: 'Napięcie ogniwa 73'
+      hu: 'A cella feszültsége 73'
+      pt: 'Tensão da célula 73'
+      ru: 'Напряжение банки 73'
+      zh: '电芯73的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_74:
+    bits: '147.7-148.0'
+    comment:
+      en: 'Voltage of cell 74'
+      fr: 'Tension de la cellule 74'
+      de: 'Spannung der Zelle 74'
+      es: 'Tensión de la célula 74'
+      it: 'Tensione della cella 74'
+      pl: 'Napięcie ogniwa 74'
+      hu: 'A cella feszültsége 74'
+      pt: 'Tensão da célula 74'
+      ru: 'Напряжение банки 74'
+      zh: '电芯74的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_75:
+    bits: '149.7-150.0'
+    comment:
+      en: 'Voltage of cell 75'
+      fr: 'Tension de la cellule 75'
+      de: 'Spannung der Zelle 75'
+      es: 'Tensión de la célula 75'
+      it: 'Tensione della cella 75'
+      pl: 'Napięcie ogniwa 75'
+      hu: 'A cella feszültsége 75'
+      pt: 'Tensão da célula 75'
+      ru: 'Напряжение банки 75'
+      zh: '电芯75的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_76:
+    bits: '151.7-152.0'
+    comment:
+      en: 'Voltage of cell 76'
+      fr: 'Tension de la cellule 76'
+      de: 'Spannung der Zelle 76'
+      es: 'Tensión de la célula 76'
+      it: 'Tensione della cella 76'
+      pl: 'Napięcie ogniwa 76'
+      hu: 'A cella feszültsége 76'
+      pt: 'Tensão da célula 76'
+      ru: 'Напряжение банки 76'
+      zh: '电芯76的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_77:
+    bits: '153.7-154.0'
+    comment:
+      en: 'Voltage of cell 77'
+      fr: 'Tension de la cellule 77'
+      de: 'Spannung der Zelle 77'
+      es: 'Tensión de la célula 77'
+      it: 'Tensione della cella 77'
+      pl: 'Napięcie ogniwa 77'
+      hu: 'A cella feszültsége 77'
+      pt: 'Tensão da célula 77'
+      ru: 'Напряжение банки 77'
+      zh: '电芯77的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_78:
+    bits: '155.7-156.0'
+    comment:
+      en: 'Voltage of cell 78'
+      fr: 'Tension de la cellule 78'
+      de: 'Spannung der Zelle 78'
+      es: 'Tensión de la célula 78'
+      it: 'Tensione della cella 78'
+      pl: 'Napięcie ogniwa 78'
+      hu: 'A cella feszültsége 78'
+      pt: 'Tensão da célula 78'
+      ru: 'Напряжение банки 78'
+      zh: '电芯78的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_79:
+    bits: '157.7-158.0'
+    comment:
+      en: 'Voltage of cell 79'
+      fr: 'Tension de la cellule 79'
+      de: 'Spannung der Zelle 79'
+      es: 'Tensión de la célula 79'
+      it: 'Tensione della cella 79'
+      pl: 'Napięcie ogniwa 79'
+      hu: 'A cella feszültsége 79'
+      pt: 'Tensão da célula 79'
+      ru: 'Напряжение банки 79'
+      zh: '电芯79的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_80:
+    bits: '159.7-160.0'
+    comment:
+      en: 'Voltage of cell 80'
+      fr: 'Tension de la cellule 80'
+      de: 'Spannung der Zelle 80'
+      es: 'Tensión de la célula 80'
+      it: 'Tensione della cella 80'
+      pl: 'Napięcie ogniwa 80'
+      hu: 'A cella feszültsége 80'
+      pt: 'Tensão da célula 80'
+      ru: 'Напряжение банки 80'
+      zh: '电芯80的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_81:
+    bits: '161.7-162.0'
+    comment:
+      en: 'Voltage of cell 81'
+      fr: 'Tension de la cellule 81'
+      de: 'Spannung der Zelle 81'
+      es: 'Tensión de la célula 81'
+      it: 'Tensione della cella 81'
+      pl: 'Napięcie ogniwa 81'
+      hu: 'A cella feszültsége 81'
+      pt: 'Tensão da célula 81'
+      ru: 'Напряжение банки 81'
+      zh: '电芯81的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_82:
+    bits: '163.7-164.0'
+    comment:
+      en: 'Voltage of cell 82'
+      fr: 'Tension de la cellule 82'
+      de: 'Spannung der Zelle 82'
+      es: 'Tensión de la célula 82'
+      it: 'Tensione della cella 82'
+      pl: 'Napięcie ogniwa 82'
+      hu: 'A cella feszültsége 82'
+      pt: 'Tensão da célula 82'
+      ru: 'Напряжение банки 82'
+      zh: '电芯82的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_83:
+    bits: '165.7-166.0'
+    comment:
+      en: 'Voltage of cell 83'
+      fr: 'Tension de la cellule 83'
+      de: 'Spannung der Zelle 83'
+      es: 'Tensión de la célula 83'
+      it: 'Tensione della cella 83'
+      pl: 'Napięcie ogniwa 83'
+      hu: 'A cella feszültsége 83'
+      pt: 'Tensão da célula 83'
+      ru: 'Напряжение банки 83'
+      zh: '电芯83的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_84:
+    bits: '167.7-168.0'
+    comment:
+      en: 'Voltage of cell 84'
+      fr: 'Tension de la cellule 84'
+      de: 'Spannung der Zelle 84'
+      es: 'Tensión de la célula 84'
+      it: 'Tensione della cella 84'
+      pl: 'Napięcie ogniwa 84'
+      hu: 'A cella feszültsége 84'
+      pt: 'Tensão da célula 84'
+      ru: 'Напряжение банки 84'
+      zh: '电芯84的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_85:
+    bits: '169.7-170.0'
+    comment:
+      en: 'Voltage of cell 85'
+      fr: 'Tension de la cellule 85'
+      de: 'Spannung der Zelle 85'
+      es: 'Tensión de la célula 85'
+      it: 'Tensione della cella 85'
+      pl: 'Napięcie ogniwa 85'
+      hu: 'A cella feszültsége 85'
+      pt: 'Tensão da célula 85'
+      ru: 'Напряжение банки 85'
+      zh: '电芯85的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_86:
+    bits: '171.7-172.0'
+    comment:
+      en: 'Voltage of cell 86'
+      fr: 'Tension de la cellule 86'
+      de: 'Spannung der Zelle 86'
+      es: 'Tensión de la célula 86'
+      it: 'Tensione della cella 86'
+      pl: 'Napięcie ogniwa 86'
+      hu: 'A cella feszültsége 86'
+      pt: 'Tensão da célula 86'
+      ru: 'Напряжение банки 86'
+      zh: '电芯86的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_87:
+    bits: '173.7-174.0'
+    comment:
+      en: 'Voltage of cell 87'
+      fr: 'Tension de la cellule 87'
+      de: 'Spannung der Zelle 87'
+      es: 'Tensión de la célula 87'
+      it: 'Tensione della cella 87'
+      pl: 'Napięcie ogniwa 87'
+      hu: 'A cella feszültsége 87'
+      pt: 'Tensão da célula 87'
+      ru: 'Напряжение банки 87'
+      zh: '电芯87的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_88:
+    bits: '175.7-176.0'
+    comment:
+      en: 'Voltage of cell 88'
+      fr: 'Tension de la cellule 88'
+      de: 'Spannung der Zelle 88'
+      es: 'Tensión de la célula 88'
+      it: 'Tensione della cella 88'
+      pl: 'Napięcie ogniwa 88'
+      hu: 'A cella feszültsége 88'
+      pt: 'Tensão da célula 88'
+      ru: 'Напряжение банки 88'
+      zh: '电芯88的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_89:
+    bits: '177.7-178.0'
+    comment:
+      en: 'Voltage of cell 89'
+      fr: 'Tension de la cellule 89'
+      de: 'Spannung der Zelle 89'
+      es: 'Tensión de la célula 89'
+      it: 'Tensione della cella 89'
+      pl: 'Napięcie ogniwa 89'
+      hu: 'A cella feszültsége 89'
+      pt: 'Tensão da célula 89'
+      ru: 'Напряжение банки 89'
+      zh: '电芯89的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_90:
+    bits: '179.7-180.0'
+    comment:
+      en: 'Voltage of cell 90'
+      fr: 'Tension de la cellule 90'
+      de: 'Spannung der Zelle 90'
+      es: 'Tensión de la célula 90'
+      it: 'Tensione della cella 90'
+      pl: 'Napięcie ogniwa 90'
+      hu: 'A cella feszültsége 90'
+      pt: 'Tensão da célula 90'
+      ru: 'Напряжение банки 90'
+      zh: '电芯90的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_91:
+    bits: '181.7-182.0'
+    comment:
+      en: 'Voltage of cell 91'
+      fr: 'Tension de la cellule 91'
+      de: 'Spannung der Zelle 91'
+      es: 'Tensión de la célula 91'
+      it: 'Tensione della cella 91'
+      pl: 'Napięcie ogniwa 91'
+      hu: 'A cella feszültsége 91'
+      pt: 'Tensão da célula 91'
+      ru: 'Напряжение банки 91'
+      zh: '电芯91的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_92:
+    bits: '183.7-184.0'
+    comment:
+      en: 'Voltage of cell 92'
+      fr: 'Tension de la cellule 92'
+      de: 'Spannung der Zelle 92'
+      es: 'Tensión de la célula 92'
+      it: 'Tensione della cella 92'
+      pl: 'Napięcie ogniwa 92'
+      hu: 'A cella feszültsége 92'
+      pt: 'Tensão da célula 92'
+      ru: 'Напряжение банки 92'
+      zh: '电芯92的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_93:
+    bits: '185.7-186.0'
+    comment:
+      en: 'Voltage of cell 93'
+      fr: 'Tension de la cellule 93'
+      de: 'Spannung der Zelle 93'
+      es: 'Tensión de la célula 93'
+      it: 'Tensione della cella 93'
+      pl: 'Napięcie ogniwa 93'
+      hu: 'A cella feszültsége 93'
+      pt: 'Tensão da célula 93'
+      ru: 'Напряжение банки 93'
+      zh: '电芯93的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_94:
+    bits: '187.7-188.0'
+    comment:
+      en: 'Voltage of cell 94'
+      fr: 'Tension de la cellule 94'
+      de: 'Spannung der Zelle 94'
+      es: 'Tensión de la célula 94'
+      it: 'Tensione della cella 94'
+      pl: 'Napięcie ogniwa 94'
+      hu: 'A cella feszültsége 94'
+      pt: 'Tensão da célula 94'
+      ru: 'Напряжение банки 94'
+      zh: '电芯94的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_95:
+    bits: '189.7-190.0'
+    comment:
+      en: 'Voltage of cell 95'
+      fr: 'Tension de la cellule 95'
+      de: 'Spannung der Zelle 95'
+      es: 'Tensión de la célula 95'
+      it: 'Tensione della cella 95'
+      pl: 'Napięcie ogniwa 95'
+      hu: 'A cella feszültsége 95'
+      pt: 'Tensão da célula 95'
+      ru: 'Напряжение банки 95'
+      zh: '电芯95的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_96:
+    bits: '191.7-192.0'
+    comment:
+      en: 'Voltage of cell 96'
+      fr: 'Tension de la cellule 96'
+      de: 'Spannung der Zelle 96'
+      es: 'Tensión de la célula 96'
+      it: 'Tensione della cella 96'
+      pl: 'Napięcie ogniwa 96'
+      hu: 'A cella feszültsége 96'
+      pt: 'Tensão da célula 96'
+      ru: 'Напряжение банки 96'
+      zh: '电芯96的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_97:
+    bits: '193.7-194.0'
+    comment:
+      en: 'Voltage of cell 97'
+      fr: 'Tension de la cellule 97'
+      de: 'Spannung der Zelle 97'
+      es: 'Tensión de la célula 97'
+      it: 'Tensione della cella 97'
+      pl: 'Napięcie ogniwa 97'
+      hu: 'A cella feszültsége 97'
+      pt: 'Tensão da célula 97'
+      ru: 'Напряжение банки 97'
+      zh: '电芯97的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_98:
+    bits: '195.7-196.0'
+    comment:
+      en: 'Voltage of cell 98'
+      fr: 'Tension de la cellule 98'
+      de: 'Spannung der Zelle 98'
+      es: 'Tensión de la célula 98'
+      it: 'Tensione della cella 98'
+      pl: 'Napięcie ogniwa 98'
+      hu: 'A cella feszültsége 98'
+      pt: 'Tensão da célula 98'
+      ru: 'Напряжение банки 98'
+      zh: '电芯98的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_99:
+    bits: '197.7-198.0'
+    comment:
+      en: 'Voltage of cell 99'
+      fr: 'Tension de la cellule 99'
+      de: 'Spannung der Zelle 99'
+      es: 'Tensión de la célula 99'
+      it: 'Tensione della cella 99'
+      pl: 'Napięcie ogniwa 99'
+      hu: 'A cella feszültsége 99'
+      pt: 'Tensão da célula 99'
+      ru: 'Напряжение банки 99'
+      zh: '电芯99的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_100:
+    bits: '199.7-200.0'
+    comment:
+      en: 'Voltage of cell 100'
+      fr: 'Tension de la cellule 100'
+      de: 'Spannung der Zelle 100'
+      es: 'Tensión de la célula 100'
+      it: 'Tensione della cella 100'
+      pl: 'Napięcie ogniwa 100'
+      hu: 'A cella feszültsége 100'
+      pt: 'Tensão da célula 100'
+      ru: 'Напряжение банки 100'
+      zh: '电芯100的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_101:
+    bits: '201.7-202.0'
+    comment:
+      en: 'Voltage of cell 101'
+      fr: 'Tension de la cellule 101'
+      de: 'Spannung der Zelle 101'
+      es: 'Tensión de la célula 101'
+      it: 'Tensione della cella 101'
+      pl: 'Napięcie ogniwa 101'
+      hu: 'A cella feszültsége 101'
+      pt: 'Tensão da célula 101'
+      ru: 'Напряжение банки 101'
+      zh: '电芯101的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_102:
+    bits: '203.7-204.0'
+    comment:
+      en: 'Voltage of cell 102'
+      fr: 'Tension de la cellule 102'
+      de: 'Spannung der Zelle 102'
+      es: 'Tensión de la célula 102'
+      it: 'Tensione della cella 102'
+      pl: 'Napięcie ogniwa 102'
+      hu: 'A cella feszültsége 102'
+      pt: 'Tensão da célula 102'
+      ru: 'Напряжение банки 102'
+      zh: '电芯102的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_103:
+    bits: '205.7-206.0'
+    comment:
+      en: 'Voltage of cell 103'
+      fr: 'Tension de la cellule 103'
+      de: 'Spannung der Zelle 103'
+      es: 'Tensión de la célula 103'
+      it: 'Tensione della cella 103'
+      pl: 'Napięcie ogniwa 103'
+      hu: 'A cella feszültsége 103'
+      pt: 'Tensão da célula 103'
+      ru: 'Напряжение банки 103'
+      zh: '电芯103的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_104:
+    bits: '207.7-208.0'
+    comment:
+      en: 'Voltage of cell 104'
+      fr: 'Tension de la cellule 104'
+      de: 'Spannung der Zelle 104'
+      es: 'Tensión de la célula 104'
+      it: 'Tensione della cella 104'
+      pl: 'Napięcie ogniwa 104'
+      hu: 'A cella feszültsége 104'
+      pt: 'Tensão da célula 104'
+      ru: 'Напряжение банки 104'
+      zh: '电芯104的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_105:
+    bits: '209.7-210.0'
+    comment:
+      en: 'Voltage of cell 105'
+      fr: 'Tension de la cellule 105'
+      de: 'Spannung der Zelle 105'
+      es: 'Tensión de la célula 105'
+      it: 'Tensione della cella 105'
+      pl: 'Napięcie ogniwa 105'
+      hu: 'A cella feszültsége 105'
+      pt: 'Tensão da célula 105'
+      ru: 'Напряжение банки 105'
+      zh: '电芯105的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_106:
+    bits: '211.7-212.0'
+    comment:
+      en: 'Voltage of cell 106'
+      fr: 'Tension de la cellule 106'
+      de: 'Spannung der Zelle 106'
+      es: 'Tensión de la célula 106'
+      it: 'Tensione della cella 106'
+      pl: 'Napięcie ogniwa 106'
+      hu: 'A cella feszültsége 106'
+      pt: 'Tensão da célula 106'
+      ru: 'Напряжение банки 106'
+      zh: '电芯106的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_107:
+    bits: '213.7-214.0'
+    comment:
+      en: 'Voltage of cell 107'
+      fr: 'Tension de la cellule 107'
+      de: 'Spannung der Zelle 107'
+      es: 'Tensión de la célula 107'
+      it: 'Tensione della cella 107'
+      pl: 'Napięcie ogniwa 107'
+      hu: 'A cella feszültsége 107'
+      pt: 'Tensão da célula 107'
+      ru: 'Напряжение банки 107'
+      zh: '电芯107的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_108:
+    bits: '215.7-216.0'
+    comment:
+      en: 'Voltage of cell 108'
+      fr: 'Tension de la cellule 108'
+      de: 'Spannung der Zelle 108'
+      es: 'Tensión de la célula 108'
+      it: 'Tensione della cella 108'
+      pl: 'Napięcie ogniwa 108'
+      hu: 'A cella feszültsége 108'
+      pt: 'Tensão da célula 108'
+      ru: 'Напряжение банки 108'
+      zh: '电芯108的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_109:
+    bits: '217.7-218.0'
+    comment:
+      en: 'Voltage of cell 109'
+      fr: 'Tension de la cellule 109'
+      de: 'Spannung der Zelle 109'
+      es: 'Tensión de la célula 109'
+      it: 'Tensione della cella 109'
+      pl: 'Napięcie ogniwa 109'
+      hu: 'A cella feszültsége 109'
+      pt: 'Tensão da célula 109'
+      ru: 'Напряжение банки 109'
+      zh: '电芯109的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_110:
+    bits: '219.7-220.0'
+    comment:
+      en: 'Voltage of cell 110'
+      fr: 'Tension de la cellule 110'
+      de: 'Spannung der Zelle 110'
+      es: 'Tensión de la célula 110'
+      it: 'Tensione della cella 110'
+      pl: 'Napięcie ogniwa 110'
+      hu: 'A cella feszültsége 110'
+      pt: 'Tensão da célula 110'
+      ru: 'Напряжение банки 110'
+      zh: '电芯110的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_111:
+    bits: '221.7-222.0'
+    comment:
+      en: 'Voltage of cell 111'
+      fr: 'Tension de la cellule 111'
+      de: 'Spannung der Zelle 111'
+      es: 'Tensión de la célula 111'
+      it: 'Tensione della cella 111'
+      pl: 'Napięcie ogniwa 111'
+      hu: 'A cella feszültsége 111'
+      pt: 'Tensão da célula 111'
+      ru: 'Напряжение банки 111'
+      zh: '电芯111的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_112:
+    bits: '223.7-224.0'
+    comment:
+      en: 'Voltage of cell 112'
+      fr: 'Tension de la cellule 112'
+      de: 'Spannung der Zelle 112'
+      es: 'Tensión de la célula 112'
+      it: 'Tensione della cella 112'
+      pl: 'Napięcie ogniwa 112'
+      hu: 'A cella feszültsége 112'
+      pt: 'Tensão da célula 112'
+      ru: 'Напряжение банки 112'
+      zh: '电芯112的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_113:
+    bits: '225.7-226.0'
+    comment:
+      en: 'Voltage of cell 113'
+      fr: 'Tension de la cellule 113'
+      de: 'Spannung der Zelle 113'
+      es: 'Tensión de la célula 113'
+      it: 'Tensione della cella 113'
+      pl: 'Napięcie ogniwa 113'
+      hu: 'A cella feszültsége 113'
+      pt: 'Tensão da célula 113'
+      ru: 'Напряжение банки 113'
+      zh: '电芯113的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_114:
+    bits: '227.7-228.0'
+    comment:
+      en: 'Voltage of cell 114'
+      fr: 'Tension de la cellule 114'
+      de: 'Spannung der Zelle 114'
+      es: 'Tensión de la célula 114'
+      it: 'Tensione della cella 114'
+      pl: 'Napięcie ogniwa 114'
+      hu: 'A cella feszültsége 114'
+      pt: 'Tensão da célula 114'
+      ru: 'Напряжение банки 114'
+      zh: '电芯114的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_115:
+    bits: '229.7-230.0'
+    comment:
+      en: 'Voltage of cell 115'
+      fr: 'Tension de la cellule 115'
+      de: 'Spannung der Zelle 115'
+      es: 'Tensión de la célula 115'
+      it: 'Tensione della cella 115'
+      pl: 'Napięcie ogniwa 115'
+      hu: 'A cella feszültsége 115'
+      pt: 'Tensão da célula 115'
+      ru: 'Напряжение банки 115'
+      zh: '电芯115的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_116:
+    bits: '231.7-232.0'
+    comment:
+      en: 'Voltage of cell 116'
+      fr: 'Tension de la cellule 116'
+      de: 'Spannung der Zelle 116'
+      es: 'Tensión de la célula 116'
+      it: 'Tensione della cella 116'
+      pl: 'Napięcie ogniwa 116'
+      hu: 'A cella feszültsége 116'
+      pt: 'Tensão da célula 116'
+      ru: 'Напряжение банки 116'
+      zh: '电芯116的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_117:
+    bits: '233.7-234.0'
+    comment:
+      en: 'Voltage of cell 117'
+      fr: 'Tension de la cellule 117'
+      de: 'Spannung der Zelle 117'
+      es: 'Tensión de la célula 117'
+      it: 'Tensione della cella 117'
+      pl: 'Napięcie ogniwa 117'
+      hu: 'A cella feszültsége 117'
+      pt: 'Tensão da célula 117'
+      ru: 'Напряжение банки 117'
+      zh: '电芯117的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_118:
+    bits: '235.7-236.0'
+    comment:
+      en: 'Voltage of cell 118'
+      fr: 'Tension de la cellule 118'
+      de: 'Spannung der Zelle 118'
+      es: 'Tensión de la célula 118'
+      it: 'Tensione della cella 118'
+      pl: 'Napięcie ogniwa 118'
+      hu: 'A cella feszültsége 118'
+      pt: 'Tensão da célula 118'
+      ru: 'Напряжение банки 118'
+      zh: '电芯118的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_119:
+    bits: '237.7-238.0'
+    comment:
+      en: 'Voltage of cell 119'
+      fr: 'Tension de la cellule 119'
+      de: 'Spannung der Zelle 119'
+      es: 'Tensión de la célula 119'
+      it: 'Tensione della cella 119'
+      pl: 'Napięcie ogniwa 119'
+      hu: 'A cella feszültsége 119'
+      pt: 'Tensão da célula 119'
+      ru: 'Напряжение банки 119'
+      zh: '电芯119的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'
+
+  MP_TENSION_CELLULE__BATTERIE_TRACTION_120:
+    bits: '239.7-240.0'
+    comment:
+      en: 'Voltage of cell 120'
+      fr: 'Tension de la cellule 120'
+      de: 'Spannung der Zelle 120'
+      es: 'Tensión de la célula 120'
+      it: 'Tensione della cella 120'
+      pl: 'Napięcie ogniwa 120'
+      hu: 'A cella feszültsége 120'
+      pt: 'Tensão da célula 120'
+      ru: 'Напряжение банки 120'
+      zh: '电芯120的电压'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'V'

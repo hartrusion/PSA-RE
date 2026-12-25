@@ -1,0 +1,42 @@
+did: 0xD42F
+name: 'DID_D42F'
+alt_names: ['RDBI_RecordDataIdentifier_D42F_1', 'RDBI_RecordDataIdentifier_D42F']
+display_name:
+  en: 'Data record 0xD42F'
+  fr: 'Enregistrement 0xD42F'
+kind: 'live'
+access: 'read'
+length: 4
+
+params:
+  MP_COMPTEUR_CHOC_CAN:
+    bits: '1.7-2.0'
+    comment:
+      en: 'collision information counter received by the CAN'
+      fr: 'compteur d''informations de collision reçues par le réseau CAN'
+      de: 'Zähler für die vom CAN-Netz empfangenen Aufprallinformationen'
+      es: 'contador de informaciones de colisión recibidas por la red CAN'
+      it: 'contatore informazioni sulla collisione ricevute dalla rete CAN'
+      pl: 'licznik informacji o zderzeniu odebrany przez sieć CAN'
+      hu: 'a CAN által fogadott ütközésadatok számlálója'
+      pt: 'contador das informações de colisão recebidas pela rede CAN'
+      ru: 'счетчик информации о столкновении, полученной сетью CAN'
+      zh: 'CAN 接收到碰撞信息计数器'
+    type: 'uint'
+    units: 'ms'
+
+  MP_COMPTEUR_CHOC_FILAIRE:
+    bits: '3.7-4.0'
+    comment:
+      en: 'collision information counter received by wire'
+      fr: 'compteur d''informations de collision reçues en filaire'
+      de: 'Zähler für die über Leitungen empfangenen Aufprallinformationen'
+      es: 'contador de informaciones de colisión recibidas por cable'
+      it: 'contatore informazioni sulla collisione ricevute dalla rete filare'
+      pl: 'licznik informacji o zderzeniu odebrany drogą przewodową'
+      hu: 'a vezeték által fogadott ütközésadatok számlálója'
+      pt: 'contador das informações de colisão recebidas por cabo'
+      ru: 'счетчик информации о столкновении, полученной по проводной связи'
+      zh: '接线接收到碰撞信息计数器'
+    type: 'uint'
+    units: 'ms'

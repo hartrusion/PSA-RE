@@ -1,0 +1,16 @@
+did: 0xD463
+name: 'DID_D463'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD463'
+  fr: 'Enregistrement 0xD463'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 4
+
+params:
+  MP_DID_D463:
+    bits: '1.7-4.0'
+    type: 'uint'

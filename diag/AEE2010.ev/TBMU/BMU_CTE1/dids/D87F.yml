@@ -1,0 +1,48 @@
+did: 0xD87F
+name: 'DID_D87F'
+alt_names: ['RDBI_RecordDataIdentifier_D87F']
+display_name:
+  en: 'Data record 0xD87F'
+  fr: 'Enregistrement 0xD87F'
+kind: 'live'
+access: 'read'
+length: 1
+
+params:
+  MP_PRESENCE_CHOC_VEHICULE:
+    bits: '1.7-1.0'
+    comment:
+      en: 'Detection of a vehicle impact'
+      fr: 'Détection d''un choc du véhicule'
+      de: 'Erkennung eines Aufpralls am Fahrzeug'
+      es: 'Detección de un choque del vehículo'
+      it: 'Rilevazione di un urto del veicolo'
+      pl: 'Wykrycie zderzenia pojazdu'
+      hu: 'A gépjármű ütközésének észlelése'
+      pt: 'Deteção de uma colisão do veículo'
+      ru: 'Обнаружение столкновения автомобиля'
+      zh: '检测到车辆碰撞'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'No vehicle impact detected'
+        fr: 'Aucun choc véhicule détecté'
+        de: 'Kein Fahrzeugaufprall erkannt'
+        es: 'No se detecta ningún choque vehículo'
+        it: 'Nessun urto rilevato sul veicolo'
+        pl: 'Żadne uderzenie samochodu nie jest wykryte'
+        hu: 'Nincs észlelt gépjármű ütközés'
+        pt: 'Nenhuma colisão do veículo foi detetada'
+        ru: 'Удар не обнаружен'
+        zh: '没有检测到车辆碰撞'
+      0x01:
+        en: 'Vehicle impact detected'
+        fr: 'Choc véhicule détecté'
+        de: 'Kollision mit Fahrzeug erkannt'
+        es: 'Choque del vehículo detectado'
+        it: 'Urto veicolo rilevato'
+        pl: 'Wykrycie zderzenia pojazdu'
+        hu: 'Észlelt gépjármű ütközés'
+        pt: 'Colisão veículo detetada'
+        ru: 'Обнаружен удар'
+        zh: '车辆碰撞检测'

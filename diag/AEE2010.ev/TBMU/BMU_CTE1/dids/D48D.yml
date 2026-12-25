@@ -1,0 +1,48 @@
+did: 0xD48D
+name: 'DID_D48D'
+alt_names: ['RDBI_RecordDataIdentifier_D48D']
+display_name:
+  en: 'Data record 0xD48D'
+  fr: 'Enregistrement 0xD48D'
+kind: 'live'
+access: 'read'
+length: 1
+
+params:
+  MP_ETAT_CHOC_CAN:
+    bits: '1.7-1.0'
+    comment:
+      en: 'status of the collision information received by the CAN'
+      fr: 'état de l''information de collision reçue par le réseau CAN'
+      de: 'Zustand der vom CAN-Netz empfangenen Aufprallinformationen'
+      es: 'estado de la información de colisión recibida por la red CAN'
+      it: 'stato delle informazioni sulla collisione ricevute dalla rete CAN'
+      pl: 'stan informacji o kolizji odebranych przez sieć CAN'
+      hu: 'a CAN által fogadott ütközési információ állapota'
+      pt: 'estado das informações de colisão recebidas pela rede CAN'
+      ru: 'состояние информации о столкновении, полученной сетью CAN'
+      zh: 'CAN 接收到的碰撞信息的状态'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'status inactive'
+        fr: 'état inactif'
+        de: 'Zustand inaktiv'
+        es: 'estado inactivo'
+        it: 'stato disattivato'
+        pl: 'stan nieaktywny'
+        hu: 'kikapcsolt állapot'
+        pt: 'estado inativo'
+        ru: 'неактивное состояние'
+        zh: '停用状态'
+      0x01:
+        en: 'status active'
+        fr: 'Etat actif'
+        de: 'Zustand aktiviert'
+        es: 'estado activo'
+        it: 'stato attivato'
+        pl: 'stan aktywny'
+        hu: 'bekapcsolt állapot'
+        pt: 'estado ativo'
+        ru: 'активное состояние'
+        zh: '启用状态'

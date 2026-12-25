@@ -1,0 +1,16 @@
+did: 0xD4CB
+name: 'DID_D4CB'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD4CB'
+  fr: 'Enregistrement 0xD4CB'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 10
+
+params:
+  MP_DID_D4CB:
+    bits: '1.7-10.0'
+    type: 'bytes'

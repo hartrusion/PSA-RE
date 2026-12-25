@@ -1,0 +1,16 @@
+did: 0xD454
+name: 'DID_D454'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD454'
+  fr: 'Enregistrement 0xD454'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 1
+
+params:
+  MP_DID_D454:
+    bits: '1.7-1.0'
+    type: 'uint'

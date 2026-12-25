@@ -1,0 +1,16 @@
+did: 0xD48C
+name: 'DID_D48C'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD48C'
+  fr: 'Enregistrement 0xD48C'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 3
+
+params:
+  MP_DID_D48C:
+    bits: '1.7-3.0'
+    type: 'uint'

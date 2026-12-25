@@ -1,0 +1,16 @@
+did: 0xD45A
+name: 'DID_D45A'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD45A'
+  fr: 'Enregistrement 0xD45A'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 1
+
+params:
+  MP_DID_D45A:
+    bits: '1.7-1.0'
+    type: 'uint'

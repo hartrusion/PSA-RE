@@ -1,0 +1,15 @@
+did: 0xD4D8
+name: 'DID_D4D8'
+alt_names: ['RDBI_RecordDataIdentifier_D4D8']
+display_name:
+  en: 'Data record 0xD4D8'
+  fr: 'Enregistrement 0xD4D8'
+kind: 'other'
+access: 'read'
+length: 1
+
+params:
+  DATA_DID_0XD4D8:
+    bits: '1.7-1.0'
+    type: 'uint'
+    units: 'Undefined'

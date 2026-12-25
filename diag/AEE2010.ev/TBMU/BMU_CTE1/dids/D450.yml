@@ -1,0 +1,16 @@
+did: 0xD450
+name: 'DID_D450'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD450'
+  fr: 'Enregistrement 0xD450'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 1
+
+params:
+  MP_DID_D450:
+    bits: '1.7-1.0'
+    type: 'uint'

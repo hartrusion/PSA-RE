@@ -1,0 +1,16 @@
+did: 0xD45E
+name: 'DID_D45E'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD45E'
+  fr: 'Enregistrement 0xD45E'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 2
+
+params:
+  MP_DID_D45E:
+    bits: '1.7-2.0'
+    type: 'uint'

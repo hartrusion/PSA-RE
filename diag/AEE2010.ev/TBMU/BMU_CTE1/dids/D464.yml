@@ -1,0 +1,16 @@
+did: 0xD464
+name: 'DID_D464'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD464'
+  fr: 'Enregistrement 0xD464'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 4
+
+params:
+  MP_DID_D464:
+    bits: '1.7-4.0'
+    type: 'uint'

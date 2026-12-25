@@ -1,0 +1,16 @@
+did: 0xD43F
+name: 'DID_D43F'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD43F'
+  fr: 'Enregistrement 0xD43F'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 3
+
+params:
+  MP_DID_D43F:
+    bits: '1.7-3.0'
+    type: 'uint'

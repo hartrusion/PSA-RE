@@ -1,0 +1,16 @@
+did: 0xD449
+name: 'DID_D449'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD449'
+  fr: 'Enregistrement 0xD449'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 4
+
+params:
+  MP_DID_D449:
+    bits: '1.7-4.0'
+    type: 'uint'

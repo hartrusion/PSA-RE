@@ -1,0 +1,61 @@
+did: 0xD869
+name: 'DID_D869'
+alt_names: ['RDBI_RecordDataIdentifier_D869']
+display_name:
+  en: 'Data record 0xD869'
+  fr: 'Enregistrement 0xD869'
+comment:
+  en: 'Etat de l''isolation de la batterie de traction'
+kind: 'live'
+access: 'read'
+length: 1
+
+params:
+  MP_ETAT_LIGNE_CONTOLE_ETAT_CONNECT_CC_VEROUILLAGE_CONNECT_HT:
+    bits: '1.7-1.0'
+    comment:
+      en: 'state of the control line of the status of the circuit breaker connector (e-service plug) and of the locking of the power connectors'
+      fr: 'état de la ligne de contrôle de l''état du connecteur coupe-circuit (e-service plug) et du verrouillage des connecteurs de puissance'
+      de: 'Zustand der Leitung zur Überprüfung des Zustands des elektrischen Stromkreisunterbrechers (e-service plug) und der Verriegelung der Leistungsstecker'
+      es: 'estado de la línea de control del estado del conector cortacircuito (e-service plug) y del bloqueo de los conectores de potencia'
+      it: 'stato della linea di controllo dello stato del connettore della barretta apri circuito (e-service plug) e del bloccaggio dei connettori di potenza'
+      pl: 'stan przewodu sterowania stanem złącza wyłącznika głównego (e-service plug) i blokowaniem złączy wysokiego napięcia'
+      hu: 'az áramköri megszakító csatlakozó (e-service plug) állapotát és a nagy teljesítményű csatlakozók reteszelését ellenőrző vezeték állapota'
+      pt: 'estado da linha de verificação do estado do conetor corta-circuito (e-service plug) e do bloqueio dos conetores de potência'
+      ru: 'состояние цепи контроля состояния разъема прерывателя цепи (e-service plug) и блокировки силовых разъемов'
+      zh: '断路器接头 (e-service plug) 的状态和电源接头锁定状态的控制线路的状态'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'closed circuit'
+        fr: 'circuit fermé'
+        de: 'Stromkreis geschlossen'
+        es: 'circuito cerrado'
+        it: 'circuito chiuso'
+        pl: 'obwód zamknięty'
+        hu: 'zárt kör'
+        pt: 'circuito fechado'
+        ru: 'цепь замкнута'
+        zh: '闭合回路'
+      0x01:
+        en: 'open circuit'
+        fr: 'circuit ouvert'
+        de: 'Stromkreisunterbrechung'
+        es: 'circuito abierto'
+        it: 'circuito aperto'
+        pl: 'układ rozwarty'
+        hu: 'áramköri szakadás'
+        pt: 'circuito aberto'
+        ru: 'открытая цепь'
+        zh: '断路'
+      0x02:
+        en: 'Unspecified status'
+        fr: 'Etat indéterminé'
+        de: 'Unbestimmter Zustand'
+        es: 'Estado indeterminado'
+        it: 'Stato indeterminato'
+        pl: 'Stan nieokreślony'
+        hu: 'Meghatározatlan állapot'
+        pt: 'Estado indeterminado'
+        ru: 'Состояние не определено'
+        zh: '未指定的状态'

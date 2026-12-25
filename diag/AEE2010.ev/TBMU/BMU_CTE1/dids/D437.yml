@@ -1,0 +1,16 @@
+did: 0xD437
+name: 'DID_D437'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD437'
+  fr: 'Enregistrement 0xD437'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 2
+
+params:
+  MP_DID_D437:
+    bits: '1.7-2.0'
+    type: 'uint'

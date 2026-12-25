@@ -1,0 +1,16 @@
+did: 0xD44A
+name: 'DID_D44A'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD44A'
+  fr: 'Enregistrement 0xD44A'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 4
+
+params:
+  MP_DID_D44A:
+    bits: '1.7-4.0'
+    type: 'uint'
