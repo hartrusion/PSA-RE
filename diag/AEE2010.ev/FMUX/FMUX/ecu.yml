@@ -655,6 +655,13 @@ variants:
   P2JO_V5:
     parts: ['9831885680']
     cars: ['P2']
+  P2JO_9844683377:
+    parts: ['9844683377']
+    cars: ['P2']
+    comment:
+      en: 'Read from an Opel Corsa-e of model year 2023, supplier DELPHI'
+      fr: 'Lu sur une Opel Corsa-e, année-modèle 2023, fournisseur DELPHI'
+      de: 'Ausgelesen aus einem Opel Corsa-e, Modelljahr 2023, Lieferant DELPHI'
   P8_V1:
     parts: ['9810610677']
     cars: ['P8']
