@@ -1,8 +1,13 @@
 did: 0x2200
 name: 'DID_2200'
 display_name:
-  en: 'Data record 0x2200 (4 values)'
-  fr: 'Enregistrement 0x2200 (4 valeurs)'
+  en: 'Driving assistance configuration of the instrument cluster'
+  fr: 'Configuration des aides à la conduite du combiné'
+  de: 'Konfiguration der Fahrerassistenz des Kombiinstruments'
+comment:
+  en: 'Telecoding record of the driving assistance functions that the cluster shows.'
+  fr: 'Enregistrement de télécodage des aides à la conduite affichées par le combiné.'
+  de: 'Telecodierungsdatensatz der Fahrerassistenzfunktionen, die das Kombiinstrument anzeigt.'
 kind: 'config'
 access: 'read-write'
 length: 7
@@ -14,16 +19,50 @@ params:
 
   LPA_CFG_000:
     bits: '4.7-4.0'
+    comment:
+      en: 'Lane Positioning Assist'
+      fr: 'Aide au maintien de la trajectoire du véhicule dans la voie de circulation'
+      es: 'Ayuda al mantenimiento de la trayectoria del vehículo en la vía de circulación'
+      de: 'Aktiver Spurhalteassistent'
+      pl: 'Pomoc w utrzymaniu trajektorii samochodu na pasie ruchu'
+      hu: 'Gépjármű útvonalának forgalmi sávon történő megtartása segédlet'
     type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   ACC_TYPE_000:
     bits: '5.7-5.0'
-    type: 'enum'
+    comment:
+      en: 'Type of the adaptive cruise control'
+      fr: 'Type de régulateur de vitesse adaptatif'
+      de: 'Art des adaptiven Tempomaten'
+    type: 'uint'
 
   ETSR_CFG_000:
     bits: '6.7-6.0'
-    type: 'enum'
+    comment:
+      en: 'Extended traffic sign recognition (ETSR)'
+      fr: 'Reconnaissance étendue des panneaux (ETSR)'
+      de: 'Erweiterte Verkehrszeichenerkennung (ETSR)'
+    type: 'uint'
 
   ECOACH_CFG_000:
     bits: '7.7-7.0'
-    type: 'enum'
+    comment:
+      en: 'Eco driving coach'
+      fr: 'Coach d''éco-conduite'
+      de: 'Eco-Fahrtrainer'
+    type: 'uint'

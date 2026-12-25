@@ -1,36 +1,155 @@
 did: 0x2100
 name: 'DID_2100'
 display_name:
-  en: 'Data record 0x2100 (48 values)'
-  fr: 'Enregistrement 0x2100 (48 valeurs)'
+  en: 'Vehicle configuration of the instrument cluster'
+  fr: 'Configuration véhicule du combiné'
+  de: 'Fahrzeugkonfiguration des Kombiinstruments'
+comment:
+  en: 'Telecoding record of the equipment that the cluster shows. Older software answers with fewer bytes (23 bytes on P2JO_V7 with software 22605), and the parameters beyond the answer are then not available.'
+  fr: 'Enregistrement de télécodage des équipements affichés par le combiné. Les logiciels plus anciens répondent avec moins d''octets (23 octets sur P2JO_V7, logiciel 22605), les paramètres au-delà de la réponse ne sont alors pas disponibles.'
+  de: 'Telecodierungsdatensatz der Ausstattung, die das Kombiinstrument anzeigt. Ältere Software antwortet mit weniger Bytes (23 Bytes bei P2JO_V7 mit Software 22605), die Parameter jenseits der Antwort sind dann nicht verfügbar.'
 kind: 'config'
 access: 'read-write'
-length: 21
+length: 24
 
 params:
   SELECT_MODE_VHL_CFG_000:
     bits: '1.7'
-    type: 'uint'
+    comment:
+      en: 'Drive mode selector'
+      fr: 'Sélecteur de mode de conduite'
+      de: 'Fahrmodus-Wahlschalter'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   FRONT_2_CONFIG_SPEED_LIMITER_000:
     bits: '1.6'
-    type: 'uint'
+    comment:
+      en: 'Vehicle speed limitation'
+      fr: 'Limitation de vitesse véhicule'
+      es: 'Limitación de velocidad vehículo'
+      de: 'Fahrgeschwindigkeitsbegrenzung'
+      pl: 'Ograniczenie prędkośći samochodu'
+      hu: 'Sebességkorlátozás (LVV)'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absente'
+        es: 'Ausente'
+        de: 'Fehlend'
+        pl: 'Nieobecny'
+        hu: 'Hiányzó'
+      0x01:
+        en: 'Present'
+        fr: 'Présente'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Jest'
+        hu: 'Jelen lévő'
 
   FRONT_1_CONFIG_CRUISE_CONTROL_000:
     bits: '1.5'
-    type: 'uint'
+    comment:
+      en: 'Cruise control'
+      fr: 'Régulation de vitesse véhicule (RVV)'
+      es: 'Regulación de velocidad del vehículo (RVV)'
+      de: 'Geschwindigkeitsregelung (RVV)'
+      pl: 'Regulacja prędkości pojazdu (RVV)'
+      hu: 'Járműsebesség szabályozása (RVV)'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   CONFIG_NIVHU_000:
     bits: '1.4'
-    type: 'uint'
+    comment:
+      en: 'Oil level indicator'
+      fr: 'Indicateur de niveau d''huile'
+      es: 'Aforador de aceite'
+      de: 'Anzeige des Ölstands'
+      pl: 'Wskaźnik poziomu oleju'
+      hu: 'Olajszint kijelző'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   CONFIG_CRUISE_CONTROL_000:
     bits: '1.3'
-    type: 'uint'
+    comment:
+      en: 'Adaptive cruise control (ACC)'
+      fr: 'Régulation de vitesse véhicule adaptée (ACC)'
+      es: 'Regulación de velocidad vehículo adaptada (ACC)'
+      de: 'Adaptive Fahrzeuggeschwindigkeitsregelung (ACC)'
+      pl: 'Regulacja adaptowanej prędkości samochodu(ACC)'
+      hu: 'Adaptált gépjármű sebességszabályozás (ACC)'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Function absent'
+        fr: 'Fonction absente'
+        es: 'Función ausente'
+        de: 'Funktion nicht vorhanden'
+        pl: 'Brak funkcji'
+        hu: 'Hiányzó funkció'
+      0x01:
+        en: 'Function present'
+        fr: 'Fonction présente'
+        es: 'Función presente'
+        de: 'Funktion vorhanden'
+        pl: 'Funkcja obecna'
+        hu: 'Meglévo funkció'
 
   CONFIG_MAINT_000:
     bits: '1.2'
-    type: 'uint'
+    comment:
+      en: 'Maintenance indicator'
+      fr: 'Indicateur de maintenance'
+      de: 'Wartungsanzeige'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   RESERVED:
     bits: '1.1'
@@ -38,19 +157,89 @@ params:
 
   HYBRID_MYH_000:
     bits: '1.0'
-    type: 'uint'
+    comment:
+      en: 'Hybrid drive of type MYH'
+      fr: 'Motorisation hybride de type MYH'
+      de: 'Hybridantrieb vom Typ MYH'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   CONFIG_POI_RADAR_000:
     bits: '2.7'
-    type: 'uint'
+    comment:
+      en: 'Displaying of the alerts, of the points of interest and of the "hazardous areas" on the instrument panel'
+      fr: 'Affichage des alertes, des points d''intérêts et des "zone dangereuse" sur le combiné'
+      es: 'Indicación de las alertas, los puntos de interés y las "zonas peligrosas" en el combinado'
+      de: 'Anzeige der Warnungen, der Sonderziele (POI) und der "gefährlichen Bereiche" im Kombiinstrument'
+      pl: 'Wyświetlenie alarmów, ciekawych lokalizacji (POI) i "niebezpiecznych stref" na zestawie wskaźników'
+      hu: 'Figyelmeztetések, közérdekű intézmények és "veszélyes zónák" kijelzése a kombinált kijelzőegységen'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   CONFIG_SPEED_CONSEILLE_000:
     bits: '2.6'
-    type: 'uint'
+    comment:
+      en: 'Displaying of the automatic or piloted manual gearbox gear change recommended indicator'
+      fr: 'Affichage de l''indicateur de changement de rapport conseillé de la boîte de vitesses automatique ou manuelle pilotée'
+      es: 'Visualización del indicador de cambio de velocidad recomendada por la caja de velocidades automática o manual pilotada'
+      de: 'Gangwechselanzeige des empfohlenen Gangs des Automatikgetriebes oder automatisierten Schaltgetriebes'
+      pl: 'Wyświetlenie wskaźnika zmiany zalecanego biegu automatycznej skrzyni biegów lub mechanicznej sterowanej skrzyni biegów'
+      hu: 'Vezérelt mechanikus sebességváltó vagy automata sebességváltó tanácsolt fokozatváltás kijelző kijelzése'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   OBC_LPG_000:
     bits: '2.5'
-    type: 'uint'
+    comment:
+      en: 'LPG information in the trip computer'
+      fr: 'Information GPL dans l''ordinateur de bord'
+      de: 'Autogas-Angaben im Bordcomputer'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   RESERVED_2:
     bits: '2.4-2.0'
@@ -58,51 +247,255 @@ params:
 
   OBC_STOP_START_000:
     bits: '3.7'
-    type: 'uint'
+    comment:
+      en: 'Stop and start system'
+      fr: 'Système Stop and Start'
+      es: 'Sistema Stop and start'
+      de: 'System Stop and start'
+      pl: 'System Stop and start'
+      hu: 'Stop and start rendszer'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   PUSH_VARIANT_CFG_002:
     bits: '3.6-3.4'
+    comment:
+      en: 'Variant of the push buttons'
+      fr: 'Variante des poussoirs'
+      de: 'Variante der Taster'
     type: 'uint'
 
   OUTLINE_000:
     bits: '3.3-3.2'
-    type: 'uint'
+    comment:
+      en: 'Body shape type'
+      fr: 'Type de silhouette'
+      es: 'Tipo de silueta'
+      de: 'Karosserieform'
+      pl: 'Typ Sylwetki'
+      hu: 'Körvonalrajz típus'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Two box'
+        fr: 'Bicorps'
+        es: 'Bicuerpo'
+        de: 'Schrägheck'
+        pl: 'Nadwozie dwubryłowe'
+        hu: 'Kétterű'
+      0x01:
+        en: 'Saloon'
+        fr: 'Tri-corps'
+        es: 'Tri-cuerpo'
+        de: 'Stufenheck'
+        pl: 'Trzybryłowe'
+        hu: 'Háromterű'
+      0x02:
+        en: 'Monospace'
+        fr: 'Monospace'
+        es: 'Monoespacio'
+        de: 'Großraumlimousine'
+        pl: 'Jednobryłowe'
+        hu: 'Egyterű'
+      0x03:
+        en: 'Other'
+        fr: 'Autre'
+        es: 'Otro'
+        de: 'Andere'
+        pl: 'Inne'
+        hu: 'Más'
 
   RLVV_SELECTION_000:
     bits: '3.1'
-    type: 'uint'
+    comment:
+      en: 'Selection of cruise control and speed limiter (RLVV)'
+      fr: 'Sélection régulateur et limiteur de vitesse (RLVV)'
+      de: 'Auswahl Tempomat und Geschwindigkeitsbegrenzer (RLVV)'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   OPTION_ADSD_000:
     bits: '3.0'
-    type: 'uint'
+    comment:
+      en: 'Option ADSD'
+      fr: 'Option ADSD'
+      de: 'Option ADSD'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   GBOX_000:
     bits: '4.7'
-    type: 'uint'
+    comment:
+      en: 'Gearbox information'
+      fr: 'Information boîte de vitesses'
+      de: 'Getriebeinformation'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   HYBRID_PERSONALIZATION_ACG_PRESENT_000:
     bits: '4.6'
+    comment:
+      en: 'Hybrid personalisation ACG'
+      fr: 'Personnalisation hybride ACG'
+      de: 'Hybrid-Personalisierung ACG'
     type: 'uint'
 
   HYBRID_MEL_REAR_000:
     bits: '4.5'
-    type: 'uint'
+    comment:
+      en: 'Rear electric machine of the hybrid drive'
+      fr: 'Machine électrique arrière de l''hybride'
+      de: 'Elektromaschine hinten des Hybridantriebs'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   DAA_PRESENCE_000:
     bits: '4.4'
-    type: 'uint'
+    comment:
+      en: 'DAA function'
+      fr: 'Fonction DAA'
+      de: 'Funktion DAA'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   LKA_VAL_PRESENCE_000:
     bits: '4.3'
-    type: 'uint'
+    comment:
+      en: 'Presence of the blind spot monitoring function on the vehicle'
+      fr: 'Présence de la fonction surveillance angle mort sur le véhicule'
+      es: 'Presencia de la función de vigilancia de ángulo muerto en el vehículo'
+      de: 'Vorhandensein der Funktion Toter-Winkel-System am Fahrzeug'
+      pl: 'Obecność funkcji nadzorowania martwego pola w pojeździe'
+      hu: 'Holt-tér felügyelet funkció érzékelőjének megléte a járművön'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   DYN_PACK_PRESENCE_000:
     bits: '4.2'
-    type: 'uint'
+    comment:
+      en: 'Dynamic driving function'
+      fr: 'Fonction conduite dynamique'
+      es: 'Función conducción dinámica'
+      de: 'Funktion dynamisches Fahren'
+      pl: 'Funkcja prowadzenia dynamicznego'
+      hu: 'Dinamikus vezetés funkció'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   DOORS_TYPE_000:
     bits: '4.1-4.0'
-    type: 'uint'
+    comment:
+      en: 'Sliding doors'
+      fr: 'Portes coulissantes'
+      de: 'Schiebetüren'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Without sliding doors'
+        fr: 'Sans portes coulissantes'
+        de: 'Ohne Schiebetüren'
+      0x01:
+        en: 'Sliding door on the right'
+        fr: 'Porte coulissante droite'
+        de: 'Schiebetür rechts'
+      0x02:
+        en: 'Sliding doors on both sides'
+        fr: 'Portes coulissantes'
+        de: 'Schiebetüren beidseitig'
 
   RESERVED_3:
     bits: '5.7-11.0'
@@ -110,6 +503,10 @@ params:
 
   DAT_BRAND_CFG_001:
     bits: '12.7-12.5'
+    comment:
+      en: 'Brand of the vehicle'
+      fr: 'Marque du véhicule'
+      de: 'Marke des Fahrzeugs'
     type: 'uint'
 
   RESERVED_4:
@@ -118,39 +515,165 @@ params:
 
   DAT_ADML_CFG_000:
     bits: '12.3'
-    type: 'uint'
+    comment:
+      en: 'Hands free starting access present'
+      fr: 'Présence de l''accès démarrage mains-libres'
+      es: 'Presencia del acceso arranque manos libres'
+      de: 'Vorhandensein Zugriff Starten ohne Schlüssel'
+      pl: 'Obecność dostępu do rozruchu z zestawu głośnomówiącego'
+      hu: 'A „szabad kéz” indítás hozzáférés jelenléte'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   DAT_STOP_START_CFG_000:
     bits: '12.2'
-    type: 'uint'
+    comment:
+      en: 'Presence of the "Stop and Start" function'
+      fr: 'Présence de la fonction Stop and Start'
+      es: 'Presencia de la función "Stop and Start"'
+      de: 'Vorhandensein der Funktion "Stop and Start"'
+      pl: 'Obecność funkcji "Stop and Start"'
+      hu: '"Stop and Start" funkció megléte esetén'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   TELLTALES_LKA_001:
     bits: '12.1'
+    comment:
+      en: 'Warning lamp of the lane keeping assistance (LKA)'
+      fr: 'Voyant de l''aide au maintien dans la voie (LKA)'
+      de: 'Kontrollleuchte des Spurhalteassistenten (LKA)'
     type: 'uint'
 
   SLI_000:
     bits: '12.0'
-    type: 'uint'
+    comment:
+      en: 'Speed limit indication function'
+      fr: 'Fonction indication de limitation de vitesse'
+      es: 'Función indicación del límite de velocidad'
+      de: 'Funktion Anzeige der Geschwindigkeitsbegrenzung'
+      pl: 'Funkcja wskazania ograniczenia prędkości'
+      hu: 'A sebességkorlátozás kijelzés funkció'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   TYPE_BAND_FM_000:
     bits: '13.7'
-    type: 'uint'
+    comment:
+      en: 'Type of aerial'
+      fr: 'Type d''antenne'
+      es: 'Tipo de antena'
+      de: 'Antennentyp'
+      pl: 'Typ anteny'
+      hu: 'Az antenna típusa'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'FM1 / FM2 aerial'
+        fr: 'Antenne FM1 / FM2'
+        es: 'Antena FM1 / FM2'
+        de: 'Antenne FM1 / FM2'
+        pl: 'Antena FM1 / FM2'
+        hu: 'FM1 / FM2 antenna'
+      0x01:
+        en: 'FM aerial'
+        fr: 'Antenne FM'
+        es: 'Antena FM'
+        de: 'Antenne FM'
+        pl: 'Antena FM'
+        hu: 'FM antenna'
 
   OPTION_EXPORT_NAVIGATION_000:
     bits: '13.6'
-    type: 'uint'
+    comment:
+      en: 'Navigation display exported to the cluster'
+      fr: 'Export de la navigation vers le combiné'
+      de: 'Navigationsanzeige im Kombiinstrument'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   TYPE_EXPORT_PRINCIPAL_2_001:
     bits: '13.5-13.3'
+    comment:
+      en: 'Type of the exported navigation display'
+      fr: 'Type de l''affichage de navigation exporté'
+      de: 'Art der exportierten Navigationsanzeige'
     type: 'uint'
 
   OPTION_EXPORT_AUDIO_000:
     bits: '13.2'
+    comment:
+      en: 'Audio information exported to the cluster'
+      fr: 'Export des informations audio vers le combiné'
+      de: 'Audioinformationen im Kombiinstrument'
     type: 'uint'
 
   DAT_ALARM_000:
     bits: '13.1'
-    type: 'uint'
+    comment:
+      en: 'Anti-theft alarm'
+      fr: 'Alarme antivol'
+      de: 'Diebstahlwarnanlage'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   RESERVED_5:
     bits: '13.0'
@@ -158,7 +681,29 @@ params:
 
   DAT_UREA_000:
     bits: '14.7'
-    type: 'uint'
+    comment:
+      en: 'Urea warning lamp'
+      fr: 'Voyant d''urée'
+      es: 'Testigo de urea'
+      de: 'Harnstoff-Kontrollleuchte'
+      pl: 'Kontrolka mocznika'
+      hu: 'AdBlue-adalék visszajelzés'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   RESERVED_6:
     bits: '14.6-14.0'
@@ -166,100 +711,328 @@ params:
 
   DAT_TYRES_PRESSUR_000:
     bits: '15.7'
-    type: 'uint'
+    comment:
+      en: 'Tyre pressure monitoring'
+      fr: 'Surveillance de la pression des pneumatiques'
+      de: 'Reifendrucküberwachung'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   RESERVED_7:
-    bits: '15.6-15.0'
-    unused: true
-
-  RESERVED_8:
-    bits: '16.7'
+    bits: '15.6-16.7'
     unused: true
 
   TYPE_EXPORT_MEDIA_000:
     bits: '16.6-16.5'
+    comment:
+      en: 'Type of the exported media display'
+      fr: 'Type de l''affichage média exporté'
+      de: 'Art der exportierten Medienanzeige'
     type: 'uint'
 
   TYPE_LISTE_PICTO_002:
     bits: '16.4'
-    type: 'uint'
+    comment:
+      en: 'Type of the pictogram list'
+      fr: 'Type de la liste des pictogrammes'
+      de: 'Art der Piktogrammliste'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   OPTION_EXPORT_INFO_TRAF_000:
     bits: '16.3'
+    comment:
+      en: 'Traffic information exported to the cluster'
+      fr: 'Export des informations trafic vers le combiné'
+      de: 'Verkehrsinformationen im Kombiinstrument'
     type: 'uint'
 
   TYPE_EXPORT_VIDEO_001:
     bits: '16.2-16.1'
+    comment:
+      en: 'Type of the exported video display'
+      fr: 'Type de l''affichage vidéo exporté'
+      de: 'Art der exportierten Videoanzeige'
     type: 'uint'
 
-  RESERVED_9:
-    bits: '16.0'
-    unused: true
-
-  RESERVED_10:
-    bits: '17.7'
+  RESERVED_8:
+    bits: '16.0-17.7'
     unused: true
 
   ALARM_GULF_COUNTRIES_000:
     bits: '17.6'
-    type: 'uint'
+    comment:
+      en: 'Overspeed alarm of the Gulf countries'
+      fr: 'Alerte de survitesse des pays du Golfe'
+      de: 'Geschwindigkeitswarnung der Golfstaaten'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
-  RESERVED_11:
-    bits: '17.5-17.0'
-    unused: true
-
-  RESERVED_12:
-    bits: '18.7-18.0'
+  RESERVED_9:
+    bits: '17.5-18.0'
     unused: true
 
   GAUGE_ENG_SPD_DIGIT_000:
     bits: '19.7'
-    type: 'uint'
+    comment:
+      en: 'Rev counter'
+      fr: 'Compte-tours'
+      es: 'Cuentarrevoluciones'
+      de: 'Drehzahlmesser'
+      pl: 'Obrotomierz'
+      hu: 'Fordulatszám-méro'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   HYBRID_PRESENT_000:
     bits: '19.6'
-    type: 'uint'
+    comment:
+      en: 'Hybrid page of the cluster'
+      fr: 'Page hybride du combiné'
+      de: 'Hybridseite des Kombiinstruments'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   OBC_000:
     bits: '19.5'
-    type: 'uint'
+    comment:
+      en: 'Trip computer'
+      fr: 'Ordinateur de bord'
+      de: 'Bordcomputer'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   XVV_PRESENCE_ACC_000:
     bits: '19.4'
-    type: 'uint'
+    comment:
+      en: 'Adapted cruise control'
+      fr: 'Régulation de vitesse véhicule adaptée'
+      es: 'Regulación de velocidad vehículo adaptada'
+      de: 'Adaptive Fahrzeuggeschwindigkeitsregelung'
+      pl: 'Regulacja adaptacyjna prędkości samochodu'
+      hu: 'Követő sebességszabályzó'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   SEAT_COUNT_000:
     bits: '19.3'
+    comment:
+      en: 'Seats, row 3'
+      fr: 'Sièges, rang 3'
+      es: 'Asientos, tercera fila'
+      de: 'Sitze Reihe 3'
+      pl: 'Siedzenia, rząd 3'
+      hu: 'Ülések, 3. üléssor'
     type: 'uint'
 
-  RESERVED_13:
+  RESERVED_10:
     bits: '19.2'
     unused: true
 
   PERSONALIZATION_PICTURE_EXPORT_000:
     bits: '19.1'
+    comment:
+      en: 'Screen background personalisation function'
+      fr: 'Fonction de personnalisation du fond d''écran'
+      es: 'Función de personalización del fondo de pantalla'
+      de: 'Personalisierungsfunktion des Bildschirmhintergrunds'
+      pl: 'Funkcja personalizacji tapety ekranu'
+      hu: 'Képernyő háttér egyéni kialakítás funkció'
     type: 'uint'
 
-  RESERVED_14:
+  RESERVED_11:
     bits: '19.0'
     unused: true
 
   CARLINE_001:
     bits: '20.7-20.4'
+    comment:
+      en: 'Car line (model family)'
+      fr: 'Ligne de véhicule (famille de modèles)'
+      de: 'Fahrzeuglinie (Modellfamilie)'
     type: 'uint'
 
   TELLTALES_SEAT_BT_RC_001:
     bits: '20.3-20.2'
+    comment:
+      en: 'Seat belt warning lamps of the rear seats'
+      fr: 'Voyants de ceinture des places arrière'
+      de: 'Gurtwarnleuchten der Rücksitze'
     type: 'uint'
 
-  RESERVED_15:
+  RESERVED_12:
     bits: '20.1'
     unused: true
 
   OPTION_EXPORT_MEDIA_000:
     bits: '20.0'
+    comment:
+      en: 'Media display exported to the cluster'
+      fr: 'Export du média vers le combiné'
+      de: 'Medienanzeige im Kombiinstrument'
     type: 'uint'
 
-  RESERVED_16:
+  RESERVED_13:
     bits: '21.7-21.0'
     unused: true
+
+  TYPE_FUNCT_ARCHI_000:
+    bits: '22.7'
+    comment:
+      en: 'Type of the functional architecture'
+      fr: 'Type d''architecture fonctionnelle'
+      de: 'Art der Funktionsarchitektur'
+    type: 'uint'
+
+  GAUGE_EN_CLIM_EL_DIG_000:
+    bits: '22.6'
+    comment:
+      en: 'Digital display of the energy of the electric air conditioning'
+      fr: 'Affichage numérique de l''énergie de la climatisation électrique'
+      de: 'Digitale Anzeige der Energie der elektrischen Klimaanlage'
+    type: 'uint'
+
+  PLV_VALIDATION_TYPE_000:
+    bits: '22.5'
+    comment:
+      en: 'Validation type of PLV'
+      fr: 'Type de validation PLV'
+      de: 'Validierungsart PLV'
+    type: 'uint'
+
+  RESERVED_14:
+    bits: '22.4-22.0'
+    unused: true
+
+  BR_MODE_MEMORIZATION_000:
+    bits: '23.7'
+    comment:
+      en: 'Memorisation of the brake mode'
+      fr: 'Mémorisation du mode de freinage'
+      de: 'Speicherung des Bremsmodus'
+    type: 'uint'
+
+  TELLTAL_PARK_BR_TYPE_000:
+    bits: '23.6'
+    comment:
+      en: 'Type of handbrake'
+      fr: 'Type de frein de stationnement'
+      es: 'Tipo de freno de estacionamiento'
+      de: 'Typ der Handbremse'
+      pl: 'Typ hamulca postojowego'
+      hu: 'A rögzítőfék típusa'
+    type: 'uint'
+
+  RESERVED_15:
+    bits: '23.5-24.3'
+    unused: true
+
+  REGUL_ADAS_GSR_V2_000:
+    bits: '24.2'
+    comment:
+      en: 'Driving assistance of the General Safety Regulation, version 2 (GSR 2)'
+      fr: 'Aides à la conduite du règlement général de sécurité, version 2 (GSR 2)'
+      de: 'Fahrerassistenz der Allgemeinen Sicherheitsverordnung, Version 2 (GSR 2)'
+    type: 'uint'
+
+  SLI_ENCAP_2020_000:
+    bits: '24.1'
+    comment:
+      en: 'Speed limit indication of Euro NCAP 2020'
+      fr: 'Indication de limitation de vitesse Euro NCAP 2020'
+      de: 'Anzeige der Geschwindigkeitsbegrenzung nach Euro NCAP 2020'
+    type: 'uint'
+
+  DAT_DG_HY_TYPE_HY_000:
+    bits: '24.0'
+    comment:
+      en: 'Hybrid engine type'
+      fr: 'Type de moteur hybride'
+      es: 'Tipo de motor híbrido'
+      de: 'Typ des Hybrid-Motors'
+      pl: 'Typ silnika hybrydowego'
+      hu: 'Hibridmotor típusa'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Thermal or PHEV'
+        fr: 'Thermique ou PHEV'
+        es: 'Térmico o PHEV'
+        de: 'Thermisch oder PHEV'
+        pl: 'Cieplny albo PHEV'
+        hu: 'Hő vagy PHEV'
+      0x01:
+        en: 'MHEV'
+        fr: 'MHEV'
+        es: 'MHEV'
+        de: 'MHEV'
+        pl: 'MHEV'
+        hu: 'MHEV'

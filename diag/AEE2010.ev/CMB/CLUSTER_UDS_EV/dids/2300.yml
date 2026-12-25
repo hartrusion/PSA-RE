@@ -1,22 +1,36 @@
 did: 0x2300
 name: 'DID_2300'
 display_name:
-  en: 'Data record 0x2300 (29 values)'
-  fr: 'Enregistrement 0x2300 (29 valeurs)'
+  en: 'Display configurations and ambiences of the instrument cluster'
+  fr: 'Configurations d''affichage et ambiances du combiné'
+  de: 'Anzeigekonfigurationen und Ambiente des Kombiinstruments'
+comment:
+  en: 'Telecoding record of the display configurations of the cluster (classic, driving assistance, map, lighting, personal), their positions in the list, the ambiences and the digital gauges. Older software answers with fewer bytes (9 bytes on P2JO_V7 with software 22605).'
+  fr: 'Enregistrement de télécodage des configurations d''affichage du combiné (classique, aides à la conduite, carto, éclairage, perso), de leurs positions dans la liste, des ambiances et des jauges numériques. Les logiciels plus anciens répondent avec moins d''octets (9 octets sur P2JO_V7, logiciel 22605).'
+  de: 'Telecodierungsdatensatz der Anzeigekonfigurationen des Kombiinstruments (klassisch, Fahrerassistenz, Karte, Beleuchtung, persönlich), ihrer Positionen in der Liste, des Ambientes und der digitalen Anzeigen. Ältere Software antwortet mit weniger Bytes (9 Bytes bei P2JO_V7 mit Software 22605).'
 kind: 'config'
 access: 'read-write'
-length: 8
+length: 10
 
 params:
   PERSONALIZATION_POS_001:
     bits: '1.7-1.5'
+    comment:
+      en: 'Position of the personal configuration in the list'
+      fr: 'Position de la configuration perso dans la liste'
+      de: 'Position der persönlichen Konfiguration in der Liste'
     type: 'uint'
-    offset: 1
 
   AMBIANCE_DEFAULT_000:
     bits: '1.4-1.2'
+    comment:
+      en: 'Number of the default ambience'
+      fr: 'Numéro de l''ambiance par défaut'
+      es: 'Número del ambiente por defecto'
+      de: 'Standardmäßige Nummer der Umgebung'
+      pl: 'Domyślna liczba źródeł światła nastrojowego'
+      hu: 'Az alapértelmezett hangulat száma'
     type: 'uint'
-    offset: 1
 
   RESERVED:
     bits: '1.1-1.0'
@@ -24,146 +38,602 @@ params:
 
   WLC_ANIMATION_LCD_SEQUENCE_000:
     bits: '2.7-2.4'
+    comment:
+      en: 'Display animation of the wireless charger (WLC)'
+      fr: 'Animation de l''écran du chargeur sans fil (WLC)'
+      de: 'Displayanimation des kabellosen Ladegeräts (WLC)'
     type: 'uint'
-    offset: 1
 
-  RESERVED_2:
+  RESERVED_CONFIG1_CFG_000:
     bits: '2.3'
-    unused: true
+    comment:
+      en: 'Reserved place 1 for a new configuration in the list'
+      fr: 'Place réservée 1 pour une nouvelle configuration dans la liste'
+      de: 'Reservierter Platz 1 für eine neue Konfiguration in der Liste'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
-  RESERVED_3:
+  RESERVED_CONFIG2_CFG_000:
     bits: '2.2'
-    unused: true
+    comment:
+      en: 'Reserved place 2 for a new configuration in the list'
+      fr: 'Place réservée 2 pour une nouvelle configuration dans la liste'
+      de: 'Reservierter Platz 2 für eine neue Konfiguration in der Liste'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
-  RESERVED_4:
+  RESERVED_CONFIG3_CFG_000:
     bits: '2.1'
-    unused: true
+    comment:
+      en: 'Reserved place 3 for a new configuration in the list'
+      fr: 'Place réservée 3 pour une nouvelle configuration dans la liste'
+      de: 'Reservierter Platz 3 für eine neue Konfiguration in der Liste'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
-  RESERVED_5:
+  HY_PERSO_ACG_PRESENT_000:
     bits: '2.0'
-    unused: true
+    comment:
+      en: 'Hybrid personalisation ACG'
+      fr: 'Personnalisation hybride ACG'
+      de: 'Hybrid-Personalisierung ACG'
+    type: 'uint'
 
   OPTION_EXPORT_POI_RA_000:
     bits: '3.7'
+    comment:
+      en: 'Points of interest and radar alerts exported to the cluster'
+      fr: 'Export des points d''intérêt et alertes radar vers le combiné'
+      de: 'Sonderziele und Radarwarnungen im Kombiinstrument'
     type: 'uint'
 
   PERSONALIZATION_CFG_000:
     bits: '3.6'
-    type: 'uint'
+    comment:
+      en: 'Personal configuration in the list of display configurations'
+      fr: 'Configuration perso dans la liste des configurations d''affichage'
+      de: 'Persönliche Konfiguration in der Liste der Anzeigekonfigurationen'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   DAT_CLASSIC_CFG_000:
     bits: '3.5'
-    type: 'uint'
+    comment:
+      en: 'Classic configuration in the list of display configurations'
+      fr: 'Configuration classique dans la liste des configurations d''affichage'
+      de: 'Klassische Konfiguration in der Liste der Anzeigekonfigurationen'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   ADAS_CFG_000:
     bits: '3.4'
-    type: 'uint'
+    comment:
+      en: 'Driving assistance configuration in the list of display configurations'
+      fr: 'Configuration aides à la conduite dans la liste des configurations d''affichage'
+      de: 'Fahrerassistenz-Konfiguration in der Liste der Anzeigekonfigurationen'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   CARTO_CFG_000:
     bits: '3.3'
-    type: 'uint'
+    comment:
+      en: 'Map configuration in the list of display configurations'
+      fr: 'Configuration carto dans la liste des configurations d''affichage'
+      de: 'Kartenkonfiguration in der Liste der Anzeigekonfigurationen'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   LIGHT_CFG_000:
     bits: '3.2'
-    type: 'uint'
+    comment:
+      en: 'Lighting configuration in the list of display configurations'
+      fr: 'Configuration éclairage dans la liste des configurations d''affichage'
+      de: 'Beleuchtungskonfiguration in der Liste der Anzeigekonfigurationen'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   GBY_ANIMATION_LCD_SEQUENCE_000:
     bits: '3.1-4.6'
+    comment:
+      en: 'Display animation when leaving the vehicle (goodbye)'
+      fr: 'Animation de l''écran à la sortie du véhicule (au revoir)'
+      de: 'Displayanimation beim Verlassen des Fahrzeugs (Abschied)'
     type: 'uint'
-    offset: 1
 
-  RESERVED_6:
+  RESERVED_2:
     bits: '4.5-4.4'
     unused: true
 
   DAT_CLASSIC_POS_001:
     bits: '4.3-4.1'
+    comment:
+      en: 'Position of the classic configuration in the list'
+      fr: 'Position de la configuration classique dans la liste'
+      de: 'Position der klassischen Konfiguration in der Liste'
     type: 'uint'
-    offset: 1
 
   ADAS_POS_001:
     bits: '4.0-5.6'
+    comment:
+      en: 'Position of the driving assistance configuration in the list'
+      fr: 'Position de la configuration aides à la conduite dans la liste'
+      de: 'Position der Fahrerassistenz-Konfiguration in der Liste'
     type: 'uint'
-    offset: 1
 
   CARTO_POS_001:
     bits: '5.5-5.3'
+    comment:
+      en: 'Position of the map configuration in the list'
+      fr: 'Position de la configuration carto dans la liste'
+      de: 'Position der Kartenkonfiguration in der Liste'
     type: 'uint'
-    offset: 1
 
   LIGHT_POS_001:
     bits: '5.2-5.0'
+    comment:
+      en: 'Position of the lighting configuration in the list'
+      fr: 'Position de la configuration éclairage dans la liste'
+      de: 'Position der Beleuchtungskonfiguration in der Liste'
     type: 'uint'
-    offset: 1
 
-  RESERVED_7:
+  RESERVED_CONFIG1_POS_001:
     bits: '6.7-6.5'
-    unused: true
+    comment:
+      en: 'Position of the reserved configuration 1 in the list'
+      fr: 'Position de la configuration réservée 1 dans la liste'
+      de: 'Position der reservierten Konfiguration 1 in der Liste'
+    type: 'uint'
 
-  RESERVED_8:
+  RESERVED_CONFIG2_POS_001:
     bits: '6.4-6.2'
-    unused: true
+    comment:
+      en: 'Position of the reserved configuration 2 in the list'
+      fr: 'Position de la configuration réservée 2 dans la liste'
+      de: 'Position der reservierten Konfiguration 2 in der Liste'
+    type: 'uint'
 
-  RESERVED_9:
+  RESERVED_CONFIG3_POS_001:
     bits: '6.1-7.7'
-    unused: true
+    comment:
+      en: 'Position of the reserved configuration 3 in the list'
+      fr: 'Position de la configuration réservée 3 dans la liste'
+      de: 'Position der reservierten Konfiguration 3 in der Liste'
+    type: 'uint'
 
   BLACK_PRESENCE_000:
     bits: '7.6'
+    comment:
+      en: 'Empty configuration in personal mode (black panel)'
+      fr: 'Configuration vide en mode perso (écran noir)'
+      de: 'Leere Konfiguration im persönlichen Modus (schwarzes Display)'
     type: 'uint'
 
   GAUGE_VHL_SPD_DIGIT_000:
     bits: '7.5'
-    type: 'uint'
+    comment:
+      en: 'Digital vehicle speed display'
+      fr: 'Affichage numérique de la vitesse du véhicule'
+      de: 'Digitale Geschwindigkeitsanzeige'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   GAUGE_FUEL_LVL_DIGIT_000:
     bits: '7.4'
+    comment:
+      en: 'Digital fuel level display'
+      fr: 'Affichage numérique du niveau de carburant'
+      de: 'Digitale Kraftstoffstandsanzeige'
     type: 'uint'
 
   GAUGE_COOL_TEMPERATURE_DIGI_000:
     bits: '7.3'
-    type: 'uint'
+    comment:
+      en: 'Engine coolant temperature indicator'
+      fr: 'Indicateur de température du liquide de refroidissement moteur'
+      es: 'Indicador de temperatura del líquido de refrigeración del motor'
+      de: 'Temperaturanzeige des Motorkühlmittels'
+      pl: 'Wskaźnik temperatury płynu chłodzącego silnik'
+      hu: 'Motorhűtővíz-hőmérséklet kijelzése'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   OBC_PUSH_000:
     bits: '7.2'
+    comment:
+      en: 'Trip computer push button'
+      fr: 'Poussoir de l''ordinateur de bord'
+      de: 'Taster des Bordcomputers'
     type: 'uint'
 
   OBC_POPUPPAGE_000:
     bits: '7.1'
-    type: 'uint'
+    comment:
+      en: 'Pop-up page of the trip computer'
+      fr: 'Page pop-up de l''ordinateur de bord'
+      de: 'Pop-up-Seite des Bordcomputers'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   OBC_PERMANENTPAGE_000:
     bits: '7.0'
-    type: 'uint'
+    comment:
+      en: 'Permanent page of the trip computer'
+      fr: 'Page permanente de l''ordinateur de bord'
+      de: 'Dauerhafte Seite des Bordcomputers'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        de: 'Nicht vorhanden'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        de: 'Vorhanden'
 
   MENU_AMBIANCE_8_001:
     bits: '8.7'
-    type: 'uint'
+    comment:
+      en: 'Presence of ambience 8'
+      fr: 'Présence de l''ambiance 8'
+      es: 'Presencia del ambiente 8'
+      de: 'Vorhandensein der Umgebung 8'
+      pl: 'Obecność oświetlenia nastrojowego 8'
+      hu: 'A(z) 8 hangulat jelenléte'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   MENU_AMBIANCE_7_001:
     bits: '8.6'
-    type: 'uint'
+    comment:
+      en: 'Presence of ambience 7'
+      fr: 'Présence de l''ambiance 7'
+      es: 'Presencia del ambiente 7'
+      de: 'Vorhandensein der Umgebung 7'
+      pl: 'Obecność oświetlenia nastrojowego 7'
+      hu: 'A(z) 7 hangulat jelenléte'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   MENU_AMBIANCE_6_001:
     bits: '8.5'
-    type: 'uint'
+    comment:
+      en: 'Presence of ambience 6'
+      fr: 'Présence de l''ambiance 6'
+      es: 'Presencia del ambiente 6'
+      de: 'Vorhandensein der Umgebung 6'
+      pl: 'Obecność oświetlenia nastrojowego 6'
+      hu: 'A(z) 6 hangulat jelenléte'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   MENU_AMBIANCE_5_001:
     bits: '8.4'
-    type: 'uint'
+    comment:
+      en: 'Presence of ambience 5'
+      fr: 'Présence de l''ambiance 5'
+      es: 'Presencia del ambiente 5'
+      de: 'Vorhandensein der Umgebung 5'
+      pl: 'Obecność oświetlenia nastrojowego 5'
+      hu: 'A(z) 5 hangulat jelenléte'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   MENU_AMBIANCE_4_001:
     bits: '8.3'
-    type: 'uint'
+    comment:
+      en: 'Presence of ambience 4'
+      fr: 'Présence de l''ambiance 4'
+      es: 'Presencia del ambiente 4'
+      de: 'Vorhandensein der Umgebung 4'
+      pl: 'Obecność oświetlenia nastrojowego 4'
+      hu: 'A(z) 4 hangulat jelenléte'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   MENU_AMBIANCE_3_001:
     bits: '8.2'
-    type: 'uint'
+    comment:
+      en: 'Presence of ambience 3'
+      fr: 'Présence de l''ambiance 3'
+      es: 'Presencia del ambiente 3'
+      de: 'Vorhandensein der Umgebung 3'
+      pl: 'Obecność oświetlenia nastrojowego 3'
+      hu: 'A(z) 3 hangulat jelenléte'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   MENU_AMBIANCE_2_001:
     bits: '8.1'
-    type: 'uint'
+    comment:
+      en: 'Presence of ambience 2'
+      fr: 'Présence de l''ambiance 2'
+      es: 'Presencia del ambiente 2'
+      de: 'Vorhandensein der Umgebung 2'
+      pl: 'Obecność oświetlenia nastrojowego 2'
+      hu: 'A(z) 2 hangulat jelenléte'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
 
   MENU_AMBIANCE_1_002:
     bits: '8.0'
+    comment:
+      en: 'Presence of ambience 1'
+      fr: 'Présence de l''ambiance 1'
+      es: 'Presencia del ambiente 1'
+      de: 'Vorhandensein der Umgebung 1'
+      pl: 'Obecność oświetlenia nastrojowego 1'
+      hu: 'A(z) 1 hangulat jelenléte'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Absent'
+        fr: 'Absent'
+        es: 'Ausente'
+        de: 'Nicht vorhanden'
+        pl: 'Brak'
+        hu: 'Hiányzik'
+      0x01:
+        en: 'Present'
+        fr: 'Présent'
+        es: 'Presente'
+        de: 'Vorhanden'
+        pl: 'Obecny'
+        hu: 'Jelen van'
+
+  WLC_BRIGHT_AMBIENCE_000:
+    bits: '9.7'
+    comment:
+      en: 'Ambience lighting of the wireless charger (WLC)'
+      fr: 'Éclairage d''ambiance du chargeur sans fil (WLC)'
+      de: 'Ambientebeleuchtung des kabellosen Ladegeräts (WLC)'
+    type: 'uint'
+
+  RESERVED_3:
+    bits: '9.6-10.3'
+    unused: true
+
+  AMBIA_DEFAULT_NORMAL_000:
+    bits: '10.2-10.0'
+    comment:
+      en: 'Default ambience'
+      fr: 'Ambiance par défaut'
+      es: 'Ambiente por defecto'
+      de: 'Standardmäßige Umgebung'
+      pl: 'Domyślny tryb oświetlenia nastrojowego'
+      hu: 'Alapértelmezett környezet'
     type: 'uint'
