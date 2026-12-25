@@ -1,0 +1,28 @@
+did: 0xDC8A
+name: 'DID_DC8A'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xDC8A'
+  fr: 'Enregistrement 0xDC8A'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'live'
+access: 'read'
+length: 4
+
+params:
+  MP_CONTROLE_PLAUSIBILITE:
+    bits: '1.7-4.0'
+    comment:
+      en: 'Plausibility check'
+      fr: 'Contrôle de plausibilité'
+      de: 'Plausibilitätskontrolle'
+      es: 'Control de plausibilidad'
+      it: 'Controllo di plausibilità'
+      pl: 'Kontrola wiarygodności'
+      hu: 'Elfogadhatóság ellenőrzése'
+      pt: 'Controlo de plausibilidade'
+      ru: '@P58350-POLUXDATA'
+      zh: '检查合理性'
+    type: 'uint'
+    units: 'state'

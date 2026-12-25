@@ -1,0 +1,26 @@
+did: 0xDC92
+name: 'DID_DC92'
+alt_names: ['RDBI_RecordDataIdentifier_DC92']
+display_name:
+  en: 'Data record 0xDC92'
+  fr: 'Enregistrement 0xDC92'
+kind: 'live'
+access: 'read'
+length: 4
+
+params:
+  MP_VALEUR_INITIALISATION_MACHINE_TRACTION_ELECTRIQUE_AVANT:
+    bits: '1.7-4.0'
+    comment:
+      en: 'Value in initialisation phase of the front electric drive machine'
+      fr: 'Valeur en phase d''initialisation de la machine de traction électrique avant'
+      de: 'Wert in der Initialisierungsphase des Elektroantriebsmotors vorn'
+      es: 'Valor en fase de inicialización de la máquina de tracción eléctrica delantera'
+      it: 'Valore in fase d''inizializzazione del motore di trazione elettrico anteriore'
+      pl: 'Wartość w fazie inicjalizacji przedniej maszyny trakcji elektrycznej'
+      hu: 'Érték az első meghajtó elektromotor inicializálási szakaszában'
+      pt: 'Valor em fase de inicialização do motor de tração elétrica dianteiro'
+      ru: 'Значение на фазе инициализации передней тяговой электромашины'
+      zh: '前电动驱动单元初始化阶段的值'
+    type: 'uint'
+    units: 'state'
