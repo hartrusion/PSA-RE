@@ -1,0 +1,25 @@
+did: 0xD55A
+name: 'DID_D55A'
+alt_names: ['RDBI_RecordDataFilter_D55A', 'WDBI_RecordDataFilter_D55A']
+display_name:
+  en: 'Data record 0xD55A'
+  fr: 'Enregistrement 0xD55A'
+comment:
+  en: 'Stato DiagnostiSession  read'
+kind: 'config'
+access: 'read-write'
+length: 1
+
+params:
+  CFG_GNK_BSI_UCECAN_STARLINE_000:
+    bits: '1.0'
+    type: 'bool'
+    values:
+      0x00:
+        en: 'Absent'
+      0x01:
+        en: 'Present'
+
+  LIBRE_7654321:
+    bits: '1.7-1.1'
+    type: 'uint'

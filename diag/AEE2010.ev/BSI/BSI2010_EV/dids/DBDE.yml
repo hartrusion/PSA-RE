@@ -1,0 +1,50 @@
+did: 0xDBDE
+name: 'DID_DBDE'
+alt_names: ['RDBI_RecordDataFilter_DBDE']
+display_name:
+  en: 'Data record 0xDBDE'
+  fr: 'Enregistrement 0xDBDE'
+comment:
+  en: 'Stato DiagnostiSession  read'
+kind: 'live'
+access: 'read'
+length: 1
+
+params:
+  MP_CONFIRMATION_INHIBITION_FCT_AIDE_STATIONNEMENT_AUTO:
+    bits: '1.0'
+    comment:
+      en: 'confirmation of the inhibiting of the automatic parking assistance function'
+      fr: 'confirmation de l''inhibition de la fonction d''aide au stationnement automatique'
+      de: 'Bestätigung der Deaktivierung der Funktion automatische Einparkhilfe'
+      es: 'confirmación de inhibición de la función de ayuda al estacionamiento automático'
+      it: 'conferma della disattivazione della funzione parcheggio assistito automatico'
+      pl: 'potwierdzenie wyłączenia funkcji automatycznego wspomagania parkowania'
+      hu: 'az automatikus parkolást segítő funkció letiltásának megerősítése'
+      pt: 'confirmação da inibição da função de ajuda ao estacionamento automático'
+      ru: 'подтверждение отключения функции автоматической помощи при парковке'
+      zh: '确认禁用自动驻车辅助功能'
+    type: 'bool'
+    values:
+      0x00:
+        en: 'confirmation not received'
+        fr: 'confirmation non reçue'
+        de: 'Bestätigung nicht erhalten'
+        es: 'confirmación no recibida'
+        it: 'conferma non ricevuta'
+        pl: 'potwierdzenie nieotrzymane'
+        hu: 'megerősítés nincs vételezve'
+        pt: 'confirmação não recebida'
+        ru: 'подтверждение не получено'
+        zh: '未收到确认'
+      0x01:
+        en: 'confirmation received'
+        fr: 'confirmation reçue'
+        de: 'Bestätigung erhalten'
+        es: 'confirmación recibida'
+        it: 'conferma ricevuta'
+        pl: 'potwierdzenie otrzymane'
+        hu: 'megerősítés vételezve'
+        pt: 'confirmação recebida'
+        ru: 'подтверждение получено'
+        zh: '已收到确认'

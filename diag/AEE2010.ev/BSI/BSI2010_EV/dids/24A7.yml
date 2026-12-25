@@ -1,0 +1,31 @@
+did: 0x24A7
+name: 'DID_24A7'
+alt_names: ['RDBI_RecordDataFilter_24A7', 'WDBI_RecordDataFilter_24A7']
+display_name:
+  en: 'Data record 0x24A7'
+  fr: 'Enregistrement 0x24A7'
+comment:
+  en: 'Stato DiagnostiSession  read'
+kind: 'config'
+access: 'read-write'
+length: 1
+
+params:
+  CFG_GHO_BSI_CAPAC_MAJ_LOG_VHL_000:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'cPRISE_ABSENT'
+      0x01:
+        en: 'cPRISE_DIAG'
+      0x02:
+        en: 'cPRISE_DIAG+USB'
+      0x03:
+        en: 'cPRISE_DIAG+USB+OTA_POINT_A_PT'
+      0x04:
+        en: 'cPRISE_DIAG+USB+OTA_SUPERVISE'
+      0x05:
+        en: 'cPRISE_DIAG+OTA_SUPERVISE'
+      0x06:
+        en: 'cPRISE_DIAG+OTA_POINT_A_PT'

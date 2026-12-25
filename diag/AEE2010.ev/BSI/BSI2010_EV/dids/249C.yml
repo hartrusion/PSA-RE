@@ -1,0 +1,21 @@
+did: 0x249C
+name: 'DID_249C'
+alt_names: ['RDBI_RecordDataFilter_249C', 'WDBI_RecordDataFilter_249C']
+display_name:
+  en: 'Data record 0x249C'
+  fr: 'Enregistrement 0x249C'
+comment:
+  en: 'Stato DiagnostiSession  read'
+kind: 'config'
+access: 'read-write'
+length: 1
+
+params:
+  CFG_GF4_BSI_NUM_CAL_CLIM_000:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'différent de corée'
+      0x01:
+        en: 'Corée'

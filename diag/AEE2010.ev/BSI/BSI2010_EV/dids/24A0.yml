@@ -1,0 +1,25 @@
+did: 0x24A0
+name: 'DID_24A0'
+alt_names: ['RDBI_RecordDataFilter_24A0', 'WDBI_RecordDataFilter_24A0']
+display_name:
+  en: 'Data record 0x24A0'
+  fr: 'Enregistrement 0x24A0'
+comment:
+  en: 'Stato DiagnostiSession  read'
+kind: 'config'
+access: 'read-write'
+length: 1
+
+params:
+  CFG_GGC_BSI_PRESENCE_DIAG_BATT_000:
+    bits: '1.0'
+    type: 'bool'
+    values:
+      0x00:
+        en: 'CFG_GGC_BSI_PRESENCE_DIAG_BATT_000_0'
+      0x01:
+        en: 'CFG_GGC_BSI_PRESENCE_DIAG_BATT_000_1'
+
+  LIBRE_7654321:
+    bits: '1.7-1.1'
+    type: 'uint'

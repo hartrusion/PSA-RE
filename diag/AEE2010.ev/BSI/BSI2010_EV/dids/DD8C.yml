@@ -1,0 +1,50 @@
+did: 0xDD8C
+name: 'DID_DD8C'
+alt_names: ['RDBI_RecordDataFilter_DD8C']
+display_name:
+  en: 'Data record 0xDD8C'
+  fr: 'Enregistrement 0xDD8C'
+comment:
+  en: 'Stato DiagnostiSession  read'
+kind: 'live'
+access: 'read'
+length: 1
+
+params:
+  MP_INHIBITION_FCT_AIDE_STATIONNEMENT_AUTO:
+    bits: '1.0'
+    comment:
+      en: 'deactivation of the automatic parking assistance function'
+      fr: 'inhibition de la fonction d''aide au stationnement automatique'
+      de: 'Deaktivierung der Funktion automatische Einparkhilfe'
+      es: 'inhibición de la función de ayuda al estacionamiento automático'
+      it: 'disabilitazione della funzione parcheggio automatico'
+      pl: 'wyłączenie funkcji automatycznego wspomagania parkowania'
+      hu: 'az automatikus parkolást segítő funkció tiltása'
+      pt: 'inibição da função de ajuda ao estacionamento automático'
+      ru: 'отключение работы функции автоматической помощи при парковке'
+      zh: '禁用自动驻车辅助功能'
+    type: 'bool'
+    values:
+      0x00:
+        en: 'inhibiting inactive'
+        fr: 'inhibition inactive'
+        de: 'Unterbindung inaktiv'
+        es: 'inhibición inactiva'
+        it: 'disattivazione non attiva'
+        pl: 'wyłączenie nieaktywne'
+        hu: 'letiltás nem aktív'
+        pt: 'inibição inativa'
+        ru: 'отключение не активировано'
+        zh: '禁止停用'
+      0x01:
+        en: 'inhibiting active'
+        fr: 'inhibition active'
+        de: 'Unterbindung aktiv'
+        es: 'inhibición activa'
+        it: 'disattivazione attiva'
+        pl: 'wyłączenie aktywne'
+        hu: 'letiltás aktív'
+        pt: 'inibição ativa'
+        ru: 'отключение активировано'
+        zh: '禁止激活'

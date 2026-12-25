@@ -1,0 +1,25 @@
+did: 0x24A3
+name: 'DID_24A3'
+alt_names: ['RDBI_RecordDataFilter_24A3', 'WDBI_RecordDataFilter_24A3']
+display_name:
+  en: 'Data record 0x24A3'
+  fr: 'Enregistrement 0x24A3'
+comment:
+  en: 'Stato DiagnostiSession  read'
+kind: 'config'
+access: 'read-write'
+length: 1
+
+params:
+  CFG_GHJ_BSI_FRONT_ELECT_MACHINE_000:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'cFEM_Without'
+      0x01:
+        en: 'cFEM_ZAE'
+      0x02:
+        en: 'cFEM_ZLC'
+      0x03:
+        en: 'cFEM_ZLE'
