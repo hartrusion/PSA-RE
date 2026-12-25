@@ -1,0 +1,27 @@
+did: 0xF18B
+name: 'DID_F18B'
+alt_names: ['ZF1']
+display_name:
+  en: 'Data record 0xF18B'
+  fr: 'Enregistrement 0xF18B'
+comment:
+  en: 'ECUManufacturingDateDataIdentifier'
+kind: 'identification'
+access: 'read'
+length: 3
+
+params:
+  ID_TRACABILITE_DATE_FABRICATION:
+    bits: '1.7-3.0'
+    comment:
+      en: 'production date'
+      fr: 'date de fabrication'
+      de: 'Fertigungsdatum'
+      es: 'fecha de producción'
+      it: 'data di fabbricazione'
+      pl: 'data produkcji'
+      hu: 'gyártási időpont'
+      pt: 'data de fabrico'
+      ru: 'дата изготовления'
+      zh: '生产日期'
+    type: 'uint'

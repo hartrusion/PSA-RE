@@ -1,0 +1,16 @@
+did: 0xF18C
+name: 'DID_F18C'
+alt_names: ['ZF2']
+display_name:
+  en: 'Data record 0xF18C'
+  fr: 'Enregistrement 0xF18C'
+comment:
+  en: 'ECUSerialNumberDataIdentifier'
+kind: 'identification'
+access: 'read'
+length: 1
+
+params:
+  ID_TRACA_NUM_SERIE_ASCII:
+    bits: '1.7-1.0'
+    type: 'str'
