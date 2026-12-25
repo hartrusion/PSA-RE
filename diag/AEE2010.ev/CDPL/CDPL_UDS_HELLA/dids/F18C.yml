@@ -1,0 +1,17 @@
+did: 0xF18C
+name: 'DID_F18C'
+alt_names: ['ZF2']
+display_name:
+  en: 'Data record 0xF18C'
+  fr: 'Enregistrement 0xF18C'
+comment:
+  en: 'ECU identification F18C'
+kind: 'identification'
+access: 'read'
+length: 4
+
+params:
+  ID_TRACABILITE_NUMERO_DE_SERIE_PIECE:
+    bits: '1.7-4.0'
+    type: 'uint'
+    units: 'Undefined'
