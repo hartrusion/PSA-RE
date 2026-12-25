@@ -98,6 +98,13 @@ variants:
   P2JO_A_V1:
     parts: ['9678826477']
     cars: ['P2']
+  P2JO_9842176077:
+    parts: ['9842176077']
+    cars: ['P2']
+    comment:
+      en: 'Read from an Opel Corsa-e of model year 2023'
+      fr: 'Lu sur une Opel Corsa-e, année-modèle 2023'
+      de: 'Ausgelesen aus einem Opel Corsa-e, Modelljahr 2023'
   P2_A_V1:
     parts: ['9678826477']
     cars: ['P2']

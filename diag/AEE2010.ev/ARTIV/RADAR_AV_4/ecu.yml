@@ -169,6 +169,9 @@ variants:
   P2JO_V9:
     parts: ['942598']
     cars: ['P2']
+  P2JO_V16:
+    parts: ['945643']
+    cars: ['P2']
   P2_V1:
     parts: ['932389']
     cars: ['P2']

@@ -10,7 +10,7 @@ display_name:
 kind: 'live'
 access: 'read'
 length: 2
-variants: ['D34_V5', 'D34_V6', 'P2_V5', 'P2_V7', 'P2_V8', 'P2_V9']
+variants: ['D34_V5', 'D34_V6', 'P2_V5', 'P2_V7', 'P2_V8', 'P2_V9', 'V102']
 
 params:
   REFRIGERANT_TEMPERATURE_MEASURED_HEATING_CIRCUIT:

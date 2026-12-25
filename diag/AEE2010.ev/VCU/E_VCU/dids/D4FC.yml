@@ -3,7 +3,7 @@ name: 'D4FC'
 kind: 'other'
 access: 'read'
 length: 1
-variants: ['D34_V6', 'P2_V8']
+variants: ['D34_V6', 'P2_V8', 'V102']
 
 params:
   D4FC:

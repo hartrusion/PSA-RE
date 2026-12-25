@@ -16,6 +16,7 @@ variants:
   - 'P2_V7'
   - 'P2_V8'
   - 'P2_V9'
+  - 'V102'
 
 params:
   TEMPERATURE_SENSOR_N2_EMBASE_AC:

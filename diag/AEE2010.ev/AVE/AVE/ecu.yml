@@ -227,6 +227,9 @@ variants:
   V1_P2JO_2:
     parts: ['9815882080']
     cars: ['P2']
+  V1_P2JO_3:
+    parts: ['9845148280']
+    cars: ['P2']
   V1_P2_1:
     parts: ['9815905380']
     cars: ['P2']

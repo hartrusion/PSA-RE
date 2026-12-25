@@ -10,7 +10,7 @@ display_name:
 kind: 'live'
 access: 'read'
 length: 2
-variants: ['D34_V1', 'D34_V2', 'D34_V3', 'P2JO_V1', 'P2JO_V2', 'P2_V1', 'P2_V2', 'P2_V3', 'P2_V6']
+variants: ['D34_V1', 'D34_V2', 'D34_V3', 'P2JO_V1', 'P2JO_V2', 'P2_V1', 'P2_V2', 'P2_V3', 'P2_V6', 'V102']
 
 params:
   ELECTRIC_DRIVE_TRAIN_COOLING_CIRCUIT_COOLANT:

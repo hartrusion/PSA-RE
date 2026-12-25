@@ -61,6 +61,9 @@ variants:
   MSB_BMU_CTE1_P2JO_V2:
     parts: ['938054']
     cars: ['P2']
+  MSB_BMU_CTE1_P2JO_V31:
+    parts: ['967600']
+    cars: ['P2']
   MSB_BMU_CTE1_P2_V1:
     parts: ['936785']
     cars: ['P2']
