@@ -1,60 +1,21 @@
 did: 0xD401
-name: 'STATUS_ELECTRIC_STEERING_LOCK'
+name: 'SUPPORTED_DIDS_D800'
 display_name:
-  en: 'Status of the electric steering lock'
-  fr: 'Etat de l''antivol électrique de direction'
-  es: 'Estado del antirrobo eléctrico de dirección'
-  de: 'Zustand des elektrischen Zündschlosses'
-  pl: 'Stan blokady przeciwkradzieżowej elektrycznej kierownicy'
-  hu: 'Az elektromos kormányzár állapota'
-kind: 'live'
+  en: 'List of the supported DIDs from 0xD800'
+  fr: 'Liste des DID supportés à partir de 0xD800'
+  de: 'Liste der unterstützten DIDs ab 0xD800'
+comment:
+  en: 'One of the lists of DIDs that 0xD400 names, two bytes per DID. Seen on part number 9809154880 with 45 DIDs, 0xD800 to 0xD835. The Diagbox data describe a status of the electric steering lock with one byte here, which the two BSIs that were read did not confirm.'
+  fr: 'Une des listes de DID nommées par 0xD400, deux octets par DID. Vu sur la référence 9809154880 avec 45 DID, de 0xD800 à 0xD835. Les données Diagbox décrivent ici un état de l''antivol électrique de direction sur un octet, ce que les deux BSI lus n''ont pas confirmé.'
+  de: 'Eine der DID-Listen, die 0xD400 nennt, zwei Bytes je DID. Gesehen bei Teilenummer 9809154880 mit 45 DIDs, 0xD800 bis 0xD835. Die Diagbox-Daten beschreiben hier mit einem Byte den Zustand der elektrischen Lenkradverriegelung, was die beiden gelesenen BSI nicht bestätigt haben.'
+kind: 'other'
 access: 'read'
-length: 1
 
 params:
-  STATUS_ELECTRIC_STEERING_LOCK:
-    bits: '1.7-1.0'
+  SUPPORTED_DIDS:
+    bits: '1.7-n'
     comment:
-      en: 'Status of the electric steering lock'
-      fr: 'Etat de l''antivol électrique de direction'
-      es: 'Estado del antirrobo eléctrico de dirección'
-      de: 'Zustand des elektrischen Zündschlosses'
-      pl: 'Stan blokady przeciwkradzieżowej elektrycznej kierownicy'
-      hu: 'Az elektromos kormányzár állapota'
-    type: 'enum'
-    values:
-      0x01:
-        en: 'Locked mechanically'
-        fr: 'Verrouillé mécaniquement'
-        es: 'Bloqueado mecánicamente'
-        de: 'Mechanisch verriegelt'
-        pl: 'Zablokowana mechanicznie'
-        hu: 'Mechanikusan reteszelt'
-      0x02:
-        en: 'Unlocked mechanically'
-        fr: 'Déverrouillé mécaniquement'
-        es: 'Desbloqueado mecánicamente'
-        de: 'Mechanisch entriegelt'
-        pl: 'Odlokowana mechanicznie'
-        hu: 'Mechanikusan kireteszelt'
-      0x03:
-        en: 'Unlocking in progress'
-        fr: 'Déverrouillage en cours'
-        es: 'Desbloqueo en curso'
-        de: 'Entriegelung läuft'
-        pl: 'Odblokowanie w trakcie'
-        hu: 'Kireteszelés folyamatban'
-      0x04:
-        en: 'Faulty'
-        fr: 'En défaut'
-        es: 'En fallo'
-        de: 'In Fehler'
-        pl: 'Blędny'
-        hu: 'Hibás'
-      0x05:
-        en: 'Fresh attempt at unlocking or locking'
-        fr: 'Nouvelle tentative de déverrouillage ou de verrouillage'
-        es: 'Nuevo intento de desbloqueo o de bloqueo'
-        de: 'Neuer Versuch der Ent- oder Verriegelung'
-        pl: 'Nowa próba odblokowania lub zablokowania'
-        hu: 'Új reteszelési vagy kireteszelési kísérlet'
+      en: 'Supported DIDs, two bytes each'
+      fr: 'DID supportés, deux octets chacun'
+      de: 'Unterstützte DIDs, je zwei Bytes'
+    type: 'bytes'
