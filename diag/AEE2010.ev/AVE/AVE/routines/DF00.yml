@@ -1,0 +1,25 @@
+routine: 0xDF00
+name: 'ROUTINE_DF00'
+alt_names: ['SRBLID_RoutineControlType_81']
+display_name:
+  en: 'Routine 0xDF00'
+  fr: 'Routine 0xDF00'
+comment:
+  en: 'Evacuation and fill Start'
+  fr: 'Démarrage évacuation et remplissage'
+control: ['start']
+
+results:
+  ROUTINE_RESULT:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x02:
+        en: 'Control completed OK'
+        fr: 'Pilotage terminé OK'
+      0x01:
+        en: 'Control in progress'
+        fr: 'Pilotage en cours'
+      0x03:
+        en: 'Control status'
+        fr: 'Statut du pilotage'
