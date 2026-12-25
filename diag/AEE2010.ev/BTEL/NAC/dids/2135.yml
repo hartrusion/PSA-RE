@@ -1,0 +1,16 @@
+did: 0x2135
+name: 'DID_2135'
+alt_names: ['RDBI_RecordDataIdentifier_2135', 'WDBI_RecordDataIdentifier_2135']
+display_name:
+  en: 'Data record 0x2135'
+  fr: 'Enregistrement 0x2135'
+comment:
+  en: 'parametres Identifications'
+kind: 'config'
+access: 'read-write'
+length: 1
+
+params:
+  CFG_GQ6_BTEL_DAT_DG_ADAS_GSR_V2_000:
+    bits: '1.0'
+    type: 'uint'
