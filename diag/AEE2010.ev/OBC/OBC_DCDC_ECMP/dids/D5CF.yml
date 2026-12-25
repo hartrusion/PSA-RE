@@ -1,0 +1,30 @@
+did: 0xD5CF
+name: 'DID_D5CF'
+alt_names: ['RDBI_RecordDataIdentifier_D5CF']
+display_name:
+  en: 'Data record 0xD5CF'
+  fr: 'Enregistrement 0xD5CF'
+comment:
+  en: 'Etat de connexion de l''ensemble chargeur embraqué / convertisseur de tension continue'
+kind: 'live'
+access: 'read'
+length: 2
+variants: ['P2JO_V42']
+
+params:
+  MP_TENSION_ALIMENTATION_RESEAU_L2:
+    bits: '1.7-2.0'
+    comment:
+      en: 'Mains socket supply voltage(phase 2)'
+      fr: 'Tension d''alimentation de la prise électrique réseau(phase 2)'
+      de: 'Versorgungsspannung der Netzsteckdose(Phase 2)'
+      es: 'Tensión de alimentación de la toma eléctrica de la red(fase 2)'
+      it: 'Tensione d''alimentazione della presa elettrica rete(fase 2)'
+      pl: 'Napięcie zasilania gniazda elektrycznego sieci(faza 2)'
+      hu: 'A hálózati csatlakozóaljzat tápfeszültsége(f zis 2)'
+      pt: 'Tensão de alimentação da tomada elétrica de rede(fase 2)'
+      ru: 'Напряжение питания электрического разъема сети(фаза 2)'
+      zh: '主要插座电源电压(阶段 2)'
+    type: 'uint'
+    factor: 0.009999999776482582
+    units: 'V'

@@ -1,0 +1,31 @@
+did: 0xD5D2
+name: 'DID_D5D2'
+alt_names: ['RDBI_RecordDataIdentifier_D5D2']
+display_name:
+  en: 'Data record 0xD5D2'
+  fr: 'Enregistrement 0xD5D2'
+comment:
+  en: 'Courant d''alimentation de la prise électrique réseau (phase 3)'
+kind: 'live'
+access: 'read'
+length: 2
+variants: ['P2JO_V42']
+
+params:
+  MP_COURANT_ALIMENTATION_RESEAU_L3:
+    bits: '1.7-2.0'
+    comment:
+      en: 'Mains socket supply current (phase 3)'
+      fr: 'Courant d''alimentation de la prise électrique réseau (phase 3)'
+      de: 'Versorgungsstrom der Netzsteckdose (Phase 3)'
+      es: 'Corriente de alimentación de la toma eléctrica red (fase 3)'
+      it: 'Corrente d''alimentazione della presa elettrica rete (fase 3)'
+      pl: 'Prąd zasilania gniazda elektrycznego sieci (faza 3)'
+      hu: 'A hálózati csatlakozóaljzat tápellátóárama (f zis 3)'
+      pt: 'Corrente de alimentação da tomada elétrica de rede (fase 3)'
+      ru: 'Ток питания электрического разъема сети (фаза 3)'
+      zh: '主要插座电源电流 (阶段 3)'
+    type: 'uint'
+    factor: 0.0010000000474974513
+    units: 'A'
+

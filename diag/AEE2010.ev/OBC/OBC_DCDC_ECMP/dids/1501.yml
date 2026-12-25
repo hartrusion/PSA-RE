@@ -1,0 +1,51 @@
+did: 0x1501
+name: 'DID_1501'
+alt_names: ['RDBI_RecordDataIdentifier_1501', 'WDBI_RecordDataFilter_1501']
+display_name:
+  en: 'Data record 0x1501'
+  fr: 'Enregistrement 0x1501'
+comment:
+  en: 'état de fusible de la configuration de la puissance de charge de l?ensemble chargeur embarqué / convertisseur de tension continue'
+kind: 'config'
+access: 'read-write'
+length: 1
+variants: ['P2JO_V42']
+
+params:
+  MP_FUSIBLE_STATUS_OBC_POWER_CONFIGURATION:
+    bits: '1.0'
+    comment:
+      en: 'TBTétat du fusible de la configuration de la puissance de charge de l\x{2019}ensemble chargeur embarqué / convertisseur de tension continue'
+      fr: 'TBTétat du fusible de la configuration de la puissance de charge de l\x{2019}ensemble chargeur embarqué / convertisseur de tension continue'
+      de: 'TBTétat du fusible de la configuration de la puissance de charge de l\x{2019}ensemble chargeur embarqué / convertisseur de tension continue'
+      es: 'TBTétat du fusible de la configuration de la puissance de charge de l\x{2019}ensemble chargeur embarqué / convertisseur de tension continue'
+      it: 'TBTétat du fusible de la configuration de la puissance de charge de l\x{2019}ensemble chargeur embarqué / convertisseur de tension continue'
+      pl: 'TBTétat du fusible de la configuration de la puissance de charge de l\x{2019}ensemble chargeur embarqué / convertisseur de tension continue'
+      hu: 'TBTétat du fusible de la configuration de la puissance de charge de l\x{2019}ensemble chargeur embarqué / convertisseur de tension continue'
+      pt: 'TBTétat du fusible de la configuration de la puissance de charge de l\x{2019}ensemble chargeur embarqué / convertisseur de tension continue'
+      ru: 'TBTétat du fusible de la configuration de la puissance de charge de l\x{2019}ensemble chargeur embarqué / convertisseur de tension continue'
+      zh: 'TBTétat du fusible de la configuration de la puissance de charge de l\x{2019}ensemble chargeur embarqué / convertisseur de tension continue'
+    type: 'bool'
+    values:
+      0x00:
+        en: 'fuse open'
+        fr: 'fusible ouvert'
+        de: 'Sicherung offen'
+        es: 'fusible abierto'
+        it: 'fusibile aperto'
+        pl: 'bezpiecznik otwarte'
+        hu: 'biztosíték nyitva'
+        pt: 'fusível aberto'
+        ru: 'предохранитель открыт'
+        zh: '保险丝 开启'
+      0x01:
+        en: 'fuse closed'
+        fr: 'fusible fermé'
+        de: 'Sicherung geschlossen'
+        es: 'fusible cerrado'
+        it: 'fusibile chiuso'
+        pl: 'bezpiecznik zamknięte'
+        hu: 'biztosíték zárva'
+        pt: 'fusível fechado'
+        ru: 'предохранитель закрыт'
+        zh: '保险丝 关闭'

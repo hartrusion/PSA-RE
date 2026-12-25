@@ -1,0 +1,16 @@
+did: 0xD843
+name: 'DID_D843'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD843'
+  fr: 'Enregistrement 0xD843'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 1
+
+params:
+  DATA_DID_0XD843:
+    bits: '1.7-1.0'
+    type: 'uint'

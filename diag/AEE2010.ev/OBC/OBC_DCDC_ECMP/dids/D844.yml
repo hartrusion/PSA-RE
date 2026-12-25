@@ -1,0 +1,16 @@
+did: 0xD844
+name: 'DID_D844'
+alt_names: ['RDTCI_ReportDtcSnapshotRecordByDtcNumber']
+display_name:
+  en: 'Data record 0xD844'
+  fr: 'Enregistrement 0xD844'
+comment:
+  en: 'VARCONTEXTE'
+kind: 'other'
+access: 'read'
+length: 1
+
+params:
+  DATA_DID_0XD844:
+    bits: '1.7-1.0'
+    type: 'uint'
