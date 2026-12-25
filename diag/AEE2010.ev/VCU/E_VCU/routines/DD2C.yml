@@ -1,0 +1,41 @@
+routine: 0xDD2C
+name: 'ROUTINE_DD2C'
+alt_names: ['RC_StartRoutine', 'RC_RequestRoutineResults', 'RC_StopRoutine']
+display_name:
+  en: 'additional electric coolant pump'
+  fr: 'pompe à eau électrique additionnelle'
+  de: 'zusätzliche elektrische Wasserpumpe'
+  es: 'bomba eléctrica de agua adicional'
+  pl: 'dodatkowa elektryczna pompa wody'
+  hu: 'kiegészítő elektromos hűtőfolyadék-szivattyú'
+comment:
+  en: 'Starts the control of a DID without a setpoint byte'
+  fr: 'Lancement de pilotage d''un DID sans octet de consigne'
+control: ['start', 'stop', 'results']
+
+results:
+  STATPIL:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x01:
+        en: 'Routine in progress'
+        fr: 'Routine en cours'
+      0x02:
+        en: 'Routine finished OK'
+        fr: 'Routine terminée OK'
+      0x03:
+        en: 'Routine finished NOK'
+        fr: 'Routine terminée NOK'
+      0x04:
+        en: 'Routine stopped'
+        fr: 'Routine arrêtée'
+
+tests:
+  - display_name:
+      en: 'additional electric coolant pump'
+      fr: 'pompe à eau électrique additionnelle'
+      de: 'zusätzliche elektrische Wasserpumpe'
+      es: 'bomba eléctrica de agua adicional'
+      pl: 'dodatkowa elektryczna pompa wody'
+      hu: 'kiegészítő elektromos hűtőfolyadék-szivattyú'

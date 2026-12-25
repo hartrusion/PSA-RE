@@ -1,0 +1,41 @@
+routine: 0xDD24
+name: 'ROUTINE_DD24'
+alt_names: ['RC_StartRoutine', 'RC_RequestRoutineResults', 'RC_StopRoutine']
+display_name:
+  en: '2-way solenoid valve'
+  fr: 'électrovanne 2 voies'
+  de: 'Magnetventil 2 Pole'
+  es: 'electroválvula 2 vías'
+  pl: 'elektrozawór 2 stykowy'
+  hu: 'm gnesszelep 2 pólus'
+comment:
+  en: 'Starts the control of a DID without a setpoint byte'
+  fr: 'Lancement de pilotage d''un DID sans octet de consigne'
+control: ['start', 'stop', 'results']
+
+results:
+  STATPIL:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x01:
+        en: 'Routine in progress'
+        fr: 'Routine en cours'
+      0x02:
+        en: 'Routine finished OK'
+        fr: 'Routine terminée OK'
+      0x03:
+        en: 'Routine finished NOK'
+        fr: 'Routine terminée NOK'
+      0x04:
+        en: 'Routine stopped'
+        fr: 'Routine arrêtée'
+
+tests:
+  - display_name:
+      en: '2-way solenoid valve'
+      fr: 'électrovanne 2 voies'
+      de: 'Magnetventil 2 Pole'
+      es: 'electroválvula 2 vías'
+      pl: 'elektrozawór 2 stykowy'
+      hu: 'm gnesszelep 2 pólus'
