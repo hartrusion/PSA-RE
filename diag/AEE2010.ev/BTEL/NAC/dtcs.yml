@@ -1060,3 +1060,53 @@ failure_types:
     pl: 'LVDS (Low Voltage Differential Signaling) : Sygnał różnicowy niskiego napięcia'
     hu: 'LVDS : Low Voltage Differential Signaling, vagy Alacsony feszültségű differenciált jelzés'
   failure_types: {}
+B1509:
+  raw: '9509'
+  display_name:
+    en: 'aerial input 2'
+    fr: 'entrée antenne 2'
+    de: 'Eingang Antenne 2'
+    es: 'entrada antena 2'
+    it: 'entrata antenna 2'
+    pl: 'wejście anteny 2'
+    hu: 'antenna bemenet 2'
+    pt: 'entrada antena 2'
+    ru: 'вход антенны 2'
+    zh: '天线输入2'
+  failure_types:
+    0x19:
+      en: 'Excess current'
+      fr: 'Surintensité'
+      de: 'Überstrom'
+      es: 'sobreintensidad'
+      it: 'sovraintensità'
+      pl: 'nadmierne natężenie'
+      hu: 'túl nagy áramerősség'
+      pt: 'sobreintensidade'
+      ru: 'Слишком высокая сила тока'
+      zh: '电流过大'
+B1551:
+  raw: '9551'
+  display_name:
+    en: 'Bass box output'
+    fr: 'Sortie du caisson de basse'
+    de: 'Ausgang des Subwoofers'
+    es: 'Salida de la caja de graves'
+    it: 'Uscita del subwoofer'
+    pl: 'Wyjście pudła basów'
+    hu: 'Mélynyomó kimenet'
+    pt: 'Saída do subwoofer'
+    ru: 'Выход низкочастотного блока'
+    zh: '低音箱输出'
+  failure_types:
+    0x12:
+      en: 'short-circuit to positive'
+      fr: 'court-circuit au plus'
+      de: 'Kurzschluss an Plus'
+      es: 'cortocircuito al más'
+      it: 'cortocircuito al positivo'
+      pl: 'zwarcie z plusem'
+      hu: 'pozitív zárlat'
+      pt: 'curto circuito ao mais'
+      ru: 'короткое замыкание с "плюсом"'
+      zh: '对正极短路'
