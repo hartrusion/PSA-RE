@@ -1,0 +1,28 @@
+routine: 0xDF03
+name: 'ROUTINE_DF03'
+alt_names: ['SRBLID_RoutineControlType_DF03_03', 'SRBLID_RoutineControlType_DF03_01']
+display_name:
+  en: 'Odometer reset 2 (after-sales)'
+  fr: 'Remise à zéro 2 de l''odomètre (après-vente)'
+comment:
+  en: 'Odometer Reset 2 (After-Sales)'
+  fr: 'Remise à zéro 2 de l''odomètre (après-vente)'
+control: ['start', 'results']
+
+results:
+  ROUTINE_RESULT_DF03:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x02:
+        en: 'Control completed OK'
+        fr: 'Pilotage terminé OK'
+      0x01:
+        en: 'Control in progress'
+        fr: 'Pilotage en cours'
+      0x03:
+        en: 'Control status'
+        fr: 'Statut du pilotage'
+      0x04:
+        en: 'Control status'
+        fr: 'Statut du pilotage'
