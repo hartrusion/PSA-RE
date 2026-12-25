@@ -1,0 +1,52 @@
+ioctl: 0xD462
+name: 'IOCTL_D462'
+alt_names: ['IOCBI_RETURN_D462', 'IOCBI_RESET_D462', 'IOCBI_FREEZE_D462', 'IOCBI_SET_D462']
+display_name:
+  en: 'Activation of the backlighting for the buttons and the control of the sequential gear lever'
+  fr: 'Activation du rétroéclairage des boutons et de la commande du levier de vitesses impulsionnel'
+  de: 'Aktivierung der Hintergrundbeleuchtung der Tasten und der Betätigung des Impuls-Schalthebels'
+  es: 'Activación de la retroiluminación de los botones y del mando de la palanca de cambios por impulsos'
+  it: 'Attivazione della retroilluminazione dei pulsanti e del comando della leva del cambio a impulsi'
+  pl: 'Włączenie podświetlenia przycisków i sterowania impulsowej dźwigni zmiany biegów'
+  hu: 'A szekvenciális sebességváltókar gombjai és vezérlője háttérvilágításának aktiválása'
+  pt: 'Ativação da retroiluminação dos botões e do comando da alavanca de velocidades impulsional'
+  ru: 'Активация подсветки кнопок и управления рычагом импульсионного переключения передач'
+  zh: '启用按钮背光和顺序换档杆控制'
+comment:
+  en: 'Evacuation and fill Start'
+controls:
+  0x00:
+    en: 'Return control to the ECU'
+    fr: 'Rendre la main au calculateur'
+    de: 'Kontrolle an das Steuergerät zurückgeben'
+  0x01:
+    en: 'Reset to default'
+    fr: 'Retour à la valeur par défaut'
+    de: 'Auf Standardwert zurücksetzen'
+  0x02:
+    en: 'Freeze current state'
+    fr: 'Figer l''état actuel'
+    de: 'Aktuellen Zustand einfrieren'
+  0x03:
+    en: 'Short term adjustment'
+    fr: 'Ajustement temporaire'
+    de: 'Kurzzeitige Vorgabe'
+
+params:
+  NIVEAU_RETROECLAIRAGE:
+    bits: '2.7-2.0'
+    type: 'uint'
+
+tests:
+  - display_name:
+      en: 'Activation of the backlighting for the buttons and the control of the sequential gear lever'
+      fr: 'Activation du rétroéclairage des boutons et de la commande du levier de vitesses impulsionnel'
+      de: 'Aktivierung der Hintergrundbeleuchtung der Tasten und der Betätigung des Impuls-Schalthebels'
+      es: 'Activación de la retroiluminación de los botones y del mando de la palanca de cambios por impulsos'
+      it: 'Attivazione della retroilluminazione dei pulsanti e del comando della leva del cambio a impulsi'
+      pl: 'Włączenie podświetlenia przycisków i sterowania impulsowej dźwigni zmiany biegów'
+      hu: 'A szekvenciális sebességváltókar gombjai és vezérlője háttérvilágításának aktiválása'
+      pt: 'Ativação da retroiluminação dos botões e do comando da alavanca de velocidades impulsional'
+      ru: 'Активация подсветки кнопок и управления рычагом импульсионного переключения передач'
+      zh: '启用按钮背光和顺序换档杆控制'
+    max_duration_ms: 3000

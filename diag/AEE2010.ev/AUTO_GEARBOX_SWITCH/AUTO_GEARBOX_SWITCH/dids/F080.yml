@@ -1,0 +1,69 @@
+did: 0xF080
+name: 'DID_F080'
+alt_names: ['ZA']
+display_name:
+  en: 'Data record 0xF080'
+  fr: 'Enregistrement 0xF080'
+comment:
+  en: 'Bosch Internal Failure Code Read'
+kind: 'identification'
+access: 'read'
+length: 12
+
+params:
+  ID_REFERENCE_MATERIEL:
+    bits: '1.7-5.0'
+    comment:
+      en: 'Equipment part number'
+      fr: 'Référence du matériel'
+      de: 'Hardware-Teilenummer'
+      es: 'Referencia del equipo'
+      it: 'Riferimento hardware'
+      pl: 'Referencja sprzętu'
+      hu: 'Felszerelés cikkszáma'
+      pt: 'Referência do material'
+      ru: 'Реферанс оборудования'
+      zh: '硬件编号'
+    type: 'bcd'
+
+  ID_NOM_DU_FOURNISSEUR:
+    bits: '6.7-7.0'
+    comment:
+      en: 'Name of the Supplier'
+      fr: 'Nom du Fournisseur'
+      de: 'Name des Lieferanten'
+      es: 'Nombre del Proveedor'
+      it: 'Nome del Fornitore'
+      pl: '”Nazwa Dostawcy'
+      hu: 'Szállító neve'
+      pt: 'Nome do Fornecedor'
+      ru: 'Поставщик'
+      zh: '供应商名称'
+    type: 'enum'
+    values:
+      0x24:
+        en: 'KOSTAL'
+        fr: 'KOSTAL'
+        de: 'KOSTAL'
+        es: 'KOSTAL'
+        it: 'KOSTAL'
+        pl: 'KOSTAL'
+        hu: 'KOSTAL'
+        pt: 'KOSTAL'
+        ru: 'KOSTAL'
+        zh: 'KOSTAL'
+
+  ID_REFERENCE_COMPLEMENTAIRE_MATERIEL:
+    bits: '8.7-12.0'
+    comment:
+      en: 'Equipment additional reference'
+      fr: 'Référence complémentaire du matériel'
+      de: 'Zusätzliche Hardware-Teilenummer'
+      es: 'Referencia complementaria del material'
+      it: 'Riferimento complementare dell''hardware'
+      pl: 'Referencja uzupełniająca sprzętu'
+      hu: 'Termék kiegészítő cikkszáma'
+      pt: 'Referência complementar do material'
+      ru: 'Дополнительный реферанс оборудования'
+      zh: '硬件补充编号'
+    type: 'bcd'

@@ -1,0 +1,26 @@
+did: 0x0108
+name: 'DID_0108'
+alt_names: ['RDBI_RecordDataFilter_0108']
+display_name:
+  en: 'Data record 0x0108'
+  fr: 'Enregistrement 0x0108'
+kind: 'live'
+access: 'read'
+length: 4
+
+params:
+  MP_COMPTEUR_LECTURE_ETAT_POS_LEVIER_VITESSES_IMPULS_ETOGGLE:
+    bits: '1.7-4.0'
+    comment:
+      en: 'Number of uses of the sequential gear lever control'
+      fr: 'Nombre d''utilisation de la commande du levier de vitesses impulsionnel'
+      de: 'Anzahl der Nutzungen der Betätigung des Impuls-Schalthebels'
+      es: 'Número de utilización del mando de la palanca de cambios por impulsos'
+      it: 'Numero di utilizzi del comando della leva del cambio a impulsi'
+      pl: 'Liczba użyć impulsowej dźwigni zmiany biegów'
+      hu: 'A szekvenciális sebességváltókar használatainak száma'
+      pt: 'Número de utilizações do comando da alavanca de velocidades impulsional'
+      ru: 'Число использований управления рычагом импульсионного переключения передач'
+      zh: '顺序换档杆控制装置的使用次数'
+    type: 'uint'
+    units: 'Undefined'

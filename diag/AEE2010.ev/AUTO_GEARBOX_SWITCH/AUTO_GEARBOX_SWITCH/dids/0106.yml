@@ -1,0 +1,26 @@
+did: 0x0106
+name: 'DID_0106'
+alt_names: ['RDBI_RecordDataFilter_0106']
+display_name:
+  en: 'Data record 0x0106'
+  fr: 'Enregistrement 0x0106'
+kind: 'live'
+access: 'read'
+length: 4
+
+params:
+  MP_COMPTEUR_LECTURE_ETAT_BOUTON_P:
+    bits: '1.7-4.0'
+    comment:
+      en: 'Number of uses of the button P'
+      fr: 'Nombre d''utilisation du bouton P'
+      de: 'Anzahl der Nutzungen der Taste P'
+      es: 'Número de utilización del botón P'
+      it: 'Numero d''utilizzi del pulsante P'
+      pl: 'Liczba użyć przycisku P'
+      hu: 'A P gomb használatainak száma'
+      pt: 'Número de utilizações do botão P'
+      ru: 'Число использований кнопки P'
+      zh: '按钮 P 的使用次数'
+    type: 'uint'
+    units: 'Undefined'

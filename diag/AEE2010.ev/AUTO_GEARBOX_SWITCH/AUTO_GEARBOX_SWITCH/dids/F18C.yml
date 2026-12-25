@@ -1,0 +1,27 @@
+did: 0xF18C
+name: 'DID_F18C'
+alt_names: ['ZF2']
+display_name:
+  en: 'Data record 0xF18C'
+  fr: 'Enregistrement 0xF18C'
+comment:
+  en: 'zone de traçabilité fournisseur F18C'
+kind: 'identification'
+access: 'read'
+length: 1
+
+params:
+  ID_TRACA_NUM_SERIE_ASCII:
+    bits: '1.7-1.0'
+    comment:
+      en: 'part serial number'
+      fr: 'numéro de série de la pièce'
+      de: 'Seriennummer des Teils'
+      es: 'número de serie de la pieza'
+      it: 'numero di serie del pezzo'
+      pl: 'numer seryjny elementu'
+      hu: 'alkatrész sorozatszáma'
+      pt: 'número de série da peça'
+      ru: 'Серийный номер детали'
+      zh: '零件序列号'
+    type: 'str'

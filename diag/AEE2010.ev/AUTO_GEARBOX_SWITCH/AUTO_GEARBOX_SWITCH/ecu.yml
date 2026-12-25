@@ -1,0 +1,95 @@
+node: 'AUTO_GEARBOX_SWITCH'
+model: 'AUTO_GEARBOX_SWITCH'
+display_name:
+  en: 'Sequential gear lever (AUTO_GEARBOX_SWITCH)'
+  fr: 'Levier de vitesses impulsionnel (AUTO_GEARBOX_SWITCH)'
+  de: 'Impuls-Schalthebel (AUTO_GEARBOX_SWITCH)'
+  es: 'Palanca de cambios por impulsor (AUTO_GEARBOX_SWITCH)'
+  it: 'Leva del cambio a impulsi (AUTO_GEARBOX_SWITCH)'
+  pl: 'Impulsowa dźwignia zmiany biegów (AUTO_GEARBOX_SWITCH)'
+  hu: 'Impulzusos sebességváltó kar (AUTO_GEARBOX_SWITCH)'
+  pt: 'Alavanca de velocidades impulsional (AUTO_GEARBOX_SWITCH)'
+  ru: 'Рычаг импульсионного переключения передач (AUTO_GEARBOX_SWITCH)'
+  zh: '推动换档杆 (AUTO_GEARBOX_SWITCH)'
+protocols: ['UDS']
+
+addressing:
+  - transport: 'can-tp'
+    protocol: 'UDS'
+    request_id: 0x74D
+    response_id: 0x64D
+    comment:
+      en: 'Diagnostic socket pins 3 and 8'
+
+sessions:
+  0x01:
+    en: 'Default session'
+    fr: 'Session par défaut'
+    de: 'Standard-Sitzung'
+  0x02:
+    en: 'Programming session'
+    fr: 'Session de programmation'
+    de: 'Programmier-Sitzung'
+  0x03:
+    en: 'Extended diagnostic session'
+    fr: 'Session de diagnostic étendue'
+    de: 'Erweiterte Diagnose-Sitzung'
+
+resets:
+  0x01:
+    en: 'Hard reset'
+    fr: 'Réinitialisation matérielle'
+    de: 'Hardware-Reset'
+  0x02:
+    en: 'Key off on reset'
+    fr: 'Réinitialisation contact'
+    de: 'Zündung-aus-ein-Reset'
+  0x03:
+    en: 'Soft reset'
+    fr: 'Réinitialisation logicielle'
+    de: 'Software-Reset'
+
+services: [0x10, 0x11, 0x14, 0x19, 0x22, 0x27, 0x2E, 0x2F]
+
+identification:
+  request: '22 F0 80'
+  part_number: '8.7-12.0'
+
+cars: ['P2']
+
+variants:
+  DEGRADE_A:
+    cars: ['P2']
+  DEGRADE_B:
+    cars: ['P2']
+  P2JO_V1:
+    parts: ['9831545477']
+    cars: ['P2']
+  P2JO_V2:
+    parts: ['9831545577']
+    cars: ['P2']
+  P2JO_V3:
+    parts: ['9831545377']
+    cars: ['P2']
+  P2JO_V4:
+    parts: ['9831545277']
+    cars: ['P2']
+  P2JO_V5:
+    parts: ['9844095977']
+    cars: ['P2']
+  P2JO_V6:
+    parts: ['9844096577']
+    cars: ['P2']
+  P2JO_V7:
+    parts: ['9844096477']
+    cars: ['P2']
+  P2JO_V8:
+    parts: ['9844096777']
+    cars: ['P2']
+  P2JO_9844096580:
+    parts: ['9844096580']
+    cars: ['P2']
+    comment:
+      en: 'Read from an Opel Corsa-e of model year 2023'
+      fr: 'Lu sur une Opel Corsa-e, année-modèle 2023'
+      de: 'Ausgelesen aus einem Opel Corsa-e, Modelljahr 2023'

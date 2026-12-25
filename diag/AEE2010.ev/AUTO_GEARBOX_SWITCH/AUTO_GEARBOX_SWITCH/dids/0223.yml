@@ -1,0 +1,16 @@
+did: 0x0223
+name: 'DID_0223'
+alt_names: ['RDBI_RecordDataFilter_0223']
+display_name:
+  en: 'Data record 0x0223'
+  fr: 'Enregistrement 0x0223'
+kind: 'other'
+access: 'read'
+length: 2
+variants: ['DEGRADE_A', 'P2JO_V1', 'P2JO_V2', 'P2JO_V3', 'P2JO_V4']
+
+params:
+  MP_COMPTEUR_APPARITION_DEFAUT_P17E101:
+    bits: '1.7-2.0'
+    type: 'uint'
+    units: 'Undefined'

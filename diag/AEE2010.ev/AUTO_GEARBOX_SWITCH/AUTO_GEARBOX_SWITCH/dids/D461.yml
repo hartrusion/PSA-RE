@@ -1,0 +1,16 @@
+did: 0xD461
+name: 'DID_D461'
+alt_names: ['WDBI_RecordDataIdentifier_D461']
+display_name:
+  en: 'Data record 0xD461'
+  fr: 'Enregistrement 0xD461'
+comment:
+  en: 'Données de configuration programmée de post-équipement (Télécodage)'
+kind: 'config'
+access: 'write'
+length: 1
+
+params:
+  FACTORYDATA:
+    bits: '1.7-1.0'
+    type: 'uint'

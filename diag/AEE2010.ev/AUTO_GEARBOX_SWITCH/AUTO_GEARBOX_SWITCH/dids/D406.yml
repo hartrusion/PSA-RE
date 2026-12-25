@@ -1,0 +1,48 @@
+did: 0xD406
+name: 'DID_D406'
+alt_names: ['RDBI_RecordDataFilter_D406']
+display_name:
+  en: 'Data record 0xD406'
+  fr: 'Enregistrement 0xD406'
+kind: 'live'
+access: 'read'
+length: 1
+
+params:
+  MP_ETAT_BOUTON_P:
+    bits: '1.7'
+    comment:
+      en: 'Status of the button P'
+      fr: 'Etat du bouton P'
+      de: 'Zustand der Taste P'
+      es: 'Estado del botón P'
+      it: 'Stato del pulsante P'
+      pl: 'Stan przycisku P'
+      hu: 'P gomb állapota'
+      pt: 'Estado do botão P'
+      ru: 'Состояние кнопки P'
+      zh: '按钮P的状态'
+    type: 'bool'
+    values:
+      0x00:
+        en: 'Button released'
+        fr: 'Bouton relâché'
+        de: 'Taste nicht mehr gedrückt'
+        es: 'Botón suelto'
+        it: 'Tasto rilasciato'
+        pl: 'Przycisk zwolniony'
+        hu: 'Gomb elengedve'
+        pt: 'Botão solto'
+        ru: 'Кнопка освобождена'
+        zh: '按钮松开'
+      0x01:
+        en: 'Button pressed'
+        fr: 'Bouton appuyé'
+        de: 'Taste gedrückt'
+        es: 'Botón pulsado'
+        it: 'Tasto premuto'
+        pl: 'Przycisk wciśnięty'
+        hu: 'Gomb lenyomva'
+        pt: 'Botão premido'
+        ru: 'Клавиша нажата'
+        zh: '按键按下'

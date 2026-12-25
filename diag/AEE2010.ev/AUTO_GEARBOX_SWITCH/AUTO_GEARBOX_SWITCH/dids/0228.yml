@@ -1,0 +1,26 @@
+did: 0x0228
+name: 'DID_0228'
+alt_names: ['RDBI_RecordDataFilter_0228']
+display_name:
+  en: 'Data record 0x0228'
+  fr: 'Enregistrement 0x0228'
+kind: 'live'
+access: 'read'
+length: 2
+
+params:
+  MP_COMPTEUR_APPARITION_DEFAUT_P17E000:
+    bits: '1.7-2.0'
+    comment:
+      en: 'fault appearance counter P17E0 00'
+      fr: 'compteur d''apparition du défaut P17E0 00'
+      de: 'Fehlerzähler P17E0 00'
+      es: 'contador de aparición del defecto P17E0 00'
+      it: 'contatore di comparsa del guasto P17E0 00'
+      pl: 'licznik pojawienia sie bledu P17E0 00'
+      hu: 'hibamegjelenés-számláló P17E0 00'
+      pt: 'contador de aparecimento de um defeito P17E0 00'
+      ru: 'счетчик возникновений неисправности P17E0 00'
+      zh: '故障计数器 P17E0 00'
+    type: 'uint'
+    units: 'Undefined'

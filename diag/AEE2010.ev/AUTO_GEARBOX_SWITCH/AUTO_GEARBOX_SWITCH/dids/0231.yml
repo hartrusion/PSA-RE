@@ -1,0 +1,27 @@
+did: 0x0231
+name: 'DID_0231'
+alt_names: ['RDBI_RecordDataFilter_0231']
+display_name:
+  en: 'Data record 0x0231'
+  fr: 'Enregistrement 0x0231'
+kind: 'live'
+access: 'read'
+length: 2
+variants: ['DEGRADE_B', 'P2JO_V5', 'P2JO_V6', 'P2JO_V7', 'P2JO_V8', 'P2JO_9844096580']
+
+params:
+  MP_COMPTEUR_APPARITION_DEFAUT_P0563_17:
+    bits: '1.7-2.0'
+    comment:
+      en: 'Fault code ‎P0563 17 appearance counter'
+      fr: 'Compteur d''apparition du code défaut P0563 17'
+      de: 'Fehlercodezähler ‎P0563 17'
+      es: 'Contador de aparición del código de defecto ‎P0563 17'
+      it: 'Contatore di comparsa del codice difetto ‎P0563 17'
+      pl: 'Licznik pojawiania się kodu błędu ‎P0563 17'
+      hu: 'Hibakód-megjelenés számláló ‎P0563 17'
+      pt: 'Contador de aparecimento de código de defeito ‎P0563 17'
+      ru: 'Счетчик появлений кода ошибки ‎P0563 17'
+      zh: '故障代码 P0563 17 外观计数器'
+    type: 'uint'
+    units: 'Undefined'

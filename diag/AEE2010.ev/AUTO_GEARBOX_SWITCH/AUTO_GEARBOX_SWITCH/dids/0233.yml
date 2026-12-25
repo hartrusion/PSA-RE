@@ -1,0 +1,27 @@
+did: 0x0233
+name: 'DID_0233'
+alt_names: ['RDBI_RecordDataFilter_0233']
+display_name:
+  en: 'Data record 0x0233'
+  fr: 'Enregistrement 0x0233'
+kind: 'live'
+access: 'read'
+length: 2
+variants: ['DEGRADE_B', 'P2JO_V5', 'P2JO_V6', 'P2JO_V7', 'P2JO_V8', 'P2JO_9844096580']
+
+params:
+  MP_COMPTEUR_APPARITION_DEFAUT_U0322_08:
+    bits: '1.7-2.0'
+    comment:
+      en: 'Fault code ‎U0322 08 appearance counter'
+      fr: 'Compteur d''apparition du code défaut U0322 08'
+      de: 'Fehlercodezähler ‎U0322 08'
+      es: 'Contador de aparición del código de defecto ‎U0322 08'
+      it: 'Contatore di comparsa del codice difetto ‎U0322 08'
+      pl: 'Licznik pojawiania się kodu błędu ‎U0322 08'
+      hu: 'Hibakód-megjelenés számláló ‎U0322 08'
+      pt: 'Contador de aparecimento de código de defeito ‎U0322 08'
+      ru: 'Счетчик появлений кода ошибки ‎U0322 08'
+      zh: '故障代码 U0322 08 外观计数器'
+    type: 'uint'
+    units: 'Undefined'

@@ -1,0 +1,26 @@
+did: 0x0222
+name: 'DID_0222'
+alt_names: ['RDBI_RecordDataFilter_0222']
+display_name:
+  en: 'Data record 0x0222'
+  fr: 'Enregistrement 0x0222'
+kind: 'live'
+access: 'read'
+length: 2
+
+params:
+  MP_COMPTEUR_APPARITION_DEFAUT_P17E301:
+    bits: '1.7-2.0'
+    comment:
+      en: 'fault appearance counter P17E3 01'
+      fr: 'compteur d''apparition du défaut P17E3 01'
+      de: 'Fehlerzähler P17E3 01'
+      es: 'contador de aparición del defecto P17E3 01'
+      it: 'contatore di comparsa del guasto P17E3 01'
+      pl: 'licznik pojawienia sie bledu P17E3 01'
+      hu: 'hibamegjelenés-számláló P17E3 01'
+      pt: 'contador de aparecimento de um defeito P17E3 01'
+      ru: 'счетчик возникновений неисправности P17E3 01'
+      zh: '故障计数器 P17E3 01'
+    type: 'uint'
+    units: 'Undefined'

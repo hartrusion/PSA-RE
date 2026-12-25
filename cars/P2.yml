@@ -84,16 +84,17 @@ versions:
     architecture: 'AEE2010.electric'
     years: '2019-'
     nodes:
-      HS: ['BSI', 'CMM', 'BVA', 'ABS', 'CAV', 'DAE', 'FSE', 'CVM', 'ARTIV', 'VCU', 'OBC', 'TBMU', 'CMEL', 'AVAS', 'AFS', 'EPLU', 'ESM', 'LVNSD', 'LED_DRIVER']
+      HS: ['BSI', 'CMM', 'BVA', 'ABS', 'CAV', 'DAE', 'FSE', 'CVM', 'ARTIV', 'VCU', 'OBC', 'TBMU', 'CMEL', 'AVAS', 'AFS', 'EPLU', 'ESM', 'LVNSD', 'LED_DRIVER', 'AUTO_GEARBOX_SWITCH']
       LS: ['BSI', 'BSM', 'HDC', 'CMB', 'EMF', 'BTEL', 'RAD', 'AMPLI', 'CLIM_AV', 'RBG', 'ALARM', 'AAS', 'AVP', 'BML', 'SAM', 'EDP_C', 'WLC', 'BSR', 'AVE', 'BTA', 'FMUX', 'CRT']
       LIN: ['BSI', 'CDPL', 'BECB', 'SIR', 'TO1', 'CTPE', 'CCE', 'BPL', 'BRNC', 'MUS', 'TNB']
-    optional_nodes: ['CMM', 'BVA', 'CVM', 'ARTIV', 'TBMU', 'CMEL', 'BTEL', 'RAD', 'AMPLI', 'ALARM', 'AAS', 'AVP', 'BML', 'SAM', 'WLC', 'BSR', 'SIR', 'TO1', 'CTPE', 'CCE', 'AFS', 'AVE', 'BPL', 'BRNC', 'BTA', 'EPLU', 'ESM', 'FMUX', 'LVNSD', 'MUS', 'TNB', 'CRT', 'LED_DRIVER']
+    optional_nodes: ['CMM', 'BVA', 'CVM', 'ARTIV', 'TBMU', 'CMEL', 'BTEL', 'RAD', 'AMPLI', 'ALARM', 'AAS', 'AVP', 'BML', 'SAM', 'WLC', 'BSR', 'SIR', 'TO1', 'CTPE', 'CCE', 'AFS', 'AVE', 'BPL', 'BRNC', 'BTA', 'EPLU', 'ESM', 'FMUX', 'LVNSD', 'MUS', 'TNB', 'CRT', 'LED_DRIVER', 'AUTO_GEARBOX_SWITCH']
     ecu_models:
       AAS: ['AAS_UDS_G6']
       ABS: ['ABSMK100_UDS', 'ESP90', 'ESPMK100_UDS']
       AFS: ['BEMP_UDS']
       AMPLI: ['AMPLI_AUDIO']
       ARTIV: ['RADAR_AV_4']
+      AUTO_GEARBOX_SWITCH: ['AUTO_GEARBOX_SWITCH']
       AVAS: ['AVAS']
       AVE: ['AVE']
       BECB: ['BECB_GEN2']

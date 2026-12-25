@@ -1,0 +1,48 @@
+did: 0xDF03
+name: 'DID_DF03'
+alt_names: ['RDBI_RecordDataFilter_DF03']
+display_name:
+  en: 'Data record 0xDF03'
+  fr: 'Enregistrement 0xDF03'
+kind: 'live'
+access: 'read'
+length: 1
+
+params:
+  MP_ETAT_LED:
+    bits: '1.7'
+    comment:
+      en: 'Status of the indicator lamps &quot;R, N, D&quot; and of the sequential gear lever buttons'
+      fr: 'Etat des voyants &quot;R, N, D&quot; et des boutons du levier de vitesses impulsionnel'
+      de: 'Zustand der Leuchten &quot;R, N, D&quot; und der Tasten des Impuls-Schalthebels'
+      es: 'Estado de los testigos &quot;R, N, D&quot; y los botones de la palanca de cambios por impulsos'
+      it: 'Stato delle spie &quot;R, N, D&quot; e dei pulsanti della leva del cambio a impulsi'
+      pl: 'Stan podświetlenia kontrolek &quot;R, N, D&quot; i przycisków impulsowej dźwigni zmiany biegów'
+      hu: 'A visszajelzőlámpák &quot;R, N, D&quot; és a szekvenciális sebességváltókar gombjainak háttérvilágítási szintjének állapota'
+      pt: 'Estado das luzes de mudança de direção &quot;R, N, D&quot; e dos botões da alavanca de velocidades impulsional'
+      ru: 'Состояние сигнализаторов &quot;R, N, D&quot; и кнопок рычага импульсионного переключения передач'
+      zh: '指示灯 &quot;R, N, D&quot; 和顺序换档杆按钮的状态'
+    type: 'bool'
+    values:
+      0x00:
+        en: 'Backlighting not active'
+        fr: 'Rétroéclairage inactif'
+        de: 'Hintergrundbeleuchtung nicht aktiv'
+        es: 'Retroiluminación no activa'
+        it: 'Retroilluminazione non attiva'
+        pl: 'Podświetlenie nieaktywne'
+        hu: 'Háttérvilágítás nem aktív'
+        pt: 'Retroiluminação não ativa'
+        ru: 'Подсветка не включена'
+        zh: '背光未激活'
+      0x01:
+        en: 'Backlighting active'
+        fr: 'Rétroéclairage actif'
+        de: 'Hintergrundbeleuchtung aktiv'
+        es: 'Retroiluminación activada'
+        it: 'Retroilluminazione attiva'
+        pl: 'Podświetlenie aktywne'
+        hu: 'Háttérvilágítás aktív'
+        pt: 'Retroiluminação ativa'
+        ru: 'Подсветка включена'
+        zh: '背光启用'

@@ -1,0 +1,39 @@
+did: 0xF0FE
+name: 'DID_F0FE'
+alt_names: ['ZI']
+display_name:
+  en: 'Data record 0xF0FE'
+  fr: 'Enregistrement 0xF0FE'
+comment:
+  en: 'Status 1 Read'
+kind: 'identification'
+access: 'read'
+length: 24
+
+params:
+  ID_TRACABILITE_INDICE_EVOLUTION_EDITION:
+    bits: '12.7-13.0'
+    comment:
+      en: 'Software edition'
+      fr: 'Edition du logiciel'
+      de: 'Ausgabe der Software'
+      es: 'Edición del software'
+      it: 'Edizione del software'
+      pl: 'Wydanie oprogramowania'
+      hu: 'A szoftver kiadása'
+      pt: 'Edição do software'
+      ru: 'Издание программного обеспечения'
+      zh: '软件版本'
+    type: 'uint'
+
+  ID_DATE_TELECH:
+    bits: '14.7-16.0'
+    type: 'uint'
+
+  ID_NOMBRE_DE_TELECHARGEMENT:
+    bits: '21.7-21.0'
+    type: 'uint'
+
+  ID_REFERENCE_LOGICIEL:
+    bits: '22.7-24.0'
+    type: 'bcd'

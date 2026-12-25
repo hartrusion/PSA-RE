@@ -1,0 +1,27 @@
+did: 0x0204
+name: 'DID_0204'
+alt_names: ['RDBI_RecordDataFilter_0204']
+display_name:
+  en: 'Data record 0x0204'
+  fr: 'Enregistrement 0x0204'
+kind: 'live'
+access: 'read'
+length: 2
+variants: ['DEGRADE_A', 'P2JO_V1', 'P2JO_V2', 'P2JO_V3', 'P2JO_V4']
+
+params:
+  MP_COMPTEUR_APPARITION_DEFAUT_P056317:
+    bits: '1.7-2.0'
+    comment:
+      en: 'fault appearance counter P0563 17'
+      fr: 'compteur d''apparition du défaut P0563 17'
+      de: 'Fehlerzähler P0563 17'
+      es: 'contador de aparición del defecto P0563 17'
+      it: 'contatore di comparsa del guasto P0563 17'
+      pl: 'licznik pojawienia sie bledu P0563 17'
+      hu: 'hibamegjelenés-számláló P0563 17'
+      pt: 'contador de aparecimento de um defeito P0563 17'
+      ru: 'счетчик возникновений неисправности P0563 17'
+      zh: '故障计数器 P0563 17'
+    type: 'uint'
+    units: 'Undefined'

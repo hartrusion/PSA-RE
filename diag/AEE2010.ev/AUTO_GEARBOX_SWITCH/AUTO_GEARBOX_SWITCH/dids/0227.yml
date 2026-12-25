@@ -1,0 +1,26 @@
+did: 0x0227
+name: 'DID_0227'
+alt_names: ['RDBI_RecordDataFilter_0227']
+display_name:
+  en: 'Data record 0x0227'
+  fr: 'Enregistrement 0x0227'
+kind: 'live'
+access: 'read'
+length: 2
+
+params:
+  MP_COMPTEUR_APPARITION_DEFAUT_U121881:
+    bits: '1.7-2.0'
+    comment:
+      en: 'fault appearance counter U1218 81'
+      fr: 'compteur d''apparition du défaut U1218 81'
+      de: 'Fehlerzähler U1218 81'
+      es: 'contador de aparición del defecto U1218 81'
+      it: 'contatore di comparsa del guasto U1218 81'
+      pl: 'licznik pojawienia sie bledu U1218 81'
+      hu: 'hibamegjelenés-számláló U1218 81'
+      pt: 'contador de aparecimento de um defeito U1218 81'
+      ru: 'счетчик возникновений неисправности U1218 81'
+      zh: '故障计数器 U1218 81'
+    type: 'uint'
+    units: 'Undefined'

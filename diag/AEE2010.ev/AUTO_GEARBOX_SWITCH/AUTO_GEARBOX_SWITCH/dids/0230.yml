@@ -1,0 +1,27 @@
+did: 0x0230
+name: 'DID_0230'
+alt_names: ['RDBI_RecordDataFilter_0230']
+display_name:
+  en: 'Data record 0x0230'
+  fr: 'Enregistrement 0x0230'
+kind: 'live'
+access: 'read'
+length: 2
+variants: ['DEGRADE_B', 'P2JO_V5', 'P2JO_V6', 'P2JO_V7', 'P2JO_V8', 'P2JO_9844096580']
+
+params:
+  MP_COMPTEUR_APPARITION_DEFAUT_C110A_51:
+    bits: '1.7-2.0'
+    comment:
+      en: 'Fault code ‎C110A 51 appearance counter'
+      fr: 'Compteur d''apparition du code défaut C110A 51'
+      de: 'Fehlercodezähler ‎C110A 51'
+      es: 'Contador de aparición del código de defecto ‎C110A 51'
+      it: 'Contatore di comparsa del codice difetto ‎C110A 51'
+      pl: 'Licznik pojawiania się kodu błędu ‎C110A 51'
+      hu: 'Hibakód-megjelenés számláló ‎C110A 51'
+      pt: 'Contador de aparecimento de código de defeito ‎C110A 51'
+      ru: 'Счетчик появлений кода ошибки ‎C110A 51'
+      zh: '故障代码 C110A 51 外观计数器'
+    type: 'uint'
+    units: 'Undefined'

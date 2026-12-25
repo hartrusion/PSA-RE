@@ -1,0 +1,52 @@
+ioctl: 0xDF03
+name: 'IOCTL_DF03'
+alt_names: ['IOCBI_RETURN_DF03', 'IOCBI_RESET_DF03', 'IOCBI_FREEZE_DF03', 'IOCBI_SET_DF03']
+display_name:
+  en: 'Activation of the LEDs of the indicator lamps R,N,D, the P buttons and the B or M button'
+  fr: 'Activation des LED des voyants R,N,D, du boutons P et du bouton B ou M'
+  de: 'Aktivierung der LED der Leuchten R,N,D, der Tasten P und der Taste B oder M'
+  es: 'Activación de los LED de los testigos R,N,D, de los botones P y del botón B o M'
+  it: 'Attivazione dei LED delle spie R,N,D, dei pulsanti P e del pulsante B o M.'
+  pl: 'Włączenie diod LED kontrolek R,N,D, przycisków P oraz przycisku B lub M'
+  hu: 'A visszajelzőlámpák R,N,D, a P gombok és a B vagy M gomb LED-jeinek aktiválása'
+  pt: 'Ativação dos LEDs das luzes de mudança de direção R,N,D, dos botões P e do botão B ou M'
+  ru: 'Включение светодиодных сигнализаторов R,N,D, кнопок P и кнопки B или M'
+  zh: '启用指示灯 R,N,D、P 按钮和 B 或 M 按钮的 LED'
+comment:
+  en: 'Evacuation and fill Start'
+controls:
+  0x00:
+    en: 'Return control to the ECU'
+    fr: 'Rendre la main au calculateur'
+    de: 'Kontrolle an das Steuergerät zurückgeben'
+  0x01:
+    en: 'Reset to default'
+    fr: 'Retour à la valeur par défaut'
+    de: 'Auf Standardwert zurücksetzen'
+  0x02:
+    en: 'Freeze current state'
+    fr: 'Figer l''état actuel'
+    de: 'Aktuellen Zustand einfrieren'
+  0x03:
+    en: 'Short term adjustment'
+    fr: 'Ajustement temporaire'
+    de: 'Kurzzeitige Vorgabe'
+
+params:
+  FUNCTION_LIGHT:
+    bits: '2.7-2.0'
+    type: 'uint'
+
+tests:
+  - display_name:
+      en: 'Activation of the LEDs of the indicator lamps R,N,D, the P buttons and the B or M button'
+      fr: 'Activation des LED des voyants R,N,D, du boutons P et du bouton B ou M'
+      de: 'Aktivierung der LED der Leuchten R,N,D, der Tasten P und der Taste B oder M'
+      es: 'Activación de los LED de los testigos R,N,D, de los botones P y del botón B o M'
+      it: 'Attivazione dei LED delle spie R,N,D, dei pulsanti P e del pulsante B o M.'
+      pl: 'Włączenie diod LED kontrolek R,N,D, przycisków P oraz przycisku B lub M'
+      hu: 'A visszajelzőlámpák R,N,D, a P gombok és a B vagy M gomb LED-jeinek aktiválása'
+      pt: 'Ativação dos LEDs das luzes de mudança de direção R,N,D, dos botões P e do botão B ou M'
+      ru: 'Включение светодиодных сигнализаторов R,N,D, кнопок P и кнопки B или M'
+      zh: '启用指示灯 R,N,D、P 按钮和 B 或 M 按钮的 LED'
+    max_duration_ms: 3000

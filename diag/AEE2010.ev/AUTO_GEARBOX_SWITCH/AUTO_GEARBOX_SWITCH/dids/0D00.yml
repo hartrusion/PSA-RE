@@ -1,0 +1,16 @@
+did: 0x0D00
+name: 'DID_0D00'
+alt_names: ['WDBI_RecordDataIdentifier_0D00']
+display_name:
+  en: 'Data record 0x0D00'
+  fr: 'Enregistrement 0x0D00'
+comment:
+  en: 'Données de configuration programmée de post-équipement (Télécodage)'
+kind: 'config'
+access: 'write'
+length: 16
+
+params:
+  RETRO:
+    bits: '1.7-16.0'
+    type: 'bytes'

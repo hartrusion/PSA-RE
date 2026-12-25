@@ -1,0 +1,26 @@
+did: 0x0224
+name: 'DID_0224'
+alt_names: ['RDBI_RecordDataFilter_0224']
+display_name:
+  en: 'Data record 0x0224'
+  fr: 'Enregistrement 0x0224'
+kind: 'live'
+access: 'read'
+length: 2
+
+params:
+  MP_COMPTEUR_APPARITION_DEFAUT_P17E201:
+    bits: '1.7-2.0'
+    comment:
+      en: 'fault appearance counter P17E2 01'
+      fr: 'compteur d''apparition du défaut P17E2 01'
+      de: 'Fehlerzähler P17E2 01'
+      es: 'contador de aparición del defecto P17E2 01'
+      it: 'contatore di comparsa del guasto P17E2 01'
+      pl: 'licznik pojawienia sie bledu P17E2 01'
+      hu: 'hibamegjelenés-számláló P17E2 01'
+      pt: 'contador de aparecimento de um defeito P17E2 01'
+      ru: 'счетчик возникновений неисправности P17E2 01'
+      zh: '故障计数器 P17E2 01'
+    type: 'uint'
+    units: 'Undefined'

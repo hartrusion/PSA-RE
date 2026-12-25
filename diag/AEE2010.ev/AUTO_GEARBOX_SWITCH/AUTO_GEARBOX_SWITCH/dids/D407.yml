@@ -1,0 +1,48 @@
+did: 0xD407
+name: 'DID_D407'
+alt_names: ['RDBI_RecordDataFilter_D407']
+display_name:
+  en: 'Data record 0xD407'
+  fr: 'Enregistrement 0xD407'
+kind: 'live'
+access: 'read'
+length: 1
+
+params:
+  MP_ETAT_BOUTON_M_B:
+    bits: '1.7'
+    comment:
+      en: 'Status of button ‎M or ‎B'
+      fr: 'Etat du bouton M ou B'
+      de: 'Zustand der Taste ‎M oder ‎B'
+      es: 'estado del botón ‎M o ‎B'
+      it: 'Stato del pulsante ‎M o ‎B'
+      pl: 'stan przycisku ‎M lub ‎B'
+      hu: 'Az ‎M vagy ‎B gomb állapota'
+      pt: 'Estado do botão ‎M ou ‎B'
+      ru: 'Состояние кнопки ‎M или ‎B'
+      zh: '按钮 M 或 B 的状态'
+    type: 'bool'
+    values:
+      0x00:
+        en: 'Button released'
+        fr: 'Bouton relâché'
+        de: 'Taste nicht mehr gedrückt'
+        es: 'Botón suelto'
+        it: 'Tasto rilasciato'
+        pl: 'Przycisk zwolniony'
+        hu: 'Gomb elengedve'
+        pt: 'Botão solto'
+        ru: 'Кнопка освобождена'
+        zh: '按钮松开'
+      0x01:
+        en: 'Button pressed'
+        fr: 'Bouton appuyé'
+        de: 'Taste gedrückt'
+        es: 'Botón pulsado'
+        it: 'Tasto premuto'
+        pl: 'Przycisk wciśnięty'
+        hu: 'Gomb lenyomva'
+        pt: 'Botão premido'
+        ru: 'Клавиша нажата'
+        zh: '按键按下'

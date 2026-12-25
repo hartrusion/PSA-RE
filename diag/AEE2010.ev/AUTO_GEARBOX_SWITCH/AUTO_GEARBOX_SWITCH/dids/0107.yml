@@ -1,0 +1,26 @@
+did: 0x0107
+name: 'DID_0107'
+alt_names: ['RDBI_RecordDataFilter_0107']
+display_name:
+  en: 'Data record 0x0107'
+  fr: 'Enregistrement 0x0107'
+kind: 'live'
+access: 'read'
+length: 4
+
+params:
+  MP_COMPTEUR_LECTURE_ETAT_BOUTON_M:
+    bits: '1.7-4.0'
+    comment:
+      en: 'Number of uses of the button M or B'
+      fr: 'Nombre d''utilisation du bouton M ou B'
+      de: 'Anzahl der Nutzungen der Taste M oder B'
+      es: 'Número de utilización del botón M o B'
+      it: 'Numero d''utilizzi del pulsante M o B'
+      pl: 'Liczba użyć przycisku M lub B'
+      hu: 'A M vagy B gomb használatainak száma'
+      pt: 'Número de utilizações do botão M ou B'
+      ru: 'Число использований кнопки M или B'
+      zh: '按钮 M 或 B 的使用次数'
+    type: 'uint'
+    units: '%'
