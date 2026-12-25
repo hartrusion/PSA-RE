@@ -1,0 +1,42 @@
+routine: 0xDFA0
+name: 'ROUTINE_DFA0'
+alt_names: ['SRBLID_1', 'SRBLIDST_1', 'SRBLIDAR_1']
+display_name:
+  en: 'Control of the road sign recognition function display'
+  fr: 'Pilotage de l''affichage de la fonction de reconnaissance de signalisation routière'
+  de: 'Steuerung der Anzeige der Verkehrszeichenerkennung'
+  es: 'Pilotaje de la visualización de la función de reconocimiento de señalización vial'
+  pl: 'Sterowanie wyświetlaniem funkcji rozpoznawania znaków drogowych'
+  hu: 'Az útjelző táblák felismerése funkció megjelenítésének vezérlése'
+comment:
+  en: 'Activation of the routine'
+  fr: 'Activation de la routine'
+control: ['start', 'stop', 'results']
+
+results:
+  STATPIL_1:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x01:
+        en: 'Control in progress'
+        fr: 'Pilotage en cours'
+      0x02:
+        en: 'Control completed OK'
+        fr: 'Pilotage terminé OK'
+      0x03:
+        en: 'Control completed : problem'
+        fr: 'Pilotage terminé : problème'
+      0x04:
+        en: 'Control stopped'
+        fr: 'Pilotage arrêté'
+
+tests:
+  - display_name:
+      en: 'Control of the road sign recognition function display'
+      fr: 'Pilotage de l''affichage de la fonction de reconnaissance de signalisation routière'
+      de: 'Steuerung der Anzeige der Verkehrszeichenerkennung'
+      es: 'Pilotaje de la visualización de la función de reconocimiento de señalización vial'
+      pl: 'Sterowanie wyświetlaniem funkcji rozpoznawania znaków drogowych'
+      hu: 'Az útjelző táblák felismerése funkció megjelenítésének vezérlése'
+    max_duration_ms: 15000

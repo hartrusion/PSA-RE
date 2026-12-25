@@ -1,0 +1,41 @@
+routine: 0xDF04
+name: 'ROUTINE_DF04'
+alt_names: ['SRBLID', 'SRBLIDST']
+display_name:
+  en: 'Programming of the multifunction video camera'
+  fr: 'Apprentissage de la caméra vidéo multifonction'
+  de: 'Anlernen der Multifunktionsvideokamera'
+  es: 'Aprendizaje de la cámara de video multifunción'
+  pl: 'Procedura uczenia wielofunkcyjnej kamery wideo'
+  hu: 'A többfunkciós videokamera megismertetése'
+comment:
+  en: 'Activation of the routine'
+  fr: 'Activation de la routine'
+control: ['start', 'results']
+
+results:
+  STATPIL:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x01:
+        en: 'Routine in progress'
+        fr: 'Routine en cours'
+      0x02:
+        en: 'Routine finished'
+        fr: 'Routine terminée'
+      0x03:
+        en: 'Routine finished NOK'
+        fr: 'Routine terminée NOK'
+      0x04:
+        en: 'Routine stopped'
+        fr: 'Routine arrêtée'
+
+tests:
+  - display_name:
+      en: 'Programming of the multifunction video camera'
+      fr: 'Apprentissage de la caméra vidéo multifonction'
+      de: 'Anlernen der Multifunktionsvideokamera'
+      es: 'Aprendizaje de la cámara de video multifunción'
+      pl: 'Procedura uczenia wielofunkcyjnej kamery wideo'
+      hu: 'A többfunkciós videokamera megismertetése'
