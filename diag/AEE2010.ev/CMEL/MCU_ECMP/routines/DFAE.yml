@@ -1,0 +1,42 @@
+routine: 0xDFAE
+name: 'ROUTINE_DFAE'
+alt_names: ['SRBLID_DF', 'SRBLID_DFAE']
+display_name:
+  en: 'Check of the ADC code'
+  fr: 'Contrôle du code ADC'
+comment:
+  en: 'Routine that checks the ADC code'
+  fr: 'Routine de contrôle du code ADC'
+control: ['start']
+
+params:
+  CODE_ADC:
+    bits: '1.7-4.0'
+    type: 'uint'
+
+results:
+  STATPIL1:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Test not started'
+        fr: 'Test non lancé'
+      0x01:
+        en: 'Check of the test'
+        fr: 'Contrôle du test'
+      0x02:
+        en: 'Test finished'
+        fr: 'Test fini'
+      0x11:
+        en: 'Test stopped'
+        fr: 'Test arrêté'
+      0x04:
+        en: 'Test stopped'
+        fr: 'Test arrêté'
+      0x08:
+        en: 'Test stopped'
+        fr: 'Test arrêté'
+      0x03:
+        en: 'Check of the immobiliser code failed'
+        fr: 'Echec du contrôle du code antidémarrage'

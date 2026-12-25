@@ -1,0 +1,31 @@
+routine: 0xDFAD
+name: 'ROUTINE_DFAD'
+alt_names: ['SRBLID_APPAIRAGE_UDS_ST']
+display_name:
+  en: 'Routine 0xDFAD'
+  fr: 'Routine 0xDFAD'
+comment:
+  en: 'Activation of the routine'
+  fr: 'Activation de la routine'
+control: ['results']
+
+results:
+  STATPIL:
+    bits: '1.7-1.0'
+    type: 'enum'
+    values:
+      0x00:
+        en: 'Routine not started'
+        fr: 'Routine non lancée'
+      0x01:
+        en: 'Routine in progress'
+        fr: 'Routine en cours'
+      0x02:
+        en: 'Routine finished'
+        fr: 'Routine terminée'
+      0x04:
+        en: 'Routine stopped'
+        fr: 'Routine arrêtée'
+      0x03:
+        en: 'Routine finished NOK'
+        fr: 'Routine terminée NOK'
