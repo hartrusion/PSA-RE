@@ -21,16 +21,38 @@ params:
     type: 'enum'
     default: 0x03
 
-  ENTER_VOLUME_BETWEEN_0_AND_38:
+  SETPOINT:
     bits: '2.7-2.0'
     comment:
-      en: 'Enter a volume between 0 and 38'
-      fr: 'Saisir un volume sonore entre 0 et 38'
-      es: 'Introducir un volumen entre 0 y 38'
-      de: 'Eine Lautstärke zwischen 0 und 38 eingeben'
-      pl: 'Wprowadzić poziom dźwięku między 0 i 38'
-      hu: 'Adjon meg egy 0 és 38 közötti hangerőt'
+      en: 'Setpoint'
+      fr: 'Consigne'
+      es: 'Valor de consigna'
+      de: 'Sollwert'
+      pl: 'Wartość zadana'
+      hu: 'Előírt érték'
     type: 'enum'
+    values:
+      0x00:
+        en: '0 (0x00)'
+        fr: '0 (0x00)'
+        es: '0 (0x00)'
+        de: '0 (0x00)'
+        pl: '0 (0x00)'
+        hu: '0 (0x00)'
+      0x63:
+        en: '99 (0x63)'
+        fr: '99 (0x63)'
+        es: '99 (0x63)'
+        de: '99 (0x63)'
+        pl: '99 (0x63)'
+        hu: '99 (0x63)'
+      0xC7:
+        en: '199 (0xC7)'
+        fr: '199 (0xC7)'
+        es: '199 (0xC7)'
+        de: '199 (0xC7)'
+        pl: '199 (0xC7)'
+        hu: '199 (0xC7)'
 
 results:
   ACTUATOR_TEST:

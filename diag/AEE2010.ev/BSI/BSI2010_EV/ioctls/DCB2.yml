@@ -24,10 +24,26 @@ params:
   SETPOINT_DURATION:
     bits: '2.7-2.0'
     type: 'enum'
+    values:
+      0x06:
+        en: '6 (0x06)'
+        fr: '6 (0x06)'
+        es: '6 (0x06)'
+        de: '6 (0x06)'
+        pl: '6 (0x06)'
+        hu: '6 (0x06)'
+      0x0A:
+        en: '10 (0x0A)'
+        fr: '10 (0x0A)'
+        es: '10 (0x0A)'
+        de: '10 (0x0A)'
+        pl: '10 (0x0A)'
+        hu: '10 (0x0A)'
 
   SETPOINT_VALUE_1:
     bits: '3.7-3.0'
     type: 'uint'
+    default: 0x64
 
 results:
   CONTROLOPTIONRECORD:

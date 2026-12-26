@@ -24,6 +24,28 @@ params:
   SETPOINT_1:
     bits: '2.7-2.0'
     type: 'enum'
+    values:
+      0x40:
+        en: '64 (0x40)'
+        fr: '64 (0x40)'
+        es: '64 (0x40)'
+        de: '64 (0x40)'
+        pl: '64 (0x40)'
+        hu: '64 (0x40)'
+      0x80:
+        en: '128 (0x80)'
+        fr: '128 (0x80)'
+        es: '128 (0x80)'
+        de: '128 (0x80)'
+        pl: '128 (0x80)'
+        hu: '128 (0x80)'
+      0xC0:
+        en: '192 (0xC0)'
+        fr: '192 (0xC0)'
+        es: '192 (0xC0)'
+        de: '192 (0xC0)'
+        pl: '192 (0xC0)'
+        hu: '192 (0xC0)'
 
 tests:
   - display_name:

@@ -14,6 +14,35 @@ params:
     bits: '1.7-2.0'
     type: 'enum'
     default: 0x101
+    values:
+      0x0101:
+        en: '0x0101'
+        fr: '0x0101'
+        es: '0x0101'
+        de: '0x0101'
+        pl: '0x0101'
+        hu: '0x0101'
+      0x0201:
+        en: '0x0201'
+        fr: '0x0201'
+        es: '0x0201'
+        de: '0x0201'
+        pl: '0x0201'
+        hu: '0x0201'
+      0x0304:
+        en: '0x0304'
+        fr: '0x0304'
+        es: '0x0304'
+        de: '0x0304'
+        pl: '0x0304'
+        hu: '0x0304'
+      0x0404:
+        en: '0x0404'
+        fr: '0x0404'
+        es: '0x0404'
+        de: '0x0404'
+        pl: '0x0404'
+        hu: '0x0404'
 
 results:
   ACTUATOR_TEST:

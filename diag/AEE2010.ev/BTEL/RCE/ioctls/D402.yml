@@ -26,10 +26,40 @@ params:
   SETPOINT_1:
     bits: '3.7-3.0'
     type: 'enum'
+    values:
+      0x00:
+        en: 'Emission of the rear parking assistance beep'
+        fr: 'Émission du bip sonore de l''aide au stationnement arrière'
+        es: 'Emisión de un bip de la ayuda al estacionamiento trasero'
+        de: 'Aussenden eines Signaltons der Einparhilfe hinten'
+        pl: 'Emisja sygnału dźwiękowego "bip" pomocy w parkowaniu z tyłu'
+        hu: 'A hátsó parkolási segédlet hangjelzés kibocsátása'
+      0x01:
+        en: 'Emission of the front parking assistance beep'
+        fr: 'Émission du bip sonore de l''aide au stationnement avant'
+        es: 'Emisión de un bip de la ayuda al estacionamiento delantero'
+        de: 'Aussenden eines Signaltons der Einparkhilfe vorne'
+        pl: 'Emisja sygnału dźwiękowego "bip" pomocy w parkowaniu z przodu'
+        hu: 'Az első parkolási segédlet hangjelzés kibocsátása'
 
   SETPOINT_2:
     bits: '4.7-4.0'
     type: 'enum'
+    values:
+      0x00:
+        en: 'Emission of the rear parking assistance beep'
+        fr: 'Émission du bip sonore de l''aide au stationnement arrière'
+        es: 'Emisión de un bip de la ayuda al estacionamiento trasero'
+        de: 'Aussenden eines Signaltons der Einparhilfe hinten'
+        pl: 'Emisja sygnału dźwiękowego "bip" pomocy w parkowaniu z tyłu'
+        hu: 'A hátsó parkolási segédlet hangjelzés kibocsátása'
+      0x01:
+        en: 'Emission of the front parking assistance beep'
+        fr: 'Émission du bip sonore de l''aide au stationnement avant'
+        es: 'Emisión de un bip de la ayuda al estacionamiento delantero'
+        de: 'Aussenden eines Signaltons der Einparkhilfe vorne'
+        pl: 'Emisja sygnału dźwiękowego "bip" pomocy w parkowaniu z przodu'
+        hu: 'Az első parkolási segédlet hangjelzés kibocsátása'
 
 results:
   CONTROLOPTIONRECORD:

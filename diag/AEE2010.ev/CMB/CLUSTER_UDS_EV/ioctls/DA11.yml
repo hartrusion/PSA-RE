@@ -20,6 +20,11 @@ controls:
     de: 'Kurzzeitige Vorgabe'
 
 params:
+  CONTROLOPTIONRECORD:
+    bits: '1.7-1.0'
+    type: 'enum'
+    default: 0x03
+
   TA_PARAM_IOCBI_DA11:
     bits: '2.7-2.0'
     type: 'enum'

@@ -24,10 +24,47 @@ params:
   SETPOINT_DURATION:
     bits: '2.7-2.0'
     type: 'enum'
+    values:
+      0x0A:
+        en: '10 (0x0A)'
+        fr: '10 (0x0A)'
+        es: '10 (0x0A)'
+        de: '10 (0x0A)'
+        pl: '10 (0x0A)'
+        hu: '10 (0x0A)'
+      0x14:
+        en: '20 (0x14)'
+        fr: '20 (0x14)'
+        es: '20 (0x14)'
+        de: '20 (0x14)'
+        pl: '20 (0x14)'
+        hu: '20 (0x14)'
 
   SETPOINT_VALUE:
     bits: '3.7-3.0'
     type: 'enum'
+    values:
+      0x01:
+        en: 'PTC additional heating resistor 1 control'
+        fr: 'Commande résistance additionnelle CTP 1'
+        es: 'Mando de resistencia adicional CTP 1'
+        de: 'Steuerung Zusatz-Widerstand PTC 1'
+        pl: 'Sterowanie dodatkową rezystancją CTP 1'
+        hu: 'PTC 1 kiegészítő ellenállás vezérlése'
+      0x02:
+        en: 'PTC additional heating resistor 2 control'
+        fr: 'Commande résistance additionnelle CTP 2'
+        es: 'Mando de resistencia adicional CTP 2'
+        de: 'Steuerung Zusatz-Widerstand PTC 2'
+        pl: 'Sterowanie dodatkową rezystancją CTP 2'
+        hu: 'PTC 2 kiegészítő ellenállás vezérlése'
+      0x03:
+        en: 'Additional resistors PTC1 and PTC2 control'
+        fr: 'Commande des résistances additionnelles CTP1 et CTP2'
+        es: 'Mando de las resistencias adicionales CTP1 y CTP2'
+        de: 'Steuerung der Zuheizer-Widerstände PTC1 und PTC2'
+        pl: 'Sterowanie dodatkowych rezystancji CTP1 i CTP2'
+        hu: 'CTP1 és CTP2 kiegészítő ellenállások vezérlése'
 
 results:
   CONTROLOPTIONRECORD:

@@ -24,10 +24,40 @@ params:
   SETPOINT_DURATION:
     bits: '2.7-2.0'
     type: 'enum'
+    values:
+      0x0A:
+        en: '10 (0x0A)'
+        fr: '10 (0x0A)'
+        es: '10 (0x0A)'
+        de: '10 (0x0A)'
+        pl: '10 (0x0A)'
+        hu: '10 (0x0A)'
+      0x14:
+        en: '20 (0x14)'
+        fr: '20 (0x14)'
+        es: '20 (0x14)'
+        de: '20 (0x14)'
+        pl: '20 (0x14)'
+        hu: '20 (0x14)'
 
   SETPOINT_VALUE:
     bits: '3.7-3.0'
     type: 'enum'
+    values:
+      0x00:
+        en: 'Heated seats authorisation control: Deactivation'
+        fr: 'Commande autorisation sièges chauffants : Désactivation'
+        es: 'Mando autorización asientos térmicos: Desactivación'
+        de: 'Betätigung Freigabe Sitzheizung: Deaktivierung'
+        pl: 'Sterowanie zezwolenia na działanie siedzeń podgrzewanych: Wyłączenie'
+        hu: 'Ülésfűtés engedélyezés kapcsoló: Semlegesítés'
+      0x01:
+        en: 'Heated seats authorisation control: Activation'
+        fr: 'Commande autorisation sièges chauffants : Activation'
+        es: 'Mando autorización asientos calefactados: Activación'
+        de: 'Betätigung Freigabe Sitzheizung: Aktivierung'
+        pl: 'Sterowanie zezwolenia na działanie siedzeń podgrzewanych: Włączenie'
+        hu: 'Ülésfűtés engedélyezés kapcsoló: Aktiválás'
 
 results:
   CONTROLOPTIONRECORD:

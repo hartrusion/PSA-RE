@@ -24,10 +24,40 @@ params:
   SETPOINT_DURATION_1:
     bits: '2.7-2.0'
     type: 'uint'
+    values:
+      0x06:
+        en: '6 (0x06)'
+        fr: '6 (0x06)'
+        es: '6 (0x06)'
+        de: '6 (0x06)'
+        pl: '6 (0x06)'
+        hu: '6 (0x06)'
+      0x14:
+        en: '20 (0x14)'
+        fr: '20 (0x14)'
+        es: '20 (0x14)'
+        de: '20 (0x14)'
+        pl: '20 (0x14)'
+        hu: '20 (0x14)'
 
   SETPOINT_VALUE_1:
     bits: '3.7-3.0'
     type: 'uint'
+    values:
+      0x02:
+        en: 'Low-speed windscreen wipe control / (Wire control) low-speed windscreen wipe control'
+        fr: 'Commande d''essuyage pare-brise petite vitesse / Commande d''essuyage pare-brise petite vitesse (Commande filaire)'
+        es: 'Mando de limpiado parabrisas pequeña velocidad / Mando de limpiado parabrisas pequeña velocidad (Mando por hilos)'
+        de: 'Betätigung Frontscheibenwischer niedrige Geschwindigkeit / Betätigung Frontscheibenwischer niedrige Geschwindigkeit (Steuerung über Kabelverbindung)'
+        pl: 'Przełącznik małej prędkości wycieraczki szyby przedniej / Przełącznik małej prędkości wycieraczki szyby przedniej(Sterowanie przewodowe)'
+        hu: 'Szélvédotörlés-vezérlés alacsony sebességfokozaton / (Vezetékes vezérlés) szélvédotörlés-vezérlés alacsony sebességfokozaton'
+      0x03:
+        en: 'Fast speed windscreen wiper control / (Wire control) high-speed windscreen wipe control'
+        fr: 'Commande d''essuyage pare-brise grande vitesse / Commande d''essuyage pare-brise grande vitesse (Commande filaire)'
+        es: 'Mando de barrido parabrisas velocidad rápida / Mando de limpiado parabrisas gran velocidad (Mando por hilos)'
+        de: 'Betätigung Frontscheibenwischer große Geschwindigkeit / Betätigung Frontscheibenwischer hohe Geschwindigkeit (Steuerung über Kabelverbindung)'
+        pl: 'Wlaczanie duzej predkosci pracy wycieraczek / Przełącznik dużej prędkości wycieraczki szyby przedniej (Sterowanie przewodowe)'
+        hu: 'Nagy sebességű szélvédo törlés kapcsoló / (Vezetékes vezérlés) szélvédotörlés-vezérlés magas sebességfokozaton'
 
 results:
   CONTROLOPTIONRECORD:

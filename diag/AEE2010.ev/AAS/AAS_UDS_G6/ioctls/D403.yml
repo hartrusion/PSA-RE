@@ -24,6 +24,35 @@ params:
   LED:
     bits: '2.7-2.0'
     type: 'enum'
+    values:
+      0x00:
+        en: 'Test to check whether the presence alert symbol in the exterior mirrors goes off'
+        fr: 'Test d''extinction du pictogramme d''alerte de présence dans les rétroviseurs extérieurs'
+        es: 'Prueba de apagado del pictograma de alerta de presencia en los retrovisores exteriores'
+        de: 'Test Ausschalten des Warnpiktogramms in den Außenspiegeln'
+        pl: 'Sprawdzić, czy gaśnie symbol ostrzegawczy obecności w zewnętrznych lusterkach wstecznych'
+        hu: 'Vizsgálattal ellenőrizze, hogy elalszik-e külső visszapillantó tükrökben lévő figyelmeztető piktogram'
+      0x40:
+        en: 'Test of the right-hand mirror indicator lamp'
+        fr: 'Test du témoin du rétroviseur droit'
+        es: 'Test del testigo del retrovisor derecho'
+        de: 'Test der Kontrollleuchte des Außenspiegels rechts'
+        pl: 'Test lampki kontrolnej prawego lusterka wstecznego'
+        hu: 'A jobb visszapillantó tükör visszajelzőjének tesztje'
+      0x80:
+        en: 'Test of the left-hand mirror indicator lamp'
+        fr: 'Test du témoin du rétroviseur gauche'
+        es: 'Test del testigo del retrovisor izquierdo'
+        de: 'Test der Kontrollleuchte des Außenspiegels links'
+        pl: 'Test lampki kontrolnej lewego lusterka wstecznego'
+        hu: 'A bal visszapillantó tükör visszajelzőjének tesztje'
+      0xC0:
+        en: 'Test to check whether the presence alert symbol in the exterior mirrors comes on'
+        fr: 'Test d''allumage du pictogramme d''alerte de présence dans les rétroviseurs extérieurs'
+        es: 'Prueba de encendido del pictograma de alerta de presencia en los retrovisores exteriores'
+        de: 'Test des Aufleuchtens des Warnpiktogramms in den Außenspiegeln'
+        pl: 'Sprawdzić, czy symbol alarmu obecności w zewnętrznych lusterkach wstecznych włącza się'
+        hu: 'Vizsgálattal ellenőrizze, hogy bekapcsol-e külső visszapillantó tükrökben lévő figyelmeztető piktogram'
 
 results:
   CONTROLOPTIONRECORD:

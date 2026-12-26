@@ -13,6 +13,21 @@ params:
   ACTIVATIONTYPE:
     bits: '1.7-1.0'
     type: 'enum'
+    values:
+      0x00:
+        en: 'Heater matrix water pump : deactivation'
+        fr: 'Pompe à eau aérotherme : inhibition'
+        es: 'Bomba de agua aerotermo : inhibición'
+        de: 'Wasserpumpe Wärmetauscher : Sperre'
+        pl: 'Pompa plynu powietrznego zespolu grzejnego : wyłączenie'
+        hu: 'Aerotherm vízpumpa : kiiktatás'
+      0x01:
+        en: 'Heater matrix water pump : Activation'
+        fr: 'Pompe à eau aérotherme : activation'
+        es: 'Bomba de agua aerotermo : activación'
+        de: 'Wasserpumpe Wärmetauscher : Aktivierung'
+        pl: 'Pompa plynu powietrznego zespolu grzejnego : włączenie'
+        hu: 'Aerotherm vízpumpa : bekapcsolás'
 
 results:
   ACTUATOR_TEST:

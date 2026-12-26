@@ -15,6 +15,7 @@ params:
   CONTROL_PARAMETER:
     bits: '1.7-1.0'
     type: 'enum'
+    default: 0x20
 
 results:
   ACTUATOR_TEST:

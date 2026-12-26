@@ -14,6 +14,70 @@ params:
     bits: '1.7-1.0'
     type: 'enum'
     default: 0x00
+    values:
+      0x00:
+        en: 'Deactivation of the deadlocking of the front doors'
+        fr: 'Désactivation du superverrouillage des portes avant'
+        es: 'Desactivación del superbloqueo de las puertas delanteras'
+        de: 'Deaktivierung der Sicherheitsverriegelung der Türen vorne'
+        pl: 'Wyłączenie superblokady w przednich drzwiach'
+        hu: 'Az első ajtók szuperreteszelésének semlegesítése'
+      0x01:
+        en: 'Selective unlocking with no change of status of the child lock'
+        fr: 'Déverrouillage sélectif sans changement d''état de la sécurité enfant'
+        es: 'Desbloqueo selectivo sin cambio de estado del seguro para niños'
+        de: 'Selektive Entriegelung ohne Zustandsänderung der Kindersicherung'
+        pl: 'Odblokowanie selektywne bez zmiany stanu zabezpieczenia dzieci'
+        hu: 'Szelektív kireteszelés a gyermekbiztonsági zár állapotának megváltozása nélkül'
+      0x02:
+        en: 'General unlocking with no change of status of the child lock'
+        fr: 'Déverrouillage global sans changement d''état de la sécurité enfant'
+        es: 'Desbloqueo global sin cambio de estado del seguro para niños'
+        de: 'Globale Entriegelung ohne Zustandsänderung der Kindersicherung'
+        pl: 'Odblokowanie całkowite bez zmiany stanu zabezpieczenia dzieci'
+        hu: 'Általános kireteszelés a gyermekbiztonsági zár álapotváltozása nélkül'
+      0x03:
+        en: 'Activation of the child lock'
+        fr: 'Activation de la sécurité enfant'
+        es: 'Activación del seguro para niños'
+        de: 'Aktivierung der Kindersicherung'
+        pl: 'Uaktywnienie zabezpieczenia przed dziećmi'
+        hu: 'A gyermekbiztonság bekapcsolása'
+      0x04:
+        en: 'Deactivation of the child lock'
+        fr: 'Désactivation de la sécurité enfant'
+        es: 'Desactivación del seguro para niños'
+        de: 'Deaktivierung der Kindersicherung'
+        pl: 'Wyłączenie zabezpieczenia dzieci'
+        hu: 'A gyermekbiztonsági zár semlegesítése'
+      0x05:
+        en: 'Deadlocking of the front doors'
+        fr: 'Superverrouillage des portes avant'
+        es: 'Superbloqueo de las puertas delanteras'
+        de: 'Sicherheitsverriegelung der Vordertüren'
+        pl: 'Superblokada przednich drzwi'
+        hu: 'Az elso ajtók szuperzárása'
+      0x06:
+        en: 'General locking of the vehicle'
+        fr: 'Verrouillage global du véhicule'
+        es: 'Bloqueo global del vehículo'
+        de: 'Globale Verriegelung des Fahrzeugs'
+        pl: 'Zablokowanie całkowite pojazdu'
+        hu: 'A gépkocsi globális reteszelése'
+      0x07:
+        en: 'Selective locking of the vehicle'
+        fr: 'Verrouillage sélectif du véhicule'
+        es: 'Bloqueo selectivo del vehículo'
+        de: 'Selektive Verriegelung des Fahrzeugs'
+        pl: 'Zablokowanie selektywne pojazdu'
+        hu: 'Gépjármű szelektív reteszelése'
+      0x08:
+        en: 'Electrical test of the side door locking motor relays'
+        fr: 'Test électrique des relais des moteurs de verrouillage des portes latérales'
+        es: 'Test eléctrico de los relé de los motores de bloqueo de las puertas laterales'
+        de: 'Elektrischer Test der Relais der Motoren für die Verriegelung der seitlichen Türen'
+        pl: 'Test elektryczny przekaźników silników blokady bocznych drzwi'
+        hu: 'Oldalsó ajtó reteszelőmotorok reléinek elektromos tesztje'
 
 results:
   ACTUATOR_TEST:

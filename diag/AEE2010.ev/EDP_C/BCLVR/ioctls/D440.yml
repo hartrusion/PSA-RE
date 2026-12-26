@@ -1,12 +1,12 @@
 ioctl: 0xD440
-name: 'ENTER_VOLUME_BETWEEN_0_AND_38'
+name: 'AIR_INTAKE_MOTOR_POSITION'
 display_name:
-  en: 'Enter a volume between 0 and 38'
-  fr: 'Saisir un volume sonore entre 0 et 38'
-  es: 'Introducir un volumen entre 0 y 38'
-  de: 'Eine Lautstärke zwischen 0 und 38 eingeben'
-  pl: 'Wprowadzić poziom dźwięku między 0 i 38'
-  hu: 'Adjon meg egy 0 és 38 közötti hangerőt'
+  en: 'Air intake motor position.'
+  fr: 'Position du moteur d''entrée d''air.'
+  es: 'Posición del motor de entrada de aire.'
+  de: 'Position des Motors Lufteinlass.'
+  pl: 'Pozycja silnika wlotu powietrza.'
+  hu: 'Levegő belépő motor helyzete.'
 controls:
   0x00:
     en: 'Return control to the ECU'
@@ -21,15 +21,15 @@ params:
     type: 'enum'
     default: 0x03
 
-  ENTER_VOLUME_BETWEEN_0_AND_38:
+  SETPOINT:
     bits: '2.7-2.0'
     comment:
-      en: 'Enter a volume between 0 and 38'
-      fr: 'Saisir un volume sonore entre 0 et 38'
-      es: 'Introducir un volumen entre 0 y 38'
-      de: 'Eine Lautstärke zwischen 0 und 38 eingeben'
-      pl: 'Wprowadzić poziom dźwięku między 0 i 38'
-      hu: 'Adjon meg egy 0 és 38 közötti hangerőt'
+      en: 'Setpoint'
+      fr: 'Consigne'
+      es: 'Valor de consigna'
+      de: 'Sollwert'
+      pl: 'Wartość zadana'
+      hu: 'Előírt érték'
     type: 'enum'
 
 results:

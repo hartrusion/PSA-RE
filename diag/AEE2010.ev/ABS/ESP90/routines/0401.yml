@@ -42,6 +42,21 @@ params:
     bits: '1.7-1.0'
     type: 'enum'
     default: 0x00
+    values:
+      0x00:
+        en: 'Reactivation of automatic application of the electric parking brake'
+        fr: 'Réactivation serrage automatique du frein de stationnement à commande électrique'
+        es: 'Reactivación del tensado automático del freno estacionamiento con mando eléctrico'
+        de: 'Reaktivierung automatisches Anziehen der elektrischen Feststellbremse'
+        pl: 'Reaktywacja automatycznego zaciskania hamulca postojowego sterowanego elektrycznie'
+        hu: 'Az elektromos rögzítofék automatikus behúzásának újbóli működésbe hozása'
+      0xFF:
+        en: 'Deactivation of the electric parking brake automatic application function'
+        fr: 'Inhibition de la fonction serrage automatique du frein de stationnement à commande électrique'
+        es: 'Inhibición de la función accionado automático del freno de estacionamiento de mando eléctrico'
+        de: 'Deaktivierung der Funktion automatisches Anziehen der elektrischen Feststellbremse'
+        pl: 'Wylaczenie funkcji automatycznego zaciskania hamulca postojowego sterowanego elektrycznie'
+        hu: 'Az elektromos vezérlésű kézifék automatikus behúzása funkció tiltása'
 
   ACTIVATIONTYPE1:
     bits: '2.7-3.0'

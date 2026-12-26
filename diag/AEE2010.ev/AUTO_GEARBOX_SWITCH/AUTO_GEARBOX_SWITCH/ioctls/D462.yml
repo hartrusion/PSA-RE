@@ -33,9 +33,15 @@ controls:
     de: 'Kurzzeitige Vorgabe'
 
 params:
+  CONTROLOPTIONRECORD:
+    bits: '1.7-1.0'
+    type: 'enum'
+    default: 0x03
+
   NIVEAU_RETROECLAIRAGE:
     bits: '2.7-2.0'
     type: 'uint'
+    default: 0xFF
 
 tests:
   - display_name:

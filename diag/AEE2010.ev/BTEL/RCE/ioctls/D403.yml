@@ -21,10 +21,61 @@ params:
   DRIVINGTIME:
     bits: '2.7-2.0'
     type: 'enum'
+    values:
+      0x01:
+        en: '1 (0x01)'
+        fr: '1 (0x01)'
+        es: '1 (0x01)'
+        de: '1 (0x01)'
+        pl: '1 (0x01)'
+        hu: '1 (0x01)'
+      0x05:
+        en: '5 (0x05)'
+        fr: '5 (0x05)'
+        es: '5 (0x05)'
+        de: '5 (0x05)'
+        pl: '5 (0x05)'
+        hu: '5 (0x05)'
 
   SETPOINT_1:
     bits: '3.7-3.0'
     type: 'enum'
+    values:
+      0x00:
+        en: '0 (0x00)'
+        fr: '0 (0x00)'
+        es: '0 (0x00)'
+        de: '0 (0x00)'
+        pl: '0 (0x00)'
+        hu: '0 (0x00)'
+      0x3F:
+        en: '63 (0x3F)'
+        fr: '63 (0x3F)'
+        es: '63 (0x3F)'
+        de: '63 (0x3F)'
+        pl: '63 (0x3F)'
+        hu: '63 (0x3F)'
+      0x7F:
+        en: '127 (0x7F)'
+        fr: '127 (0x7F)'
+        es: '127 (0x7F)'
+        de: '127 (0x7F)'
+        pl: '127 (0x7F)'
+        hu: '127 (0x7F)'
+      0xBF:
+        en: '191 (0xBF)'
+        fr: '191 (0xBF)'
+        es: '191 (0xBF)'
+        de: '191 (0xBF)'
+        pl: '191 (0xBF)'
+        hu: '191 (0xBF)'
+      0xFF:
+        en: '255 (0xFF)'
+        fr: '255 (0xFF)'
+        es: '255 (0xFF)'
+        de: '255 (0xFF)'
+        pl: '255 (0xFF)'
+        hu: '255 (0xFF)'
 
 results:
   CONTROLOPTIONRECORD:

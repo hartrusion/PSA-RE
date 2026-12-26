@@ -24,10 +24,47 @@ params:
   SETPOINT_DURATION:
     bits: '2.7-2.0'
     type: 'enum'
+    default: 0x08
 
   SETPOINT_VALUE:
     bits: '3.7-3.0'
     type: 'enum'
+    values:
+      0x05:
+        en: '5 (0x05)'
+        fr: '5 (0x05)'
+        es: '5 (0x05)'
+        de: '5 (0x05)'
+        pl: '5 (0x05)'
+        hu: '5 (0x05)'
+      0x19:
+        en: '25 (0x19)'
+        fr: '25 (0x19)'
+        es: '25 (0x19)'
+        de: '25 (0x19)'
+        pl: '25 (0x19)'
+        hu: '25 (0x19)'
+      0x32:
+        en: '50 (0x32)'
+        fr: '50 (0x32)'
+        es: '50 (0x32)'
+        de: '50 (0x32)'
+        pl: '50 (0x32)'
+        hu: '50 (0x32)'
+      0x4B:
+        en: '75 (0x4B)'
+        fr: '75 (0x4B)'
+        es: '75 (0x4B)'
+        de: '75 (0x4B)'
+        pl: '75 (0x4B)'
+        hu: '75 (0x4B)'
+      0x5F:
+        en: '95 (0x5F)'
+        fr: '95 (0x5F)'
+        es: '95 (0x5F)'
+        de: '95 (0x5F)'
+        pl: '95 (0x5F)'
+        hu: '95 (0x5F)'
 
 results:
   CONTROLOPTIONRECORD:

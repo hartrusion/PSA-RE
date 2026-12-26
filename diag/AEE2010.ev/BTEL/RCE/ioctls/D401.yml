@@ -26,14 +26,80 @@ params:
   SETPOINT_1:
     bits: '3.7-3.0'
     type: 'enum'
+    values:
+      0x00:
+        en: 'All the speakers'
+        fr: 'Tous les haut-parleurs'
+        es: 'Todos los altavoces'
+        de: 'Alle Lautsprecher'
+        pl: 'Wszystkie głośniki'
+        hu: 'Összes hangszóró'
+      0x01:
+        en: 'Front RH speaker'
+        fr: 'Haut-parleur avant droit'
+        es: 'Altavoz delantero derecho'
+        de: 'Lautsprecher vorne rechts'
+        pl: 'Prawy przedni głoœnik'
+        hu: 'Jobb első hangszóró'
+      0x02:
+        en: 'Front LH speaker'
+        fr: 'Haut-parleur avant gauche'
+        es: 'Altavoz delantero izquierdo'
+        de: 'Lautsprecher vorne links'
+        pl: 'Lewy przedni głoœnik'
+        hu: 'Bal első hangszóró'
+      0x03:
+        en: 'Rear right speaker'
+        fr: 'Haut-parleur arrière droit'
+        es: 'Altavoz trasero derecho'
+        de: 'Lautsprecher hinten rechts'
+        pl: 'Prawy tylny glośnik'
+        hu: 'Jobb hátsó hangszóró'
+      0x04:
+        en: 'Left hand rear speaker'
+        fr: 'Haut-parleur arrière gauche'
+        es: 'Altavoz trasero izquierdo'
+        de: 'Lautsprecher hinten links'
+        pl: 'Lewy tylny glosnik'
+        hu: 'Bal hátsó hangszóró'
 
   SETPOINT_2:
     bits: '4.7-4.0'
     type: 'enum'
+    values:
+      0x80:
+        en: '128 (0x80)'
+        fr: '128 (0x80)'
+        es: '128 (0x80)'
+        de: '128 (0x80)'
+        pl: '128 (0x80)'
+        hu: '128 (0x80)'
+      0xA0:
+        en: '160 (0xA0)'
+        fr: '160 (0xA0)'
+        es: '160 (0xA0)'
+        de: '160 (0xA0)'
+        pl: '160 (0xA0)'
+        hu: '160 (0xA0)'
 
   SETPOINT_3:
     bits: '5.7-5.0'
     type: 'enum'
+    values:
+      0x0A:
+        en: '10 (0x0A)'
+        fr: '10 (0x0A)'
+        es: '10 (0x0A)'
+        de: '10 (0x0A)'
+        pl: '10 (0x0A)'
+        hu: '10 (0x0A)'
+      0x0F:
+        en: '15 (0x0F)'
+        fr: '15 (0x0F)'
+        es: '15 (0x0F)'
+        de: '15 (0x0F)'
+        pl: '15 (0x0F)'
+        hu: '15 (0x0F)'
 
 results:
   CONTROLOPTIONRECORD:

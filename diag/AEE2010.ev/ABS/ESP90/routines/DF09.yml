@@ -14,6 +14,21 @@ params:
     bits: '1.7-1.0'
     type: 'enum'
     default: 0xFF
+    values:
+      0x00:
+        en: 'Release of the motorised calipers'
+        fr: 'Desserrage des étriers motorisés'
+        es: 'Destensado de los estribos motorizados'
+        de: 'Lösen der elektrischen Sättel'
+        pl: 'Zwalnianie zaciśnięcia zacisków hamulcowych'
+        hu: 'Motoros meghajtású féknyergek kiengedése'
+      0xFF:
+        en: 'Application of the motorised calipers'
+        fr: 'Serrage des étriers motorisés'
+        es: 'Apriete de los estribos motorizados'
+        de: 'Anzug der elektrischen Sättel'
+        pl: 'Zaciskanie zacisków hamulcowych'
+        hu: 'Motoros meghajtású féknyergek megszorítása'
 
 results:
   ACTUATOR_TEST:

@@ -21,31 +21,46 @@ params:
     type: 'enum'
     default: 0x03
 
-  ENTER_VOLUME_BETWEEN_0_AND_38:
+  SETPOINT:
     bits: '2.7-2.0'
     comment:
-      en: 'Enter a volume between 0 and 38'
-      fr: 'Saisir un volume sonore entre 0 et 38'
-      es: 'Introducir un volumen entre 0 y 38'
-      de: 'Eine Lautstärke zwischen 0 und 38 eingeben'
-      pl: 'Wprowadzić poziom dźwięku między 0 i 38'
-      hu: 'Adjon meg egy 0 és 38 közötti hangerőt'
+      en: 'Setpoint'
+      fr: 'Consigne'
+      es: 'Valor de consigna'
+      de: 'Sollwert'
+      pl: 'Wartość zadana'
+      hu: 'Előírt érték'
     type: 'enum'
+    values:
+      0x00:
+        en: 'Switching off of the screen'
+        fr: 'Extinction de l''écran'
+        es: 'Extinción de la pantalla'
+        de: 'Ausschaltung des Bildschirms'
+        pl: 'Wygaszenie ekranu'
+        hu: 'A képernyő kialvása'
+      0x02:
+        en: 'Switching on of the screen'
+        fr: 'Allumage de l''écran'
+        es: 'Iluminación de la pantalla'
+        de: 'Einschaltung des Bildschirms'
+        pl: 'Włączenie ekranu'
+        hu: 'A képernyő kigyulladása'
 
 results:
   CONTROLOPTIONRECORD:
     bits: '1.7-1.0'
     type: 'enum'
 
-  ENTER_VOLUME_BETWEEN_0_AND_38:
+  SETPOINT:
     bits: '2.7-2.0'
     comment:
-      en: 'Enter a volume between 0 and 38'
-      fr: 'Saisir un volume sonore entre 0 et 38'
-      es: 'Introducir un volumen entre 0 y 38'
-      de: 'Eine Lautstärke zwischen 0 und 38 eingeben'
-      pl: 'Wprowadzić poziom dźwięku między 0 i 38'
-      hu: 'Adjon meg egy 0 és 38 közötti hangerőt'
+      en: 'Setpoint'
+      fr: 'Consigne'
+      es: 'Valor de consigna'
+      de: 'Sollwert'
+      pl: 'Wartość zadana'
+      hu: 'Előírt érték'
     type: 'enum'
 
 tests:

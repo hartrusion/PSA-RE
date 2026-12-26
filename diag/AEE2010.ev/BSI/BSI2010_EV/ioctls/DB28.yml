@@ -24,10 +24,26 @@ params:
   SETPOINT_DURATION_1:
     bits: '2.7-2.0'
     type: 'uint'
+    default: 0x06
 
   SETPOINT_VALUE_1:
     bits: '3.7-3.0'
     type: 'uint'
+    values:
+      0x01:
+        en: 'Sunroof closing control (not multiplexed)'
+        fr: 'Commande de fermeture du toit ouvrant (non multiplexé)'
+        es: 'Mando de cierre del techo corredizo (no multiplexado)'
+        de: 'Schließbetätigung des Schiebedachs (nicht vernetzt)'
+        pl: 'Sterowanie zamykaniem dachu otwieranego (niemultipleksowanego)'
+        hu: 'Tolótető zárásának vezérlése (nem multiplexált)'
+      0x02:
+        en: 'Sunroof opening control (not multiplexed)'
+        fr: 'Commande d''ouverture du toit ouvrant (non multiplexé)'
+        es: 'Mando de apertura del techo corredizo (no multiplexado)'
+        de: 'Öffnungsbetätigung des Schiebedachs (nicht vernetzt)'
+        pl: 'Sterowanie otwieraniem dachu otwieranego (niemultipleksowanego)'
+        hu: 'Tolótető nyitásának vezérlése (nem multiplexált)'
 
 results:
   CONTROLOPTIONRECORD:

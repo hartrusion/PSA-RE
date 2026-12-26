@@ -24,21 +24,134 @@ params:
   SOUND_SPEAKER:
     bits: '2.7-5.0'
     type: 'enum'
+    values:
+      0x01080014:
+        en: '0x01080014'
+        fr: '0x01080014'
+        es: '0x01080014'
+        de: '0x01080014'
+        pl: '0x01080014'
+        hu: '0x01080014'
+      0x0108003C:
+        en: '0x0108003C'
+        fr: '0x0108003C'
+        es: '0x0108003C'
+        de: '0x0108003C'
+        pl: '0x0108003C'
+        hu: '0x0108003C'
+      0x010A0014:
+        en: '0x010A0014'
+        fr: '0x010A0014'
+        es: '0x010A0014'
+        de: '0x010A0014'
+        pl: '0x010A0014'
+        hu: '0x010A0014'
+      0x010A003C:
+        en: '0x010A003C'
+        fr: '0x010A003C'
+        es: '0x010A003C'
+        de: '0x010A003C'
+        pl: '0x010A003C'
+        hu: '0x010A003C'
+      0x02080014:
+        en: '0x02080014'
+        fr: '0x02080014'
+        es: '0x02080014'
+        de: '0x02080014'
+        pl: '0x02080014'
+        hu: '0x02080014'
+      0x0208003C:
+        en: '0x0208003C'
+        fr: '0x0208003C'
+        es: '0x0208003C'
+        de: '0x0208003C'
+        pl: '0x0208003C'
+        hu: '0x0208003C'
+      0x020A0014:
+        en: '0x020A0014'
+        fr: '0x020A0014'
+        es: '0x020A0014'
+        de: '0x020A0014'
+        pl: '0x020A0014'
+        hu: '0x020A0014'
+      0x020A003C:
+        en: '0x020A003C'
+        fr: '0x020A003C'
+        es: '0x020A003C'
+        de: '0x020A003C'
+        pl: '0x020A003C'
+        hu: '0x020A003C'
+      0x03080014:
+        en: '0x03080014'
+        fr: '0x03080014'
+        es: '0x03080014'
+        de: '0x03080014'
+        pl: '0x03080014'
+        hu: '0x03080014'
+      0x0308003C:
+        en: '0x0308003C'
+        fr: '0x0308003C'
+        es: '0x0308003C'
+        de: '0x0308003C'
+        pl: '0x0308003C'
+        hu: '0x0308003C'
+      0x030A0014:
+        en: '0x030A0014'
+        fr: '0x030A0014'
+        es: '0x030A0014'
+        de: '0x030A0014'
+        pl: '0x030A0014'
+        hu: '0x030A0014'
+      0x030A003C:
+        en: '0x030A003C'
+        fr: '0x030A003C'
+        es: '0x030A003C'
+        de: '0x030A003C'
+        pl: '0x030A003C'
+        hu: '0x030A003C'
+      0x04080014:
+        en: '0x04080014'
+        fr: '0x04080014'
+        es: '0x04080014'
+        de: '0x04080014'
+        pl: '0x04080014'
+        hu: '0x04080014'
+      0x0408003C:
+        en: '0x0408003C'
+        fr: '0x0408003C'
+        es: '0x0408003C'
+        de: '0x0408003C'
+        pl: '0x0408003C'
+        hu: '0x0408003C'
+      0x040A0014:
+        en: '0x040A0014'
+        fr: '0x040A0014'
+        es: '0x040A0014'
+        de: '0x040A0014'
+        pl: '0x040A0014'
+        hu: '0x040A0014'
+      0x040A003C:
+        en: '0x040A003C'
+        fr: '0x040A003C'
+        es: '0x040A003C'
+        de: '0x040A003C'
+        pl: '0x040A003C'
+        hu: '0x040A003C'
 
 results:
   CONTROLOPTIONRECORD:
     bits: '1.7-1.0'
     type: 'enum'
 
-  ENTER_VOLUME_BETWEEN_0_AND_38:
+  SETPOINT:
     bits: '2.7-2.0'
     comment:
-      en: 'Enter a volume between 0 and 38'
-      fr: 'Saisir un volume sonore entre 0 et 38'
-      es: 'Introducir un volumen entre 0 y 38'
-      de: 'Eine Lautstärke zwischen 0 und 38 eingeben'
-      pl: 'Wprowadzić poziom dźwięku między 0 i 38'
-      hu: 'Adjon meg egy 0 és 38 közötti hangerőt'
+      en: 'Setpoint'
+      fr: 'Consigne'
+      es: 'Valor de consigna'
+      de: 'Sollwert'
+      pl: 'Wartość zadana'
+      hu: 'Előírt érték'
     type: 'enum'
 
 tests:

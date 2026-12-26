@@ -24,10 +24,12 @@ params:
   SETPOINT_DURATION_1:
     bits: '2.7-2.0'
     type: 'uint'
+    default: 0x02
 
   SETPOINT_VALUE_1:
     bits: '3.7-3.0'
     type: 'uint'
+    default: 0x01
 
 results:
   CONTROLOPTIONRECORD:

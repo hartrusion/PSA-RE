@@ -24,10 +24,26 @@ params:
   SETPOINT_DURATION_1:
     bits: '2.7-2.0'
     type: 'uint'
+    default: 0x01
 
   SETPOINT_VALUE_1:
     bits: '3.7-3.0'
     type: 'uint'
+    values:
+      0x01:
+        en: 'Central door and window closing command'
+        fr: 'Commande de fermeture centralisée des ouvrants'
+        es: 'Mando de cierre centralizado de los abribles'
+        de: 'Betätigung zentrales Schließen der Öffnungen'
+        pl: 'Sterowanie centralnego zamykania drzwi i pokryw'
+        hu: 'A nyílászárók központi zárásának vezérlése'
+      0x02:
+        en: 'Door central opening control'
+        fr: 'Commande d''ouverture centralisée des ouvrants'
+        es: 'Mando de apertura centralizada de los accesos'
+        de: 'Zentrale Öffnungsbetätigung der Fahrzeugöffnungen'
+        pl: 'Sterowanie centralnym otwieraniem drzwi i klap'
+        hu: 'A nyílászárók központi nyitásának vezérlése'
 
 results:
   CONTROLOPTIONRECORD:

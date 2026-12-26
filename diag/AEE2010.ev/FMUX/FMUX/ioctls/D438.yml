@@ -51,6 +51,28 @@ params:
   SETPOINT_2:
     bits: '2.7-3.0'
     type: 'enum'
+    values:
+      0x0400:
+        en: '0x0400'
+        fr: '0x0400'
+        es: '0x0400'
+        de: '0x0400'
+        pl: '0x0400'
+        hu: '0x0400'
+      0x0402:
+        en: '0x0402'
+        fr: '0x0402'
+        es: '0x0402'
+        de: '0x0402'
+        pl: '0x0402'
+        hu: '0x0402'
+      0x0403:
+        en: '0x0403'
+        fr: '0x0403'
+        es: '0x0403'
+        de: '0x0403'
+        pl: '0x0403'
+        hu: '0x0403'
 
 results:
   CONTROLOPTIONRECORD:
