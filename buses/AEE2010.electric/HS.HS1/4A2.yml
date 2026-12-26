@@ -1,0 +1,64 @@
+id: 0x4A2
+name: 'CHARGING_PLUG_STATUS'
+type: 'can'
+length: 2
+comment:
+  en: 'Connection state of the charging plug'
+  fr: 'État de connexion de la prise de charge'
+  de: 'Verbindungsstatus des Ladesteckers'
+periodicity: ['100ms']
+senders: []  # TODO: find the sender(s)
+receivers: []
+
+signals:
+  CHARGING_PLUG_STATE:
+    bits: '2.7-2.6'
+    comment:
+      en: 'Charging plug connection state'
+      fr: 'État de connexion de la prise de charge'
+      es: 'Estado de conexión de la toma de carga'
+      de: 'Verbindungsstatus des Ladesteckers'
+      it: 'Stato di connessione della presa di ricarica'
+      pl: 'Stan podłączenia wtyczki ładowania'
+      ru: 'Статус подключения зарядного разъёма'
+      zh: '充电插头连接状态'
+      hu: 'A töltőcsatlakozó kapcsolódási állapota'
+      pt: 'Estado de ligação da tomada de carregamento'
+    type: 'enum'
+    default: 0x02
+    values:
+      0x00:
+        en: 'Plugged in'
+        fr: 'Branché'
+        es: 'Enchufado'
+        de: 'Eingesteckt'
+        it: 'Collegato'
+        pl: 'Podłączony'
+        ru: 'Подключено'
+        zh: '已插入'
+        hu: 'Csatlakoztatva'
+        pt: 'Ligado à tomada'
+      0x01:
+        en: 'Unplugged'
+        fr: 'Débranché'
+        es: 'Desconectado'
+        de: 'Ausgesteckt'
+        it: 'Scollegato'
+        pl: 'Odłączony'
+        ru: 'Отключено'
+        zh: '已拔出'
+        hu: 'Kihúzva'
+        pt: 'Desligado'
+      0x02:
+        en: 'Unavailable'
+        fr: 'Indisponible'
+        es: 'No disponible'
+        de: 'Nicht verfügbar'
+        it: 'Non disponibile'
+        pl: 'Niedostępne'
+        ru: 'Недоступно'
+        zh: '不可用'
+        hu: 'Nem elérhető'
+        pt: 'Indisponível'
+      0x03:
+        unused: true
