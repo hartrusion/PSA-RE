@@ -1,0 +1,53 @@
+id: 0x302
+name: 'POWERTRAIN_WHEEL_TORQUE_DATA'
+type: 'can'
+length: 7
+comment:
+  en: 'Actual wheel torque of the powertrain and wheel torque setpoint for the cruise control'
+  fr: 'Couple roue réel du groupe motopropulseur et consigne de couple roue pour le régulateur de vitesse'
+  de: 'Tatsächliches Radmoment des Antriebsstrangs und Radmoment-Sollwert für den Tempomat'
+periodicity: ['20ms']
+senders: []  # TODO: find the sender(s)
+receivers: []
+
+signals:
+  POWERTRAIN_WHEEL_TORQUE_ACTUAL:
+    bits: '2.7-3.0'
+    comment:
+      en: 'Actual powertrain wheel torque'
+      fr: 'Couple roue réel du groupe motopropulseur'
+      es: 'Par en rueda real del grupo motopropulsor'
+      de: 'Tatsächliches Radmoment des Antriebsstrangs'
+      it: 'Coppia ruota reale del gruppo motopropulsore'
+      pl: 'Rzeczywisty moment na kole zespołu napędowego'
+      ru: 'Фактический момент на колесе силового агрегата'
+      zh: '动力总成实际车轮扭矩'
+      hu: 'Az erőátviteli rendszer tényleges kerék-nyomatéka'
+      pt: 'Binário real na roda do grupo motopropulsor'
+    type: 'uint'
+    factor: 0.25
+    offset: -4000
+    min: -4000
+    max: 11000
+    units: 'Nm'
+
+  CRUISE_CONTROL_PRECOORDINATION_TORQUE_SETPOINT:
+    bits: '6.7-7.0'
+    comment:
+      en: 'Powertrain wheel torque setpoint, pre-coordination for cruise/speed control (XVV)'
+      fr: 'Consigne de couple roue du groupe motopropulseur, pré-coordination pour le régulateur/limiteur de vitesse (XVV)'
+      es: 'Consigna de par en rueda del grupo motopropulsor, precoordinación para el regulador/limitador de velocidad (XVV)'
+      de: 'Radmoment-Sollwert des Antriebsstrangs, Vorkoordination für Tempomat/-begrenzer (XVV)'
+      it: 'Consegna di coppia ruota del gruppo motopropulsore, pre-coordinamento per regolatore/limitatore di velocità (XVV)'
+      pl: 'Zadana wartość momentu na kole zespołu napędowego, wstępna koordynacja dla tempomatu/ogranicznika prędkości (XVV)'
+      ru: 'Заданный момент на колесе силового агрегата, предварительная координация для круиз-контроля/ограничителя скорости (XVV)'
+      zh: '动力总成车轮扭矩设定值,巡航/限速功能(XVV)预协调'
+      hu: 'Az erőátviteli rendszer kerék-nyomatékalapjele, előegyeztetés a sebességtartó/korlátozó (XVV) számára'
+      pt: 'Consigna de binário na roda do grupo motopropulsor, pré-coordenação para o regulador/limitador de velocidade (XVV)'
+    type: 'uint'
+    factor: 0.25
+    offset: -4000
+    min: -4000
+    max: 11000
+    units: 'Nm'
+    default: 0xEA60
