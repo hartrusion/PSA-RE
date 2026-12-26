@@ -38,6 +38,27 @@ signals:
     units: 'V'
     invalid: 0x7FF
 
+  HV_BATTERY_ACTUAL_CURRENT:
+    bits: '2.4-3.2'
+    comment:
+      en: 'Actual current of the high-voltage battery, positive while discharging'
+      fr: 'Courant réel de la batterie haute tension, positif en décharge'
+      es: 'Corriente real de la batería de alta tensión'
+      de: 'Tatsächlicher Strom der Hochvoltbatterie, positiv beim Entladen'
+      it: 'Corrente reale della batteria ad alta tensione'
+      pl: 'Rzeczywisty prąd akumulatora wysokiego napięcia'
+      ru: 'Фактический ток высоковольтной батареи'
+      zh: '高压电池实际电流'
+      hu: 'A nagyfeszültségű akkumulátor tényleges árama'
+      pt: 'Corrente real da bateria de alta tensão'
+    type: 'sint'
+    factor: 0.4
+    min: -400
+    max: 400
+    units: 'A'
+    invalid: 0x3FF
+    default: 0x00
+
   HV_BATTERY_SOC_2:
     bits: '3.1-4.0'
     comment:
