@@ -68,9 +68,9 @@ variants:
     parts: ['9848901280']
     cars: ['P2']
     comment:
-      en: 'Fully digital cluster. The tested device has the part number 9831576180 and reports 9848901280. It refuses the IO controls D701, D702, D706, D70C, D70D and DA11 with 0x31 (tested on 2026-12-26). DA11 (ambience luminosity while driving, values 00 and FF) is a test of Diagbox for the car CP4'
-      fr: 'Combiné entièrement numérique. L''appareil testé porte la référence 9831576180 et renvoie 9848901280. Il refuse les pilotages D701, D702, D706, D70C, D70D et DA11 avec 0x31 (essai du 2026-12-26). DA11 (luminosité d''ambiance en roulant, valeurs 00 et FF) est un test de Diagbox pour le véhicule CP4'
-      de: 'Volldigitales Kombiinstrument. Das getestete Gerät hat die Teilenummer 9831576180 und meldet 9848901280. Es lehnt die Ansteuerungen D701, D702, D706, D70C, D70D und DA11 mit 0x31 ab (Versuch vom 26.12.2026). DA11 (Ambientehelligkeit während der Fahrt, Werte 00 und FF) ist ein Test von Diagbox für das Fahrzeug CP4'
+      en: 'Fully digital cluster. The device 9848901280 refuses the IO controls D701, D702, D706, D70C, D70D and DA11 with 0x31 (tested on 2026-12-26). DA11 (ambience luminosity while driving, values 00 and FF) is a test of Diagbox for the car CP4'
+      fr: 'Combiné entièrement numérique. L''appareil 9848901280 refuse les pilotages D701, D702, D706, D70C, D70D et DA11 avec 0x31 (essai du 2026-12-26). DA11 (luminosité d''ambiance en roulant, valeurs 00 et FF) est un test de Diagbox pour le véhicule CP4'
+      de: 'Volldigitales Kombiinstrument. Das Gerät 9848901280 lehnt die Ansteuerungen D701, D702, D706, D70C, D70D und DA11 mit 0x31 ab (Versuch vom 26.12.2026). DA11 (Ambientehelligkeit während der Fahrt, Werte 00 und FF) ist ein Test von Diagbox für das Fahrzeug CP4'
   P2_V1:
     parts: ['9822060280']
     cars: ['P2']
