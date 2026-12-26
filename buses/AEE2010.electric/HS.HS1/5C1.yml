@@ -60,6 +60,27 @@ signals:
     units: '°C'
     invalid: 0xFF
 
+  FRONT_EMOTOR_ACTUAL_TORQUE:
+    bits: '4.1-5.0'
+    comment:
+      en: 'Front electric motor actual torque'
+      fr: 'Couple réel du moteur électrique avant'
+      es: 'Par real del motor eléctrico delantero'
+      de: 'Tatsächliches Drehmoment des vorderen Elektromotors'
+      it: 'Coppia reale del motore elettrico anteriore'
+      pl: 'Rzeczywisty moment obrotowy przedniego silnika elektrycznego'
+      ru: 'Фактический момент переднего электродвигателя'
+      zh: '前电机实际扭矩'
+      hu: 'Az első elektromos motor tényleges nyomatéka'
+      pt: 'Binário real do motor elétrico dianteiro'
+    type: 'sint'
+    factor: 1
+    min: -511
+    max: 511
+    units: 'Nm'
+    invalid: 0x200
+    default: 0x00
+
   PEM_INVERTER_TEMPERATURE:
     bits: '6.7-6.0'
     comment:

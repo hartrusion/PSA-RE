@@ -155,6 +155,27 @@ signals:
     units: '°C'
     invalid: 0xFF
 
+  FRONT_EMOTOR_SPEED:
+    bits: '6.7-7.4'
+    comment:
+      en: 'Front electric machine speed'
+      fr: 'Régime de la machine électrique avant'
+      es: 'Régimen de la máquina eléctrica delantera'
+      de: 'Drehzahl der vorderen E-Maschine'
+      it: 'Regime della macchina elettrica anteriore'
+      pl: 'Prędkość obrotowa przedniej maszyny elektrycznej'
+      ru: 'Частота вращения передней электромашины'
+      zh: '前电机转速'
+      hu: 'Az első elektromos gép fordulatszáma'
+      pt: 'Regime da máquina elétrica dianteira'
+    type: 'sint'
+    factor: 10
+    min: -16000
+    max: 16000
+    units: 'rpm'
+    invalid: 0x7FF
+    default: 0x00
+
   CHARGE_REMAINING_TIME_DISPLAY:
     bits: '7.3-8.0'
     comment:
