@@ -32,8 +32,8 @@ signals:
       hu: 'A legmagasabb hőmérsékletet mérő hőmérséklet-érzékelő száma'
       pt: 'Número da sonda de temperatura que regista a temperatura máxima'
     type: 'uint'
-    factor: 11
-    min: 1
+    factor: 1
+    min: 0
     max: 250
     invalid: 0xFF
 
@@ -51,8 +51,8 @@ signals:
       hu: 'A legalacsonyabb hőmérsékletet mérő hőmérséklet-érzékelő száma'
       pt: 'Número da sonda de temperatura que regista a temperatura mínima'
     type: 'uint'
-    factor: 11
-    min: 1
+    factor: 1
+    min: 0
     max: 250
     invalid: 0xFF
 

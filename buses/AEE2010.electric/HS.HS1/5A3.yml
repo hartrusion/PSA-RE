@@ -52,7 +52,8 @@ signals:
       hu: 'A legnagyobb feszültségű cella száma'
       pt: 'Número da célula com a tensão máxima'
     type: 'uint'
-    factor: 11
+    factor: 1
+    offset: 1
     min: 1
     max: 250
     invalid: 0xFF
@@ -91,7 +92,8 @@ signals:
       hu: 'A legkisebb feszültségű cella száma'
       pt: 'Número da célula com a tensão mínima'
     type: 'uint'
-    factor: 11
+    factor: 1
+    offset: 1
     min: 1
     max: 250
     invalid: 0xFF
