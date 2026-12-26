@@ -78,4 +78,4 @@ tests:
       de: 'Steuerung der Pixel'
       pl: 'Sterowanie pikseli'
       hu: 'Pixelek vezérlése'
-    max_duration_ms: 2000
+    max_duration_ms: 30000

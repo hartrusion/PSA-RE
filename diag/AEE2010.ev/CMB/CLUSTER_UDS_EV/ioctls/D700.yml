@@ -64,4 +64,4 @@ tests:
       de: 'Test der Leuchten im Kombiinstrument'
       pl: 'Test kontrolek zestawu wskaźników'
       hu: 'Kombinált kijelzőegység visszajelzéseinek tesztelése'
-    max_duration_ms: 5000
+    max_duration_ms: 30000

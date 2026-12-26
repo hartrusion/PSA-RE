@@ -53,4 +53,4 @@ tests:
       de: 'Ansteuerung der Hinterleuchtung des Kombiinstruments'
       pl: 'Pilotowanie podświetlenia zestawu wskaźników'
       hu: 'Kombinált kijelzőegység háttérvilágítás vezérlése'
-    max_duration_ms: 2000
+    max_duration_ms: 30000

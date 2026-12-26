@@ -8,9 +8,14 @@ display_name:
   pl: 'Ekrany LCD'
   hu: 'LCD képernyők'
 comment:
-  en: 'The fully digital cluster P2JO_V7 refuses this control (negative response 0x31)'
-  fr: 'Le combiné entièrement numérique P2JO_V7 refuse ce pilotage (réponse négative 0x31)'
-  de: 'Das volldigitale Kombiinstrument P2JO_V7 lehnt diese Ansteuerung ab (negative Antwort 0x31)'
+  en: 'Does not work on the fully digital cluster 9848901280 (P2JO_V7), which refuses it with 0x31, tested on 2026-12-26'
+  fr: 'Ne fonctionne pas sur le combiné entièrement numérique 9848901280 (P2JO_V7), qui le refuse avec 0x31, essai du 2026-12-26'
+  de: 'Funktioniert nicht beim volldigitalen Kombiinstrument 9848901280 (P2JO_V7), das mit 0x31 ablehnt, Versuch vom 26.12.2026'
+variants:
+  - 'D34_*'
+  - 'P2JO_V1'
+  - 'P2JO_V2'
+  - 'P2_*'
 controls:
   0x00:
     en: 'Return control to the ECU'
