@@ -1,7 +1,8 @@
 id: 0x5DE
 name: 'NAV_ROAD_CONTEXT_INFO_2'
 type: 'can'
-length: 7
+length: 8
+length_min: 7
 comment:
   en: 'Road context data relayed to the inter-system bus by the body computer (BSI) gateway: country code, driving side, distance to next junction/speed camera, number of lanes and speed zone.'
   fr: 'Données de contexte routier relayées sur le bus inter-système par la passerelle BSI : code pays, côté de circulation, distance au prochain carrefour/radar, nombre de voies et zone de vitesse.'

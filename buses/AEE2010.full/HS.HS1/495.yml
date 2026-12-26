@@ -2,6 +2,7 @@ id: 0x495
 name: 'POWER_STEERING_STATUS'
 type: 'can'
 length: 6
+length_min: 4
 comment:
   en: 'Power steering status.'
   fr: 'État de la direction assistée.'

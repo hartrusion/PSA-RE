@@ -1,7 +1,8 @@
 id: 0x56E
 name: 'BSI_CABIN_DATA_14'
 type: 'can'
-length: 6
+length: 7
+length_min: 6
 comment:
   en: 'Body controller cabin data: hybrid blower setpoint, load-shedding requests for ABS/ESP, electric power steering, EasyMove and suspension, demisting request and hybrid zero-emission cabin inhibition.'
   fr: 'Données habitacle de la BSI : consigne pulseur hybride, demandes de délestage ABS/ESP, direction assistée électrique, EasyMove et suspension, demande de désembuage et inhibition du mode zéro émission habitacle hybride.'

@@ -501,3 +501,15 @@ alternatives:
       hu: 'Megfigyelve 100ms periódussal is'
       pt: 'Também observada com um período de 100ms'
     periodicity: ['100ms', 'trigger']
+  - note:
+      en: 'Also observed with a period of 50ms'
+      fr: 'Aussi observée avec une période de 50ms'
+      es: 'También observada con un periodo de 50ms'
+      de: 'Auch mit einer Periode von 50ms beobachtet'
+      it: 'Osservata anche con un periodo di 50ms'
+      pl: 'Obserwowana także z okresem 50ms'
+      ru: 'Также наблюдалась с периодом 50ms'
+      zh: '也观察到周期为50ms'
+      hu: 'Megfigyelve 50ms periódussal is'
+      pt: 'Também observada com um período de 50ms'
+    periodicity: ['50ms', 'trigger']

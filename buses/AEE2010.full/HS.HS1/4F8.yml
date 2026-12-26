@@ -2,6 +2,7 @@ id: 0x4F8
 name: 'ENGINE_ECU_DATA_8'
 type: 'can'
 length: 8
+length_min: 5
 comment:
   en: 'Engine ECU data: power-reduction-off request, atmospheric pressure, main wake-up and SCR purge wake-up.'
   fr: 'Données du calculateur moteur : demande de suppression de réduction de puissance, pression atmosphérique, réveil principal et réveil de purge SCR.'
