@@ -3,6 +3,9 @@ name: 'LID_C0'
 display_name:
   en: 'Data record 0xC0 (3 values)'
   fr: 'Enregistrement 0xC0 (3 valeurs)'
+comment:
+  en: 'The current is sent in one of three measuring ranges, so that an answer holds exactly one of the three current values. The scales come from the Diagbox library of this ECU, as the Diagbox database has none.'
+  fr: 'Le courant est transmis dans un des trois calibres, une réponse contient donc exactement une des trois valeurs de courant. Les échelles viennent de la bibliothèque Diagbox de ce calculateur, car la base de données Diagbox n''en contient pas.'
 kind: 'other'
 access: 'read'
 length: 5
@@ -24,7 +27,24 @@ params:
 
   CALIBRATION_COURANT:
     bits: '3.7-3.6'
-    type: 'uint'
+    comment:
+      en: 'Measuring range of the battery current, which selects its scale'
+      fr: 'Calibre du courant batterie, qui détermine son échelle'
+    type: 'enum'
+    mux_selector: true
+    values:
+      0x00:
+        en: '1 mA per bit'
+        fr: '1 mA par bit'
+      0x01:
+        en: '10 mA per bit'
+        fr: '10 mA par bit'
+      0x02:
+        en: '100 mA per bit'
+        fr: '100 mA par bit'
+      0x03:
+        en: 'Current invalid'
+        fr: 'Courant non valide'
 
   BATTERY_CURRENT:
     bits: '4.7-5.0'
@@ -36,4 +56,43 @@ params:
       pl: 'Prąd akumulatora'
       hu: 'Akkumulátor áramerőssége'
     type: 'uint'
+    factor: 0.001
+    offset: -1
     units: 'A'
+    mux:
+      selector: 'CALIBRATION_COURANT'
+      values: [0x00]
+
+  BATTERY_CURRENT_2:
+    bits: '4.7-5.0'
+    comment:
+      en: 'Battery current'
+      fr: 'Courant batterie'
+      es: 'Corriente batería'
+      de: 'Batteriestrom'
+      pl: 'Prąd akumulatora'
+      hu: 'Akkumulátor áramerőssége'
+    type: 'uint'
+    factor: 0.01
+    offset: -200
+    units: 'A'
+    mux:
+      selector: 'CALIBRATION_COURANT'
+      values: [0x01]
+
+  BATTERY_CURRENT_3:
+    bits: '4.7-5.0'
+    comment:
+      en: 'Battery current'
+      fr: 'Courant batterie'
+      es: 'Corriente batería'
+      de: 'Batteriestrom'
+      pl: 'Prąd akumulatora'
+      hu: 'Akkumulátor áramerőssége'
+    type: 'uint'
+    factor: 0.1
+    offset: -1500
+    units: 'A'
+    mux:
+      selector: 'CALIBRATION_COURANT'
+      values: [0x02]
