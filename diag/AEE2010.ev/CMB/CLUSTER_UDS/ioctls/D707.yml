@@ -124,16 +124,73 @@ params:
     type: 'enum'
     default: 0x03
 
-  ENTER_VOLUME_BETWEEN_0_AND_38:
+  SETPOINT:
     bits: '2.7-2.0'
     comment:
-      en: 'Enter a volume between 0 and 38'
-      fr: 'Saisir un volume sonore entre 0 et 38'
-      es: 'Introducir un volumen entre 0 y 38'
-      de: 'Eine Lautstärke zwischen 0 und 38 eingeben'
-      pl: 'Wprowadzić poziom dźwięku między 0 i 38'
-      hu: 'Adjon meg egy 0 és 38 közötti hangerőt'
+      en: 'Setpoint'
+      fr: 'Consigne'
+      es: 'Valor de consigna'
+      de: 'Sollwert'
+      pl: 'Wartość zadana'
+      hu: 'Előírt érték'
     type: 'enum'
+    values:
+      0x00:
+        en: 'Off'
+        fr: 'Éteint'
+        es: 'Apagado'
+        de: 'Aus'
+        pl: 'Wyłączone'
+        hu: 'Kikapcsolva'
+      0x08:
+        en: 'Semi-automatic parking system warning lamp'
+        fr: 'Témoin système de stationnement semi-automatique'
+        es: 'Testigo sistema de estacionamiento semiautomático'
+        de: 'Kontrollleuchte halbautomatisches Einparksystem'
+        pl: 'Kontrolka systemu parkowania półautomatycznego'
+        hu: 'Félautomata parkolási rendszer visszajelzés'
+      0x10:
+        en: 'Foot-on-brake warning lamp'
+        fr: 'Témoin pied sur le frein'
+        es: 'Testigo de pie sobre el freno'
+        de: 'Kontrollleuchte Fuß auf Bremse'
+        pl: 'Lampka kontrolna naciskania hamulca'
+        hu: 'Benyomott fékpedál visszajelző'
+      0x20:
+        en: 'Gear lever in position R'
+        fr: 'Levier de vitesses en position R'
+        es: 'Palanca de velocidades en posición R'
+        de: 'Wählhebel in Stellung R'
+        pl: 'Dźwignia zmiany biegów w położeniu R'
+        hu: 'Sebességválasztó kar R helyzetben'
+      0x40:
+        en: 'Gear lever in position N'
+        fr: 'Levier de vitesses en position N'
+        es: 'Palanca de velocidades en posición N'
+        de: 'Wählhebel in Stellung N'
+        pl: 'Dźwignia zmiany biegów w położeniu N'
+        hu: 'Sebességválasztó kar N helyzetben'
+      0x80:
+        en: 'Gear lever in position D'
+        fr: 'Levier de vitesses en position D'
+        es: 'Palanca de velocidades en posición D'
+        de: 'Wählhebel in Stellung D'
+        pl: 'Dźwignia zmiany biegów w położeniu D'
+        hu: 'Sebességválasztó kar D helyzetben'
+      0xE8:
+        en: 'Lamps D, N, R and semi-automatic parking system'
+        fr: 'Témoins D, N, R et stationnement semi-automatique'
+        es: 'Testigos D, N, R y estacionamiento semiautomático'
+        de: 'Leuchten D, N, R und halbautomatisches Einparksystem'
+        pl: 'Kontrolki D, N, R i półautomatyczny system parkowania'
+        hu: 'D, N, R és félautomata parkolórendszer jelzőlámpái'
+      0xFF:
+        en: 'On'
+        fr: 'Allumé'
+        es: 'Encendido'
+        de: 'Ein'
+        pl: 'Włączone'
+        hu: 'Bekapcsolva'
 
 results:
   CONTROLOPTIONRECORD:

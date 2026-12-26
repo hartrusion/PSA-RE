@@ -123,6 +123,37 @@ params:
   SETPOINT_1:
     bits: '2.7-3.0'
     type: 'enum'
+    factor: 0.125
+    units: 'rpm'
+    values:
+      0x0000:
+        en: '0 rpm'
+        fr: '0 rpm'
+        es: '0 rpm'
+        de: '0 rpm'
+        pl: '0 rpm'
+        hu: '0 rpm'
+      0x3E80:
+        en: '2000 rpm'
+        fr: '2000 rpm'
+        es: '2000 rpm'
+        de: '2000 rpm'
+        pl: '2000 rpm'
+        hu: '2000 rpm'
+      0x7D00:
+        en: '4000 rpm'
+        fr: '4000 rpm'
+        es: '4000 rpm'
+        de: '4000 rpm'
+        pl: '4000 rpm'
+        hu: '4000 rpm'
+      0xDAC0:
+        en: '7000 rpm'
+        fr: '7000 rpm'
+        es: '7000 rpm'
+        de: '7000 rpm'
+        pl: '7000 rpm'
+        hu: '7000 rpm'
 
 results:
   CONTROLOPTIONRECORD:

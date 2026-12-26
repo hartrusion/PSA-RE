@@ -24,6 +24,37 @@ params:
   SETPOINT_1:
     bits: '2.7-3.0'
     type: 'enum'
+    factor: 0.01
+    units: 'km/h'
+    values:
+      0x0000:
+        en: '0 km/h'
+        fr: '0 km/h'
+        es: '0 km/h'
+        de: '0 km/h'
+        pl: '0 km/h'
+        hu: '0 km/h'
+      0x1388:
+        en: '50 km/h'
+        fr: '50 km/h'
+        es: '50 km/h'
+        de: '50 km/h'
+        pl: '50 km/h'
+        hu: '50 km/h'
+      0x2328:
+        en: '90 km/h'
+        fr: '90 km/h'
+        es: '90 km/h'
+        de: '90 km/h'
+        pl: '90 km/h'
+        hu: '90 km/h'
+      0x32C8:
+        en: '130 km/h'
+        fr: '130 km/h'
+        es: '130 km/h'
+        de: '130 km/h'
+        pl: '130 km/h'
+        hu: '130 km/h'
 
 results:
   ROUTINE_CONTROL_TYPE:

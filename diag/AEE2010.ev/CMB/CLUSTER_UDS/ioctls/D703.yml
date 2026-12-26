@@ -120,16 +120,53 @@ params:
     type: 'enum'
     default: 0x03
 
-  ENTER_VOLUME_BETWEEN_0_AND_38:
+  SETPOINT:
     bits: '2.7-2.0'
     comment:
-      en: 'Enter a volume between 0 and 38'
-      fr: 'Saisir un volume sonore entre 0 et 38'
-      es: 'Introducir un volumen entre 0 y 38'
-      de: 'Eine Lautstärke zwischen 0 und 38 eingeben'
-      pl: 'Wprowadzić poziom dźwięku między 0 i 38'
-      hu: 'Adjon meg egy 0 és 38 közötti hangerőt'
+      en: 'Setpoint'
+      fr: 'Consigne'
+      es: 'Valor de consigna'
+      de: 'Sollwert'
+      pl: 'Wartość zadana'
+      hu: 'Előírt érték'
     type: 'enum'
+    units: '%'
+    values:
+      0x00:
+        en: '0 %'
+        fr: '0 %'
+        es: '0 %'
+        de: '0 %'
+        pl: '0 %'
+        hu: '0 %'
+      0x19:
+        en: '25 %'
+        fr: '25 %'
+        es: '25 %'
+        de: '25 %'
+        pl: '25 %'
+        hu: '25 %'
+      0x32:
+        en: '50 %'
+        fr: '50 %'
+        es: '50 %'
+        de: '50 %'
+        pl: '50 %'
+        hu: '50 %'
+      0x4B:
+        en: '75 %'
+        fr: '75 %'
+        es: '75 %'
+        de: '75 %'
+        pl: '75 %'
+        hu: '75 %'
+      0x64:
+        en: '100 %'
+        fr: '100 %'
+        es: '100 %'
+        de: '100 %'
+        pl: '100 %'
+        hu: '100 %'
 
 results:
   CONTROLOPTIONRECORD:

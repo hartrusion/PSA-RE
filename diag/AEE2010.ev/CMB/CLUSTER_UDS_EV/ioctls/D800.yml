@@ -24,6 +24,42 @@ params:
   PARAMETER_IOCBI_800:
     bits: '2.7-2.0'
     type: 'enum'
+    values:
+      0x00:
+        en: 'Off'
+        fr: 'Éteint'
+        es: 'Apagado'
+        de: 'Aus'
+        pl: 'Wyłączone'
+        hu: 'Kikapcsolva'
+      0x01:
+        en: 'Red'
+        fr: 'Rouge'
+        es: 'Rojo'
+        de: 'Rot'
+        pl: 'Czerwony'
+        hu: 'Piros'
+      0x02:
+        en: 'Green'
+        fr: 'Vert'
+        es: 'Verde'
+        de: 'Grün'
+        pl: 'Zielony'
+        hu: 'Zöld'
+      0x03:
+        en: 'Blue'
+        fr: 'Bleu'
+        es: 'Azul'
+        de: 'Blau'
+        pl: 'Niebieski'
+        hu: 'Kék'
+      0xFF:
+        en: 'White'
+        fr: 'Blanc'
+        es: 'Blanco'
+        de: 'Weiß'
+        pl: 'Biały'
+        hu: 'Fehér'
 
 results:
   ROUTINE_CONTROL_TYPE:

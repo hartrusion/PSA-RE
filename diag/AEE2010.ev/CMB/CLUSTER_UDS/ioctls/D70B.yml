@@ -123,6 +123,42 @@ params:
   SETPOINT_1:
     bits: '2.7-3.0'
     type: 'enum'
+    values:
+      0x0032:
+        en: '0x0032'
+        fr: '0x0032'
+        es: '0x0032'
+        de: '0x0032'
+        pl: '0x0032'
+        hu: '0x0032'
+      0x0064:
+        en: '0x0064'
+        fr: '0x0064'
+        es: '0x0064'
+        de: '0x0064'
+        pl: '0x0064'
+        hu: '0x0064'
+      0x00C8:
+        en: '0x00C8'
+        fr: '0x00C8'
+        es: '0x00C8'
+        de: '0x00C8'
+        pl: '0x00C8'
+        hu: '0x00C8'
+      0x012C:
+        en: '0x012C'
+        fr: '0x012C'
+        es: '0x012C'
+        de: '0x012C'
+        pl: '0x012C'
+        hu: '0x012C'
+      0x0190:
+        en: '0x0190'
+        fr: '0x0190'
+        es: '0x0190'
+        de: '0x0190'
+        pl: '0x0190'
+        hu: '0x0190'
 
 results:
   CONTROLOPTIONRECORD:

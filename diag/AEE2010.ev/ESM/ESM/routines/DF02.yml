@@ -6,6 +6,42 @@ params:
   WARNING_LIGHT:
     bits: '1.7-1.0'
     type: 'enum'
+    values:
+      0x00:
+        en: 'P'
+        fr: 'P'
+        es: 'P'
+        de: 'P'
+        pl: 'P'
+        hu: 'P'
+      0x01:
+        en: 'R'
+        fr: 'R'
+        es: 'R'
+        de: 'R'
+        pl: 'R'
+        hu: 'R'
+      0x02:
+        en: 'N'
+        fr: 'N'
+        es: 'N'
+        de: 'N'
+        pl: 'N'
+        hu: 'N'
+      0x03:
+        en: 'D'
+        fr: 'D'
+        es: 'D'
+        de: 'D'
+        pl: 'D'
+        hu: 'D'
+      0x04:
+        en: 'M'
+        fr: 'M'
+        es: 'M'
+        de: 'M'
+        pl: 'M'
+        hu: 'M'
 
   DURE_ALLUMAGE:
     bits: '2.7-2.0'

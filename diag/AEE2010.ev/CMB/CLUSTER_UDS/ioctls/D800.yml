@@ -47,6 +47,42 @@ params:
   PIXEL:
     bits: '2.7-2.0'
     type: 'enum'
+    values:
+      0x00:
+        en: '0x00'
+        fr: '0x00'
+        es: '0x00'
+        de: '0x00'
+        pl: '0x00'
+        hu: '0x00'
+      0x01:
+        en: '0x01'
+        fr: '0x01'
+        es: '0x01'
+        de: '0x01'
+        pl: '0x01'
+        hu: '0x01'
+      0x02:
+        en: '0x02'
+        fr: '0x02'
+        es: '0x02'
+        de: '0x02'
+        pl: '0x02'
+        hu: '0x02'
+      0x03:
+        en: '0x03'
+        fr: '0x03'
+        es: '0x03'
+        de: '0x03'
+        pl: '0x03'
+        hu: '0x03'
+      0xFF:
+        en: '0xFF'
+        fr: '0xFF'
+        es: '0xFF'
+        de: '0xFF'
+        pl: '0xFF'
+        hu: '0xFF'
 
 results:
   CONTROLOPTIONRECORD:

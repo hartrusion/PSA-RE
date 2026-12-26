@@ -24,6 +24,21 @@ params:
   PARAMETER_IOCBI_DA00:
     bits: '2.7-2.0'
     type: 'enum'
+    values:
+      0x00:
+        en: 'Off'
+        fr: 'Éteint'
+        es: 'Apagado'
+        de: 'Aus'
+        pl: 'Wyłączone'
+        hu: 'Kikapcsolva'
+      0xF0:
+        en: '100 %'
+        fr: '100 %'
+        es: '100 %'
+        de: '100 %'
+        pl: '100 %'
+        hu: '100 %'
 
 results:
   ROUTINE_CONTROL_TYPE:

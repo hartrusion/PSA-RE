@@ -24,6 +24,21 @@ params:
   PARAMETER_IOCBI_707:
     bits: '2.7-3.0'
     type: 'enum'
+    values:
+      0x0000:
+        en: 'Off'
+        fr: 'Éteint'
+        es: 'Apagado'
+        de: 'Aus'
+        pl: 'Wyłączone'
+        hu: 'Kikapcsolva'
+      0xFFFF:
+        en: 'On'
+        fr: 'Allumé'
+        es: 'Encendido'
+        de: 'Ein'
+        pl: 'Włączone'
+        hu: 'Bekapcsolva'
 
 results:
   ROUTINE_CONTROL_TYPE:

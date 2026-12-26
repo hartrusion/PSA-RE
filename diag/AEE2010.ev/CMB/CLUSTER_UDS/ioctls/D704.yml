@@ -120,16 +120,96 @@ params:
     type: 'enum'
     default: 0x03
 
-  ENTER_VOLUME_BETWEEN_0_AND_38:
+  SETPOINT:
     bits: '2.7-2.0'
     comment:
-      en: 'Enter a volume between 0 and 38'
-      fr: 'Saisir un volume sonore entre 0 et 38'
-      es: 'Introducir un volumen entre 0 y 38'
-      de: 'Eine Lautstärke zwischen 0 und 38 eingeben'
-      pl: 'Wprowadzić poziom dźwięku między 0 i 38'
-      hu: 'Adjon meg egy 0 és 38 közötti hangerőt'
+      en: 'Setpoint'
+      fr: 'Consigne'
+      es: 'Valor de consigna'
+      de: 'Sollwert'
+      pl: 'Wartość zadana'
+      hu: 'Előírt érték'
     type: 'enum'
+    offset: -40
+    units: '°C'
+    values:
+      0x28:
+        en: '0 °C'
+        fr: '0 °C'
+        es: '0 °C'
+        de: '0 °C'
+        pl: '0 °C'
+        hu: '0 °C'
+      0x64:
+        en: '60 °C'
+        fr: '60 °C'
+        es: '60 °C'
+        de: '60 °C'
+        pl: '60 °C'
+        hu: '60 °C'
+      0x6E:
+        en: '70 °C'
+        fr: '70 °C'
+        es: '70 °C'
+        de: '70 °C'
+        pl: '70 °C'
+        hu: '70 °C'
+      0x82:
+        en: '90 °C'
+        fr: '90 °C'
+        es: '90 °C'
+        de: '90 °C'
+        pl: '90 °C'
+        hu: '90 °C'
+      0x84:
+        en: '92 °C'
+        fr: '92 °C'
+        es: '92 °C'
+        de: '92 °C'
+        pl: '92 °C'
+        hu: '92 °C'
+      0x88:
+        en: '96 °C'
+        fr: '96 °C'
+        es: '96 °C'
+        de: '96 °C'
+        pl: '96 °C'
+        hu: '96 °C'
+      0x96:
+        en: '110 °C'
+        fr: '110 °C'
+        es: '110 °C'
+        de: '110 °C'
+        pl: '110 °C'
+        hu: '110 °C'
+      0x9C:
+        en: '116 °C'
+        fr: '116 °C'
+        es: '116 °C'
+        de: '116 °C'
+        pl: '116 °C'
+        hu: '116 °C'
+      0xA0:
+        en: '120 °C'
+        fr: '120 °C'
+        es: '120 °C'
+        de: '120 °C'
+        pl: '120 °C'
+        hu: '120 °C'
+      0xAA:
+        en: '130 °C'
+        fr: '130 °C'
+        es: '130 °C'
+        de: '130 °C'
+        pl: '130 °C'
+        hu: '130 °C'
+      0xBB:
+        en: '147 °C'
+        fr: '147 °C'
+        es: '147 °C'
+        de: '147 °C'
+        pl: '147 °C'
+        hu: '147 °C'
 
 results:
   CONTROLOPTIONRECORD:
