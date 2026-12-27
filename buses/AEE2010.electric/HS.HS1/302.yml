@@ -7,10 +7,163 @@ comment:
   fr: 'Couple roue réel du groupe motopropulseur et consigne de couple roue pour le régulateur de vitesse'
   de: 'Tatsächliches Radmoment des Antriebsstrangs und Radmoment-Sollwert für den Tempomat'
 periodicity: ['20ms']
-senders: []  # TODO: find the sender(s)
+senders: ['VCU', 'E_VCU']
 receivers: []
 
 signals:
+  # The four bits agree with frames 262, 349 and 56E in at least 99 % of the frames of a Corsa-e, their exact definition is not known
+  POWERTRAIN_READY:
+    bits: '1.6'
+    comment:
+      en: 'Powertrain ready to drive'
+      fr: 'Groupe motopropulseur prêt à rouler'
+      es: 'Grupo motopropulsor listo para circular'
+      de: 'Antriebsstrang fahrbereit'
+      it: 'Gruppo motopropulsore pronto alla marcia'
+      pl: 'Zespół napędowy gotowy do jazdy'
+      ru: 'Силовой агрегат готов к движению'
+      zh: '动力总成准备行驶'
+      hu: 'Az erőátviteli rendszer menetkész'
+      pt: 'Grupo motopropulsor pronto a circular'
+    type: 'bool'
+    values:
+      0x00:
+        en: 'No'
+        fr: 'Non'
+        es: 'No'
+        de: 'Nein'
+        it: 'No'
+        pl: 'Nie'
+        ru: 'Нет'
+        zh: '否'
+        hu: 'Nem'
+        pt: 'Não'
+      0x01:
+        en: 'Yes'
+        fr: 'Oui'
+        es: 'Sí'
+        de: 'Ja'
+        it: 'Sì'
+        pl: 'Tak'
+        ru: 'Да'
+        zh: '是'
+        hu: 'Igen'
+        pt: 'Sim'
+
+  READY_AND_LEVER_NOT_IN_NEUTRAL:
+    bits: '1.5'
+    comment:
+      en: 'Powertrain ready to drive and selector lever not in N'
+      fr: 'Groupe motopropulseur prêt à rouler et levier hors de N'
+      es: 'Grupo motopropulsor listo para circular y palanca fuera de N'
+      de: 'Antriebsstrang fahrbereit und Wählhebel nicht in N'
+      it: 'Gruppo motopropulsore pronto alla marcia e leva non in N'
+      pl: 'Zespół napędowy gotowy do jazdy i dźwignia poza N'
+      ru: 'Силовой агрегат готов к движению и рычаг не в N'
+      zh: '动力总成准备行驶且换挡杆不在N挡'
+      hu: 'Az erőátviteli rendszer menetkész és a választókar nincs N-ben'
+      pt: 'Grupo motopropulsor pronto a circular e alavanca fora de N'
+    type: 'bool'
+    values:
+      0x00:
+        en: 'No'
+        fr: 'Non'
+        es: 'No'
+        de: 'Nein'
+        it: 'No'
+        pl: 'Nie'
+        ru: 'Нет'
+        zh: '否'
+        hu: 'Nem'
+        pt: 'Não'
+      0x01:
+        en: 'Yes'
+        fr: 'Oui'
+        es: 'Sí'
+        de: 'Ja'
+        it: 'Sì'
+        pl: 'Tak'
+        ru: 'Да'
+        zh: '是'
+        hu: 'Igen'
+        pt: 'Sim'
+
+  POWERTRAIN_READY_2:
+    bits: '1.4'
+    comment:
+      en: 'Powertrain ready to drive (second bit)'
+      fr: 'Groupe motopropulseur prêt à rouler (deuxième bit)'
+      es: 'Grupo motopropulsor listo para circular (segundo bit)'
+      de: 'Antriebsstrang fahrbereit (zweites Bit)'
+      it: 'Gruppo motopropulsore pronto alla marcia (secondo bit)'
+      pl: 'Zespół napędowy gotowy do jazdy (drugi bit)'
+      ru: 'Силовой агрегат готов к движению (второй бит)'
+      zh: '动力总成准备行驶（第二位）'
+      hu: 'Az erőátviteli rendszer menetkész (második bit)'
+      pt: 'Grupo motopropulsor pronto a circular (segundo bit)'
+    type: 'bool'
+    values:
+      0x00:
+        en: 'No'
+        fr: 'Non'
+        es: 'No'
+        de: 'Nein'
+        it: 'No'
+        pl: 'Nie'
+        ru: 'Нет'
+        zh: '否'
+        hu: 'Nem'
+        pt: 'Não'
+      0x01:
+        en: 'Yes'
+        fr: 'Oui'
+        es: 'Sí'
+        de: 'Ja'
+        it: 'Sì'
+        pl: 'Tak'
+        ru: 'Да'
+        zh: '是'
+        hu: 'Igen'
+        pt: 'Sim'
+
+  READY_AND_ACCELERATOR_RELEASED:
+    bits: '1.3'
+    comment:
+      en: 'Powertrain ready to drive and accelerator pedal released'
+      fr: 'Groupe motopropulseur prêt à rouler et pédale d''accélérateur relâchée'
+      es: 'Grupo motopropulsor listo para circular y pedal del acelerador suelto'
+      de: 'Antriebsstrang fahrbereit und Fahrpedal losgelassen'
+      it: 'Gruppo motopropulsore pronto alla marcia e pedale dell''acceleratore rilasciato'
+      pl: 'Zespół napędowy gotowy do jazdy i pedał gazu zwolniony'
+      ru: 'Силовой агрегат готов к движению и педаль акселератора отпущена'
+      zh: '动力总成准备行驶且加速踏板松开'
+      hu: 'Az erőátviteli rendszer menetkész és a gázpedál felengedve'
+      pt: 'Grupo motopropulsor pronto a circular e pedal do acelerador solto'
+    type: 'bool'
+    values:
+      0x00:
+        en: 'No'
+        fr: 'Non'
+        es: 'No'
+        de: 'Nein'
+        it: 'No'
+        pl: 'Nie'
+        ru: 'Нет'
+        zh: '否'
+        hu: 'Nem'
+        pt: 'Não'
+      0x01:
+        en: 'Yes'
+        fr: 'Oui'
+        es: 'Sí'
+        de: 'Ja'
+        it: 'Sì'
+        pl: 'Tak'
+        ru: 'Да'
+        zh: '是'
+        hu: 'Igen'
+        pt: 'Sim'
+
   POWERTRAIN_WHEEL_TORQUE_ACTUAL:
     bits: '2.7-3.0'
     comment:
