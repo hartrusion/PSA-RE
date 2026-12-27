@@ -216,6 +216,27 @@ signals:
         hu: 'Érvényes'
         pt: 'Válido'
 
+  DISTANCE_TO_LEFT_LINE:
+    bits: '7.7-8.6'
+    comment:
+      en: 'Distance from the vehicle centre to the left lane line'
+      fr: 'Distance du centre du véhicule à la ligne gauche'
+      es: 'Distancia desde el centro del vehículo a la línea izquierda'
+      de: 'Abstand von der Fahrzeugmitte zur linken Fahrbahnlinie'
+      it: 'Distanza dal centro del veicolo alla linea di corsia sinistra'
+      pl: 'Odległość od środka pojazdu do lewej linii pasa'
+      ru: 'Расстояние от центра автомобиля до левой линии полосы'
+      zh: '车辆中心到左侧车道线的距离'
+      hu: 'A jármű középpontjának távolsága a bal oldali sávvonaltól'
+      pt: 'Distância do centro do veículo à linha esquerda'
+    type: 'sint'
+    factor: 0.016
+    min: -5
+    max: 5
+    units: 'm'
+    invalid: 0x1FF
+    default: 0x1FE
+
   LEFT_LINE_VALIDITY_LKA:
     bits: '8.5'
     comment:
