@@ -132,4 +132,4 @@ versions:
       TNB: ['TNB_2010']
       TO1: ['TO_DTC']
       VCU: ['E_VCU']
-    buses: ['HS.HS2', 'HS.IS', 'HS.LAS', 'HS.LIGHT', 'LS.CAR', 'LS.CONF', 'LS.INFO-DIV', 'LIN.LIN1', 'LIN.LIN2', 'LIN.LIN3', 'LIN.LIN4']
+    buses: ['HS.HS1', 'HS.HS2', 'HS.HYB', 'HS.IS', 'HS.LAS', 'HS.LIGHT', 'LS.CAR', 'LS.CONF', 'LS.INFO-DIV', 'LIN.LIN1', 'LIN.LIN2', 'LIN.LIN3', 'LIN.LIN4']

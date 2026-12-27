@@ -186,6 +186,46 @@ CSS:
     request_id: 0x6B0
     response_id: 0x690
 
+CVM:
+  bus: ['HS.HS1', 'HS.HS2']
+  id:
+    HS: 0x0A
+    LS: 0x0A
+  name:
+    en: 'Multifunction windscreen camera'
+    fr: 'Caméra vidéo multifonction'
+    es: 'Cámara multifunción del parabrisas'
+    de: 'Multifunktionskamera Windschutzscheibe'
+    it: 'Telecamera multifunzione del parabrezza'
+    pl: 'Wielofunkcyjna kamera przedniej szyby'
+    ru: 'Многофункциональная камера лобового стекла'
+    zh: '多功能前挡风玻璃摄像头'
+    hu: 'Többfunkciós szélvédőkamera'
+    pt: 'Câmara multifunções do para-brisas'
+  diag:
+    request_id: 0x74A
+    response_id: 0x64A
+
+DAE:
+  bus: ['HS.HS1']
+  id:
+    HS: 0x15
+  alt: ['GEP']
+  name:
+    en: 'Electric power steering'
+    fr: 'Direction assistée électrique'
+    es: 'Dirección asistida eléctrica'
+    de: 'Elektrische Servolenkung'
+    it: 'Servosterzo elettrico'
+    pl: 'Elektryczne wspomaganie kierownicy'
+    ru: 'Электроусилитель руля'
+    zh: '电动助力转向'
+    hu: 'Elektromos szervokormány'
+    pt: 'Direção assistida elétrica'
+  diag:
+    request_id: 0x6B5
+    response_id: 0x695
+
 DIAG_TOOL:
   bus: ['HS.HS1']
   name:
@@ -229,6 +269,25 @@ EBB:
   diag:
     request_id: 0x5D0
     response_id: 0x5CF
+
+EPLU:
+  bus: ['HS.HYB']
+  id:
+    HS: 0x2F
+  name:
+    en: 'Electric park lock'
+    fr: 'Verrou de parking électrique'
+    es: 'Bloqueo de estacionamiento eléctrico'
+    de: 'Elektrische Parksperre'
+    it: 'Blocco di parcheggio elettrico'
+    pl: 'Elektryczna blokada parkowania'
+    ru: 'Электрическая стояночная блокировка'
+    zh: '电子驻车锁止装置'
+    hu: 'Elektromos parkolózár'
+    pt: 'Bloqueio de estacionamento elétrico'
+  diag:
+    request_id: 0x5CA
+    response_id: 0x5AA
 
 ERAD:
   bus: ['HS.HYB']
