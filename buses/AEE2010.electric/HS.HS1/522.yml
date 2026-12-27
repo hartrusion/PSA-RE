@@ -39,6 +39,26 @@ signals:
     units: '°C'
     invalid: 0xFF
 
+  # The factor was estimated from the battery current of a Corsa-e (0.50 to 0.53 A per bit in steady phases)
+  FRONT_INVERTER_CURRENT:
+    bits: '2.7-3.5'
+    comment:
+      en: 'Direct current of the front drive inverter, positive while driving'
+      fr: 'Courant continu de l''onduleur de traction avant, positif en traction'
+      es: 'Corriente continua del inversor de tracción delantero, positiva en tracción'
+      de: 'Gleichstrom des vorderen Antriebswechselrichters, positiv beim Antreiben'
+      it: 'Corrente continua dell''inverter di trazione anteriore, positiva in trazione'
+      pl: 'Prąd stały przedniego falownika napędu, dodatni podczas napędzania'
+      ru: 'Постоянный ток переднего тягового инвертора, положительный в режиме тяги'
+      zh: '前驱动逆变器直流电流，驱动时为正'
+      hu: 'Az első hajtásinverter egyenárama, hajtáskor pozitív'
+      pt: 'Corrente contínua do inversor de tração dianteiro, positiva em tração'
+    type: 'sint'
+    factor: 0.5
+    min: -512
+    max: 511.5
+    units: 'A'
+
   INVERTER_WORKING_STATE:
     bits: '4.7-4.5'
     comment:
