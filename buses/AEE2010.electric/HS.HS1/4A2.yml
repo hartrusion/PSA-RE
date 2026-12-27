@@ -7,7 +7,7 @@ comment:
   fr: 'État de connexion de la prise de charge'
   de: 'Verbindungsstatus des Ladesteckers'
 periodicity: ['100ms']
-senders: []  # TODO: find the sender(s)
+senders: ['VCU', 'E_VCU']
 receivers: []
 
 signals:
