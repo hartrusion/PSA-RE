@@ -76,6 +76,25 @@ signals:
     max: 0
     units: 'Wh'
 
+  RELATIVE_STATE_OF_ENERGY_INTEGER:
+    bits: '4.5-4.0'
+    comment:
+      en: 'Relative state of energy without decimals (%)'
+      fr: 'État d''énergie relatif sans décimales (%)'
+      es: 'Estado de energía relativo sin decimales (%)'
+      de: 'Relativer Energieinhalt ohne Nachkommastellen (%)'
+      it: 'Stato di energia relativo senza decimali (%)'
+      pl: 'Względny stan energii bez miejsc dziesiętnych (%)'
+      ru: 'Относительный запас энергии без десятичных знаков (%)'
+      zh: '相对能量状态，不含小数 (%)'
+      hu: 'Relatív energiaállapot tizedesek nélkül (%)'
+      pt: 'Estado de energia relativo sem casas decimais (%)'
+    type: 'uint'
+    factor: 1
+    min: 0
+    max: 100
+    units: '%'
+
   RELATIVE_STATE_OF_ENERGY:
     bits: '5.7-6.6'
     comment:
