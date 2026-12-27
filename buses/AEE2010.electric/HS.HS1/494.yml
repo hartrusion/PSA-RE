@@ -1,0 +1,34 @@
+id: 0x494
+name: 'HV_BATTERY_LIFETIME_DATA'
+type: 'can'
+length: 8
+comment:
+  en: 'Lifetime totals of the high-voltage battery'
+  fr: 'Cumuls de la batterie haute tension depuis sa mise en service'
+  de: 'Lebensdauersummen der Hochvoltbatterie'
+periodicity: ['1000ms']
+senders: ['VCU', 'E_VCU']
+receivers: []
+
+signals:
+  TOTAL_HV_BATT_NEGATIVE_CHARGE:
+    bits: '1.7-2.4'
+    comment:
+      en: 'Total electric charge discharged from the HV battery'
+      fr: 'Charge électrique totale déchargée par la batterie HT'
+      es: 'Carga eléctrica total descargada de la batería de alta tensión'
+      de: 'Gesamte von der HV-Batterie abgegebene elektrische Ladung'
+      it: 'Carica elettrica totale scaricata dalla batteria HT'
+      pl: 'Całkowity ładunek elektryczny rozładowany z akumulatora wysokiego napięcia'
+      ru: 'Суммарный электрический заряд, отданный ВВ батареей'
+      zh: '高压电池累计放电电荷量'
+      hu: 'A nagyfeszültségű akkumulátorból leadott teljes elektromos töltés'
+      pt: 'Carga elétrica total descarregada pela bateria de alta tensão'
+    type: 'uint'
+    factor: 125
+    min: 0
+    max: 500000
+    units: 'Ah'
+    invalid: 0xFFF
+
+  # AEE2010.ev_eco describes energies and times in the remaining bits, which do not fit the charge of a Corsa-e
