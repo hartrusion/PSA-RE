@@ -11,19 +11,20 @@ senders: ['VCU', 'E_VCU']
 receivers: []
 
 signals:
+  # The sign is that of the current in frame 5C3, which is negative while charging. The value rose from 1000 to 1125 Ah during a charging process.
   TOTAL_HV_BATT_NEGATIVE_CHARGE:
     bits: '1.7-2.4'
     comment:
-      en: 'Total electric charge discharged from the HV battery'
-      fr: 'Charge électrique totale déchargée par la batterie HT'
-      es: 'Carga eléctrica total descargada de la batería de alta tensión'
-      de: 'Gesamte von der HV-Batterie abgegebene elektrische Ladung'
-      it: 'Carica elettrica totale scaricata dalla batteria HT'
-      pl: 'Całkowity ładunek elektryczny rozładowany z akumulatora wysokiego napięcia'
-      ru: 'Суммарный электрический заряд, отданный ВВ батареей'
-      zh: '高压电池累计放电电荷量'
-      hu: 'A nagyfeszültségű akkumulátorból leadott teljes elektromos töltés'
-      pt: 'Carga elétrica total descarregada pela bateria de alta tensão'
+      en: 'Total electric charge charged into the HV battery (negative current)'
+      fr: 'Charge électrique totale chargée dans la batterie HT (courant négatif)'
+      es: 'Carga eléctrica total cargada en la batería de alta tensión (corriente negativa)'
+      de: 'Gesamte in die HV-Batterie geladene elektrische Ladung (negativer Strom)'
+      it: 'Carica elettrica totale caricata nella batteria HT (corrente negativa)'
+      pl: 'Całkowity ładunek elektryczny naładowany do akumulatora wysokiego napięcia (prąd ujemny)'
+      ru: 'Суммарный электрический заряд, полученный ВВ батареей (отрицательный ток)'
+      zh: '高压电池累计充电电荷量（负电流）'
+      hu: 'A nagyfeszültségű akkumulátorba töltött teljes elektromos töltés (negatív áram)'
+      pt: 'Carga elétrica total carregada na bateria de alta tensão (corrente negativa)'
     type: 'uint'
     factor: 125
     min: 0

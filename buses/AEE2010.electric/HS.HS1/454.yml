@@ -116,19 +116,20 @@ signals:
     units: 'h'
     invalid: 0x1FFF
 
+  # Positive means discharging, as in frame 5C3. On a Corsa-e the value did not change while 54 Ah were charged, but it rose between two recordings with a falling state of charge.
   HV_BATTERY_TOTAL_POSITIVE_CURRENT_AH:
     bits: '6.0-8.5'
     comment:
-      en: 'Total positive (charge) current quantity of the HV battery'
-      fr: 'Quantité totale de courant positif (charge) de la batterie haute tension'
-      es: 'Cantidad total de corriente positiva (carga) de la batería de alta tensión'
-      de: 'Gesamtmenge des positiven (Lade-)Stroms der Hochvoltbatterie'
-      it: 'Quantità totale di corrente positiva (carica) della batteria ad alta tensione'
-      pl: 'Całkowita ilość prądu dodatniego (ładowania) akumulatora wysokiego napięcia'
-      ru: 'Общее количество положительного тока (заряда) высоковольтной батареи'
-      zh: '高压电池正电流(充电)总量'
-      hu: 'A nagyfeszültségű akkumulátor pozitív (töltési) áram összmennyisége'
-      pt: 'Quantidade total de corrente positiva (carga) da bateria de alta tensão'
+      en: 'Total electric charge discharged from the HV battery (positive current)'
+      fr: 'Charge électrique totale déchargée par la batterie haute tension (courant positif)'
+      es: 'Carga eléctrica total descargada de la batería de alta tensión (corriente positiva)'
+      de: 'Gesamte von der Hochvoltbatterie abgegebene elektrische Ladung (positiver Strom)'
+      it: 'Carica elettrica totale scaricata dalla batteria ad alta tensione (corrente positiva)'
+      pl: 'Całkowity ładunek elektryczny rozładowany z akumulatora wysokiego napięcia (prąd dodatni)'
+      ru: 'Суммарный электрический заряд, отданный высоковольтной батареей (положительный ток)'
+      zh: '高压电池累计放电电荷量（正电流）'
+      hu: 'A nagyfeszültségű akkumulátorból leadott teljes elektromos töltés (pozitív áram)'
+      pt: 'Carga elétrica total descarregada pela bateria de alta tensão (corrente positiva)'
     type: 'uint'
     factor: 125
     min: 0
